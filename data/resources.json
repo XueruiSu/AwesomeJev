@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-11-28",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -7951,6 +7951,39 @@
       }
     },
     {
+      "id": "r997",
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Voice-Jev audio decision engine",
+      "description": "Provider-neutral engine for Jev-style typed audio judgments with a six-clip phone-audio smoke test across several models. Media bridging and the dialogue runtime remain planned. The reported accuracy score averages probability on correct answers; six clips do not establish calibration or production call reliability.",
+      "status": "Public code · license not established",
+      "icon": "network",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alerios/voice-jev"
+        }
+      ],
+      "date": "2026-11-27",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/alerios/voice-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-27T16:51:56Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-28",
+      "cataloged_on": "2026-11-28",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/alerios/voice-jev/readme",
+          "https://api.github.com/repos/alerios/voice-jev/license"
+        ],
+        "checked_on": "2026-11-28",
+        "license_note": "License endpoint returned HTTP 404; no software license established from the inspected README.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      }
+    },
+    {
       "id": "r055",
       "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
@@ -9366,6 +9399,39 @@
         "checked_on": "2026-11-23",
         "license_note": "MIT code license inspected; third-party models, data and services retain separate terms.",
         "scope": "Documentation and available license inspected; no code execution or independent performance reproduction."
+      }
+    },
+    {
+      "id": "r994",
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Jev taxonomy classification toolkit",
+      "description": "TypeScript client walks items through a frozen topic tree, batching shared branches and retaining per-step decisions. Low-confidence placements go to review; cost telemetry stays unpriced when no rate is configured. Confidence thresholds are application choices, not demonstrated guarantees of classification quality.",
+      "status": "Public code · license not established",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/drrozen-med/jev-classify"
+        }
+      ],
+      "date": "2026-11-27",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/drrozen-med/jev-classify",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-27T14:14:05Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-28",
+      "cataloged_on": "2026-11-28",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/drrozen-med/jev-classify/readme",
+          "https://api.github.com/repos/drrozen-med/jev-classify/license"
+        ],
+        "checked_on": "2026-11-28",
+        "license_note": "License endpoint returned HTTP 404; no software license established from the inspected README.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
       }
     },
     {
@@ -20344,6 +20410,72 @@
       }
     },
     {
+      "id": "r993",
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Analysis of Jev’s billing tokenizer",
+      "description": "Reconstructs reported token counts from public API observations, with scripts covering non-Latin text, code, images and request framing. Comparisons with Qwen counts describe billing behavior; explanations involving internal implementation, bugs or deliberate obfuscation remain the author’s hypotheses, without server-source access.",
+      "status": "Public code · license not established",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sqwishai/jev-tokenizer-analysis"
+        }
+      ],
+      "date": "2026-11-26",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/sqwishai/jev-tokenizer-analysis",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-26T16:48:42Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-28",
+      "cataloged_on": "2026-11-28",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/sqwishai/jev-tokenizer-analysis/readme",
+          "https://api.github.com/repos/sqwishai/jev-tokenizer-analysis/license"
+        ],
+        "checked_on": "2026-11-28",
+        "license_note": "License endpoint returned HTTP 404; no software license established from the inspected README.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      }
+    },
+    {
+      "id": "r996",
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Can a Jev picker fix GPT-2’s mistakes?",
+      "description": "Tests Jev selection among GPT-2 XL word or sentence candidates against matched random controls. Reports improved CounterFact answers but poor word-level generation and mixed sentence-level results. A confidence gate removes the factual gains, illustrating that selection policy and candidate coverage matter.",
+      "status": "Open-source code · MIT",
+      "icon": "flask",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CodeGeek04/jevgpt"
+        }
+      ],
+      "date": "2026-11-27",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/CodeGeek04/jevgpt",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-27T10:26:22Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-28",
+      "cataloged_on": "2026-11-28",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/CodeGeek04/jevgpt/readme",
+          "https://api.github.com/repos/CodeGeek04/jevgpt/license"
+        ],
+        "checked_on": "2026-11-28",
+        "license_note": "MIT code license inspected; external models and datasets retain separate terms.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      }
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -21912,6 +22044,43 @@
         "checked_on": "2026-11-25",
         "license_note": "MIT code license inspected; third-party data and services retain separate terms.",
         "scope": "Documentation inspected; no execution or independent reproduction."
+      }
+    },
+    {
+      "id": "r995",
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Local MiniCPM receipt agent with Jev review",
+      "description": "Combines local MiniCPM vision, OCR and OCR-Jev verification with arithmetic checks and review routing. Reports small CORD and SROIE evaluations. Most gains come from adding OCR; Jev-specific accuracy improvements are not significant on these samples, and review flags do not catch every wrong total.",
+      "status": "Open-source code · Apache-2.0",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DogukanUrker/minicpm-receipt-agent"
+        },
+        {
+          "label": "OCR-Jev model",
+          "url": "https://huggingface.co/openbmb/MiniCPM-OCR-Jev-gguf"
+        }
+      ],
+      "date": "2026-11-27",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/DogukanUrker/minicpm-receipt-agent",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-27T13:50:18Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-28",
+      "cataloged_on": "2026-11-28",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/DogukanUrker/minicpm-receipt-agent/readme",
+          "https://api.github.com/repos/DogukanUrker/minicpm-receipt-agent/license"
+        ],
+        "checked_on": "2026-11-28",
+        "license_note": "Apache-2.0 code license inspected; external models and datasets retain separate terms.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction. Exact model URL corroborated by author README; current Hub files and model terms not directly inspected during DNS failures."
       }
     },
     {
