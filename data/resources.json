@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -7984,6 +7984,39 @@
       }
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Standalone ask_jev extension for Pi",
+      "description": "Adapts the ten-levels-of-Jev tool into a standalone Pi extension that evaluates selected files, state and captured command output through native decision endpoints. Returns typed answers with usage tracking. Its probabilistic command gate is not a sandbox; selected evidence goes to the configured inference provider.",
+      "status": "Open-source code · MIT",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nathanjhahn/pi-ask-jev"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/nathanjhahn/pi-ask-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-29T00:28:46Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-29",
+      "cataloged_on": "2026-11-29",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/nathanjhahn/pi-ask-jev/readme",
+          "https://api.github.com/repos/nathanjhahn/pi-ask-jev/license"
+        ],
+        "checked_on": "2026-11-29",
+        "license_note": "MIT code license inspected; external models and datasets retain separate terms.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r999"
+    },
+    {
       "id": "r055",
       "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
@@ -9433,6 +9466,39 @@
         "license_note": "License endpoint returned HTTP 404; no software license established from the inspected README.",
         "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
       }
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Lucix task-directed document filtering",
+      "description": "Python CLI and MCP server use Jev to score document sections for task relevance, retain selected context and recover omitted sections. Includes a research report and reproduction material. Coverage and retained-information estimates are project-reported judgments, not guarantees that no needed information was removed.",
+      "status": "Open-source code · AGPL-3.0",
+      "icon": "book",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anteloc/lucix"
+        }
+      ],
+      "date": "2026-11-26",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/anteloc/lucix",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-26T22:54:16Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-29",
+      "cataloged_on": "2026-11-29",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/anteloc/lucix/readme",
+          "https://api.github.com/repos/anteloc/lucix/license"
+        ],
+        "checked_on": "2026-11-29",
+        "license_note": "AGPL-3.0 code license inspected; external models and datasets retain separate terms.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r1000"
     },
     {
       "id": "r060",
@@ -20474,6 +20540,72 @@
         "license_note": "MIT code license inspected; external models and datasets retain separate terms.",
         "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
       }
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev command guard and replay evaluation",
+      "description": "Mock shell-command authorization project combining deterministic rules, Jev judgments through OpenRouter, asymmetric confidence thresholds and human escalation. Includes labeled cases and a record/replay evaluation harness; stated accuracy and escalation gates are acceptance criteria, not independently verified safety guarantees.",
+      "status": "Public code · license not established",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yellowandrew23/jev-command-guard"
+        }
+      ],
+      "date": "2026-11-28",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/yellowandrew23/jev-command-guard",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-28T23:54:59Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-29",
+      "cataloged_on": "2026-11-29",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/yellowandrew23/jev-command-guard/readme",
+          "https://api.github.com/repos/yellowandrew23/jev-command-guard/license"
+        ],
+        "checked_on": "2026-11-29",
+        "license_note": "License endpoint returned HTTP 404; no software license established from the inspected README.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r998"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "When Accuracy Doesn’t Move: Detecting Decision Responsiveness in Jev",
+      "description": "Research artifact tests distorted Unicode text bars against fixed numerical answers using hosted Jev. Provides stimuli, recorded observations and reproduction scripts. Reported answer probabilities shift despite unchanged main-condition accuracy; the small, uneven sample has only 30 successful calls among 711 attempts and does not establish calibrated confidence.",
+      "status": "Open-source code · Apache-2.0",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/woollard/note-001"
+        }
+      ],
+      "date": "2026-11-28",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/woollard/note-001",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-28T13:34:05Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release. README dates the technical note only to September 2026; this date identifies the artifact repository instead.",
+      "checked_on": "2026-11-29",
+      "cataloged_on": "2026-11-29",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/woollard/note-001/readme",
+          "https://api.github.com/repos/woollard/note-001/license"
+        ],
+        "checked_on": "2026-11-29",
+        "license_note": "Apache-2.0 code license inspected; external models and datasets retain separate terms.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r1001"
     },
     {
       "id": "r086",
@@ -31994,6 +32126,70 @@
         "Gong, Jingzhi",
         "Zhang, Jie M."
       ]
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Joint Detection of Constructive Speech, Hate Speech and Agreement in Online Conversations",
+      "description": "Studies English and Danish comment classification with fine-tuned multilingual encoders. Appendix D evaluates zero-shot Jev 1.13 on 7,388 human-annotated reply–reference pairs using three choice questions and unchanged English instructions. Reports weaker Jev performance, particularly in Danish; the comparison involves supervised models and a specific untuned zero-shot setup.",
+      "status": "Preprint",
+      "icon": "chat",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.32889"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.32889"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.32889"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/idadencker/STANDBYs_classifier_constructive"
+        },
+        {
+          "label": "Context model",
+          "url": "https://huggingface.co/AU-STANDBY/constructive_classifier_EN_DA_context_enriched"
+        },
+        {
+          "label": "Non-context model",
+          "url": "https://huggingface.co/AU-STANDBY/constructive_classifier_EN_DA_non_context_enriched"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/AU-STANDBY/annotated_constructive_dataset_DA_EN"
+        }
+      ],
+      "date": "2026-11-24",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.32889",
+      "date_source_field": "submission_history_v1",
+      "date_source_timestamp": "2026-11-24T16:20:38Z",
+      "date_note": "First arXiv submission, not the October 14 Jev evaluation date or a model release date.",
+      "checked_on": "2026-11-29",
+      "cataloged_on": "2026-11-29",
+      "arxiv_id": "2611.32889",
+      "authors": [
+        "Ida Dencker",
+        "Simon Karg",
+        "Kenneth Enevoldsen"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_links_and_author_repository",
+        "sources": [
+          "https://arxiv.org/html/2611.32889",
+          "https://api.github.com/repos/idadencker/STANDBYs_classifier_constructive/readme",
+          "https://api.github.com/repos/idadencker/STANDBYs_classifier_constructive/license"
+        ],
+        "checked_on": "2026-11-29",
+        "scope": "Original paper corroborates exact model and dataset URLs. Public code README inspected; Hub files and access state not directly inspected during DNS timeouts. No artifact execution or independent reproduction.",
+        "license_note": "Code license endpoint returned HTTP 404. Model and dataset licenses not established from inspected sources; paper CC BY 4.0 does not establish artifact licenses."
+      },
+      "id": "r1002"
     },
     {
       "id": "r126",
