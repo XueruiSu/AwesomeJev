@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -3462,6 +3462,44 @@
         "event_date": "2026-11-19",
         "note": "Engagement on the later organizational post, not proof of performance or the article publication date."
       }
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Technical blogs and tutorials",
+      "title": "Counting “Go” on Hacker News with a decision model",
+      "description": "Author combines rule filtering with TypeSafe Jev to distinguish programming-language mentions from ordinary English, then compares several decision models on an ambiguous sample. Validation uses labels agreed on by two other models, excludes disagreements and identifies labeling errors, so the reported precision and recall are not human-ground-truth guarantees.",
+      "status": "Article · code available",
+      "icon": "chat",
+      "links": [
+        {
+          "label": "Article",
+          "url": "https://github.com/ianTPE/hn-topic-race/blob/main/docs/counting-go.md"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ianTPE/hn-topic-race"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50686453"
+        }
+      ],
+      "date": "2026-11-27",
+      "date_kind": "available_by",
+      "date_source": "https://github.com/ianTPE/hn-topic-race/commit/b17f2b6d0d5080a3e88ecf2d98eeddaab8cae5ae",
+      "date_source_timestamp": "2026-11-27T16:50:42Z",
+      "date_source_field": "commit.author.date",
+      "date_note": "Earliest path-history commit found contains the write-up; a dated repository record establishes availability by this day rather than an independently verified publication time. HN submission followed on November 29.",
+      "checked_on": "2026-11-30",
+      "cataloged_on": "2026-11-30",
+      "attention": {
+        "platform": "Hacker News",
+        "points": 1,
+        "comments": 1,
+        "checked_on": "2026-11-30",
+        "source": "https://hn.algolia.com/api/v1/items/50686453"
+      },
+      "id": "r1011"
     },
     {
       "id": "r035",
@@ -8017,6 +8055,72 @@
       "id": "r999"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "OpenCode model-tier router with Jev",
+      "description": "OpenCode V2 plugin asks Jev to select a model and variant within one provider, then applies task floors, capacity limits, estimated budgets and cache guards. Includes heuristic fallback and shadow mode. Budget accounting is an estimate, and the plugin does not provide cross-provider or per-tool routing.",
+      "status": "Public code · license not established",
+      "icon": "network",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bsauvajon/opencode-tier-router"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/bsauvajon/opencode-tier-router",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-29T13:59:09Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-30",
+      "cataloged_on": "2026-11-30",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/bsauvajon/opencode-tier-router/readme",
+          "https://api.github.com/repos/bsauvajon/opencode-tier-router/license"
+        ],
+        "checked_on": "2026-11-30",
+        "license_note": "License endpoint returned HTTP 404; no software license established from inspected README.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r1008"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "OCR consensus MCP with MiniCPM-OCR-Jev",
+      "description": "MCP server compares OCR candidates using a local MiniCPM-OCR-Jev scorer and exposes page-level and region-level selection plus disagreement and review flags. The scorer selects text rather than merging it. Project probes show region assembly failures on formulas and dense pages; candidate scores are not correctness guarantees.",
+      "status": "Open-source code · Apache-2.0",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ryanhyma/ocr-consensus-mcp"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/ryanhyma/ocr-consensus-mcp",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-29T01:49:53Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-30",
+      "cataloged_on": "2026-11-30",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/ryanhyma/ocr-consensus-mcp/readme",
+          "https://api.github.com/repos/ryanhyma/ocr-consensus-mcp/license"
+        ],
+        "checked_on": "2026-11-30",
+        "license_note": "Apache-2.0 code license inspected; external models and datasets retain separate terms.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r1009"
+    },
+    {
       "id": "r055",
       "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
@@ -9499,6 +9603,72 @@
         "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
       },
       "id": "r1000"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Jev-Ranker trajectory selection",
+      "description": "Uses a frozen StartLux-Decision AutoThink model for confidence-gated trajectory sampling, followed by listwise or pointwise ranking. Includes BANKING77, ContractNLI and When2Call adapters and feature caching. The inspected repository documents training and inference machinery; it does not establish improved accuracy or publish a verified trained ranker checkpoint.",
+      "status": "Public code · license not established",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LEQfight/Jev-Ranker"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/LEQfight/Jev-Ranker",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-29T17:13:25Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-30",
+      "cataloged_on": "2026-11-30",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/LEQfight/Jev-Ranker/readme",
+          "https://api.github.com/repos/LEQfight/Jev-Ranker/license"
+        ],
+        "checked_on": "2026-11-30",
+        "license_note": "License endpoint returned HTTP 404; no software license established from inspected README.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r1007"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "CLIProxyAPI decision-model plugin",
+      "description": "Native CLIProxyAPI v8 plugin forwards System One requests for configured decision models, including Jev-compatible endpoints, while retaining proxy authentication and usage tracking. Requires an optional edge rewrite for the conventional route and preserves upstream errors without model failover. The included small benchmark evaluates other decision models, not Jev.",
+      "status": "Open-source code · MIT",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/abix5/cpa-decision"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/abix5/cpa-decision",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-29T16:57:00Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-30",
+      "cataloged_on": "2026-11-30",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/abix5/cpa-decision/readme",
+          "https://api.github.com/repos/abix5/cpa-decision/license"
+        ],
+        "checked_on": "2026-11-30",
+        "license_note": "MIT code license inspected; external models and datasets retain separate terms.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r1010"
     },
     {
       "id": "r060",
@@ -14847,6 +15017,57 @@
         "license_note": "Apache-2.0 release LICENSE inspected; card records source model licenses. External dataset terms remain separate.",
         "scope": "Public file metadata and author documentation inspected; no binary or dataset download or execution."
       }
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Qwen-Audio-Jev Base and Tiny inference code",
+      "description": "Audio decision implementation with Choice, Noul and Score heads, HF loading, CLI and Python interfaces. Base handles complete recordings; Tiny also supports streaming decisions. Project documentation links Base and Tiny checkpoints. This is an independent audio decision implementation, not evidence that hosted TypeSafe Jev supports audio.",
+      "status": "MIT code · author-linked weights",
+      "icon": "phone",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2610.21614"
+        },
+        {
+          "label": "Demos",
+          "url": "https://qwenaudio.github.io/qwen-audio-jev/"
+        },
+        {
+          "label": "Base weights",
+          "url": "https://huggingface.co/goodwin71/Qwen-Audio-Jev-Base"
+        },
+        {
+          "label": "Tiny weights",
+          "url": "https://huggingface.co/goodwin71/Qwen-Audio-Jev-Tiny"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/QwenAudio/Qwen-Audio-Jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-29T15:18:00Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-30",
+      "cataloged_on": "2026-11-30",
+      "artifact_verification": {
+        "method": "project_documentation_and_indirect_first_party_weight_links",
+        "sources": [
+          "https://api.github.com/repos/QwenAudio/Qwen-Audio-Jev/readme",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev/blob/main/docs/huggingface.md",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev/blob/main/THIRD_PARTY_NOTICES.md",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev/blob/main/LICENSE"
+        ],
+        "checked_on": "2026-11-30",
+        "license_note": "Original application code is MIT with separate bundled-component notices. Checkpoint licenses are not established by the code license; project notices defer to model packages.",
+        "scope": "Project download table corroborates both exact Hub IDs. Hub DNS failed, so files, access restrictions and checkpoint license texts were not directly inspected or downloaded. Repository creation is not a weight release date."
+      },
+      "id": "r1006"
     },
     {
       "id": "r070",
@@ -20608,6 +20829,74 @@
       "id": "r1001"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev PR and MCP security benchmark",
+      "description": "128-case harness for injection, encoded evasion, MCP changes, benign requests and abstention, with calibration metrics. The runner defaults to local evaluation; its NaiveSystemOne baseline is hand-coded rather than a live Jev model. Reported perfect snapshot results should not be interpreted as demonstrated security of hosted Jev.",
+      "status": "Open-source code · MIT",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/somuai/jev-pr-sec-bench"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/somuai/jev-pr-sec-bench",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-29T19:40:09Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-30",
+      "cataloged_on": "2026-11-30",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/somuai/jev-pr-sec-bench/readme",
+          "https://api.github.com/repos/somuai/jev-pr-sec-bench/license",
+          "https://github.com/somuai/jev-pr-sec-bench/blob/main/src/jev_pr_sec_bench/runner.py",
+          "https://github.com/somuai/jev-pr-sec-bench/blob/main/src/jev_pr_sec_bench/evaluators.py"
+        ],
+        "checked_on": "2026-11-30",
+        "license_note": "MIT code license inspected; external models and datasets retain separate terms.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r1004"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev-like evaluation and Kunlun serving toolkit",
+      "description": "Experimental toolkit for Kev and AutoJev-style models: query routing data, trajectory attribution, Chinese transfer training, calibration protocols and a vLLM-Kunlun P800 serving plugin with a PointerHead. Provides workflows and evaluation specifications; documentation alone does not establish cross-domain gains or serving performance.",
+      "status": "Public code · license not established",
+      "icon": "flask",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/syt-nju/jev"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/syt-nju/jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-29T18:21:41Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-30",
+      "cataloged_on": "2026-11-30",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/syt-nju/jev/readme",
+          "https://api.github.com/repos/syt-nju/jev/license"
+        ],
+        "checked_on": "2026-11-30",
+        "license_note": "License endpoint returned HTTP 404; no software license established from inspected README.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r1005"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -22214,6 +22503,39 @@
         "license_note": "Apache-2.0 code license inspected; external models and datasets retain separate terms.",
         "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction. Exact model URL corroborated by author README; current Hub files and model terms not directly inspected during DNS failures."
       }
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "First Pass hackathon review assistant",
+      "description": "Combines repository evidence checks with Jev judgments to assess hackathon eligibility rules, prepare dossiers and escalate uncertain cases to judges. Reads submitted code without executing it and does not select winners. The reported reduction in manual review comes from a small project-run evaluation, not an independently validated judging system.",
+      "status": "Public code · license not established",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/GrimTech/firstpass"
+        }
+      ],
+      "date": "2026-11-30",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/GrimTech/firstpass",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-30T00:45:15Z",
+      "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
+      "checked_on": "2026-11-30",
+      "cataloged_on": "2026-11-30",
+      "artifact_verification": {
+        "method": "original_readme_and_available_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/GrimTech/firstpass/readme",
+          "https://api.github.com/repos/GrimTech/firstpass/license"
+        ],
+        "checked_on": "2026-11-30",
+        "license_note": "License endpoint returned HTTP 404; no software license established from inspected README.",
+        "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
+      },
+      "id": "r1003"
     },
     {
       "id": "r092",
@@ -30089,26 +30411,58 @@
         {
           "label": "PDF",
           "url": "https://arxiv.org/pdf/2610.21614"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "Demos",
+          "url": "https://qwenaudio.github.io/qwen-audio-jev/"
         }
       ],
-      "checked_on": "2026-10-16",
+      "checked_on": "2026-11-30",
       "cataloged_on": "2026-10-16",
       "icon": "phone",
       "date_kind": "submitted",
       "date_source": "https://arxiv.org/abs/2610.21614",
       "arxiv_id": "2610.21614",
       "authors": [
+        "Chen, Peixin",
+        "Chen, Zhigao",
+        "Fan, Zhiyun",
         "Fang, Ying",
         "Gao, Zhifu",
         "Gu, Qing",
         "He, Jiajun",
         "Jing, Kangqi",
         "Li, Xiangang",
+        "Li, Yalin",
+        "Liu, Baiji",
+        "Liu, Ying",
+        "Liu, Zhaoci",
+        "Peng, Yuezhang",
+        "Peng, Zhendong",
         "Pu, Yu",
-        "Wang, Wupeng"
+        "Wang, Peiyao",
+        "Wang, Wupeng",
+        "Wu, Yuzhong",
+        "Xiao, Yunchong",
+        "Yang, Nan",
+        "Yu, Renjie"
       ],
       "date_source_field": "submission_history.v1",
-      "date_source_timestamp": "2026-10-15T09:59:07Z"
+      "date_source_timestamp": "2026-10-15T09:59:07Z",
+      "metadata_note": "Author list checked against arXiv v2 (2026-10-22); the newer repository BibTeX lists a different, longer author set, which is not substituted for the arXiv record.",
+      "artifact_verification": {
+        "method": "original_arxiv_record_and_project_repository",
+        "checked_on": "2026-11-30",
+        "sources": [
+          "https://arxiv.org/abs/2610.21614",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        ],
+        "scope": "Updated paper authors from arXiv and added repository/demonstration links. Repository describes newer Base/Tiny artifacts; its benchmark values are not substituted for paper results."
+      }
     },
     {
       "id": "r449",
