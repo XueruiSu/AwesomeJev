@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -8121,6 +8121,82 @@
       "id": "r1009"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Verdict local decision server for macOS",
+      "description": "Independent menu-bar application runs Decider Flash v1.3 through a modified llama.cpp server and exposes Decisions and System One endpoints. Supports local text and image questions, pinned model downloads and optional network access. It runs an alternative decision model, not TypeSafe Jev weights; reported timings are specific to the author’s hardware.",
+      "status": "Open-source code · MIT",
+      "icon": "chip",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PyModel/verdict"
+        },
+        {
+          "label": "Converted weights",
+          "url": "https://huggingface.co/vblanco/pplx-decider-flash-v1.3-GGUF"
+        },
+        {
+          "label": "Base model",
+          "url": "https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.3"
+        }
+      ],
+      "date": "2026-11-30",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/PyModel/verdict",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-30T21:45:46Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/PyModel/verdict",
+          "https://api.github.com/repos/PyModel/verdict/readme",
+          "https://api.github.com/repos/PyModel/verdict/license"
+        ],
+        "checked_on": "2026-12-01",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate.",
+        "scope": "Public metadata, README and license inspected. No installation, archive execution, model download or independent benchmark reproduction. Exact Hub IDs and download revision corroborated by project README. Hub DNS failed; checkpoint files, availability restrictions and license texts were not directly inspected."
+      },
+      "id": "r1012"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Typed adversarial review CLI with Jev",
+      "description": "TypeScript CLI evaluates supplied code diffs, contracts, saved issue evidence, documents and backlog priorities through typed Jev probes. Produces snapshot-specific receipts and treats findings as leads requiring source checks or executable tests. The repository is publicly accessible, although its README describes local/private evaluation and no npm publication.",
+      "status": "Open-source code · MIT",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cntryl/jev-review"
+        }
+      ],
+      "date": "2026-12-01",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/cntryl/jev-review",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-01T00:18:42Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/cntryl/jev-review",
+          "https://api.github.com/repos/cntryl/jev-review/readme",
+          "https://api.github.com/repos/cntryl/jev-review/license"
+        ],
+        "checked_on": "2026-12-01",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate.",
+        "scope": "Public metadata, README and license inspected. No installation, archive execution, model download or independent benchmark reproduction."
+      },
+      "id": "r1015"
+    },
+    {
       "id": "r055",
       "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
@@ -9669,6 +9745,40 @@
         "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
       },
       "id": "r1010"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Jev typed APIs over structured-output endpoints",
+      "description": "Independent Python adapter maps Jev SDK questions to JSON schemas for OpenAI-compatible generative endpoints and offers a System One-compatible server. Label mode returns one-hot values; probability mode asks the model to state a distribution. API compatibility does not establish calibrated probabilities or native decision-head inference.",
+      "status": "Open-source code · MIT",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rhiza-fr/jev2structured"
+        }
+      ],
+      "date": "2026-11-30",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/rhiza-fr/jev2structured",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-30T08:03:17Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/rhiza-fr/jev2structured",
+          "https://api.github.com/repos/rhiza-fr/jev2structured/readme",
+          "https://api.github.com/repos/rhiza-fr/jev2structured/license"
+        ],
+        "checked_on": "2026-12-01",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate.",
+        "scope": "Public metadata, README and license inspected. No installation, archive execution, model download or independent benchmark reproduction."
+      },
+      "id": "r1014"
     },
     {
       "id": "r060",
@@ -20897,6 +21007,40 @@
       "id": "r1005"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Eventum receipt-validation benchmark",
+      "description": "Compares Jev 1.14.0 with a calibrated GPT-4.1-mini validator on 192 SROIE receipts at matched acceptance and reserved review capacity. Reports similar false-acceptance performance with an interval spanning zero difference. Uses annotated OCR evidence and distributes reproduction material in a source archive; it makes no Jev cost-advantage claim.",
+      "status": "Open-source code · MIT",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AlenKabdislam/eventum-jev-benchmark"
+        }
+      ],
+      "date": "2026-11-30",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/AlenKabdislam/eventum-jev-benchmark",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-30T12:02:06Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/AlenKabdislam/eventum-jev-benchmark",
+          "https://api.github.com/repos/AlenKabdislam/eventum-jev-benchmark/readme",
+          "https://api.github.com/repos/AlenKabdislam/eventum-jev-benchmark/license"
+        ],
+        "checked_on": "2026-12-01",
+        "license_note": "LICENSE text specifies MIT for original code and separate dataset-derived terms. README attributes dataset-derived material to CC BY 4.0; archive attribution file was not independently inspected.",
+        "scope": "Public metadata, README and license inspected. No installation, archive execution, model download or independent benchmark reproduction."
+      },
+      "id": "r1013"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -25095,6 +25239,63 @@
       ]
     },
     {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "Jevidence: Evidence for System One Model Decisions",
+      "description": "Learns linear probes of attention features to approximate leave-one-out evidence attribution during decision-model inference. Evaluates evidence recovery across seven datasets and reports low added latency. Uses accessible open-model internals rather than explaining hosted TypeSafe Jev; recovered evidence does not guarantee that a classification is correct.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.36493"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.36493"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.36493"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andrewncheng/jevidence"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/andrewcheng12/jevidence-data"
+        }
+      ],
+      "date": "2026-11-26",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.36493",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-26T18:02:48Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "arxiv_id": "2611.36493",
+      "authors": [
+        "Cheng, Andrew",
+        "Geuter, Jonathan",
+        "Alvarez-Melis, David",
+        "Radhakrishnan, Adityanarayanan"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-01",
+        "sources": [
+          "https://arxiv.org/abs/2611.36493",
+          "https://arxiv.org/html/2611.36493",
+          "https://github.com/andrewncheng/jevidence"
+        ],
+        "scope": "Original abstract and relevant full-text sections inspected; no independent experiment reproduction. Author repository README inspected. Dataset identity corroborated by exact link in paper; Hub files and dataset license not directly inspected during DNS failure.",
+        "license_note": "MIT code license inspected; base models and datasets retain separate terms."
+      },
+      "id": "r1018"
+    },
+    {
       "id": "r101",
       "section": "4. Research papers",
       "category": "Robustness and security",
@@ -27949,6 +28150,129 @@
       }
     },
     {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+      "description": "Predicts grounded GUI action blocks with a visual pointer and specialized heads in a single pass. Introduces the 129-task OSWorld-JEV benchmark and reports results on desktop tasks and grounding benchmarks. Type-free action selection is distinct from text writing; broader OSWorld-Verified results compose the policy with an on-demand writer.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35786"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.35786"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.35786"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/XD111ds/GUI-JEV-REPO"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/shuai22/gui-jev"
+        }
+      ],
+      "date": "2026-11-26",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.35786",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-26T09:03:56Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "arxiv_id": "2611.35786",
+      "authors": [
+        "Dong, Shuai",
+        "Wang, Ziyue",
+        "Zhao, Ji",
+        "Zhu, Yongfu",
+        "Chang, Wenzheng",
+        "Ma, Caoyuan",
+        "Wan, Haiyuan",
+        "Wu, Taiqiang",
+        "Wang, Xuehui",
+        "Tian, Kanghui",
+        "Wu, Xiangnan",
+        "Wang, Congcong",
+        "Tuo, Kaiwen",
+        "Wu, Hongrui",
+        "Wang, Siyuan",
+        "Shao, Wenqi",
+        "Wei, Zhongyu",
+        "Wang, Jiaqi"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-01",
+        "sources": [
+          "https://arxiv.org/abs/2611.35786",
+          "https://arxiv.org/html/2611.35786",
+          "https://github.com/XD111ds/GUI-JEV-REPO"
+        ],
+        "scope": "Original abstract and relevant full-text sections inspected; no independent experiment reproduction. Author repository README inspected. Exact model URL corroborated by original paper. Hub DNS failure prevented file, access-state and model-license inspection.",
+        "license_note": "No code license established: repository license endpoint returned HTTP 404. Paper license does not establish model or dataset licenses."
+      },
+      "id": "r1019"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+      "description": "Trains a Jev-like visual decision model to keep recurrent memory and select subgoals and objects for a frozen action policy. Reports experiments across 16 RoboMME tasks with three seeds. Bounded history cost assumes fixed recent-frame and candidate budgets; the project page’s code button was disabled when checked.",
+      "status": "Preprint",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35688"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.35688"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.35688"
+        },
+        {
+          "label": "Project",
+          "url": "https://memjev.github.io/"
+        }
+      ],
+      "date": "2026-11-26",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.35688",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-26T07:35:55Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "arxiv_id": "2611.35688",
+      "authors": [
+        "Park, Jangho",
+        "Kim, Beomsu",
+        "Kwon, Gihyun",
+        "Ye, Jong Chul"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-01",
+        "sources": [
+          "https://arxiv.org/abs/2611.35688",
+          "https://arxiv.org/html/2611.35688",
+          "https://memjev.github.io/"
+        ],
+        "scope": "Original abstract and relevant full-text sections inspected; no independent experiment reproduction. Project page read; Code button is disabled and has no target URL. No public MemJev weights or source release established."
+      },
+      "id": "r1020"
+    },
+    {
       "id": "r110",
       "section": "4. Research papers",
       "category": "Open and alternative decision-model methods",
@@ -29192,6 +29516,53 @@
         "Hurn-Maloney, George",
         "Zaratiana, Urchade"
       ]
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Open and alternative decision-model methods",
+      "title": "JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search",
+      "description": "Searches for training-free decision procedures with a coding agent, an independent judge gate and quality–efficiency selection. Reports transfer from one search model to five open models and six unseen tasks. Evaluation concerns small open models; the judge reduces but does not eliminate task-specific shortcuts, and results do not reproduce TypeSafe’s training method.",
+      "status": "Preprint",
+      "icon": "code",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.37474"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.37474"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.37474"
+        }
+      ],
+      "date": "2026-11-27",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.37474",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-27T13:53:34Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "arxiv_id": "2611.37474",
+      "authors": [
+        "Tu, Hu",
+        "Zhao, Zhen",
+        "Meng, Linjian",
+        "Fang, Yuqi"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-01",
+        "sources": [
+          "https://arxiv.org/abs/2611.37474",
+          "https://arxiv.org/html/2611.37474"
+        ],
+        "scope": "Original abstract and relevant full-text sections inspected; no independent experiment reproduction."
+      },
+      "id": "r1017"
     },
     {
       "id": "r115",
@@ -32544,6 +32915,110 @@
         "license_note": "Code license endpoint returned HTTP 404. Model and dataset licenses not established from inspected sources; paper CC BY 4.0 does not establish artifact licenses."
       },
       "id": "r1002"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "A Comparative Reproducibility Study of Jev and Leading Reranking Models",
+      "description": "Evaluates Jev 1.13 as a reranker over the same BM25 top-100 candidates on 14 retrieval datasets. Compares Noul, Score and Choice with neural rerankers and GPT-4o-mini; reports competitive graded pointwise results but serious context-limit and long-passage problems for list selection. Latency and cost comparisons depend on the tested batching and prompting setups.",
+      "status": "Preprint",
+      "icon": "flask",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.37664"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.37664"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.37664"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alirezamirrokni/JevRerank"
+        }
+      ],
+      "date": "2026-11-27",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.37664",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-27T16:03:03Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "arxiv_id": "2611.37664",
+      "authors": [
+        "Ebrahimi, Sajad",
+        "Mirrokni, Alireza",
+        "Arabzadeh, Negar",
+        "Bagheri, Ebrahim"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-01",
+        "sources": [
+          "https://arxiv.org/abs/2611.37664",
+          "https://arxiv.org/html/2611.37664",
+          "https://github.com/alirezamirrokni/JevRerank"
+        ],
+        "scope": "Original abstract and relevant full-text sections inspected; no independent experiment reproduction. Author repository README inspected.",
+        "license_note": "No code license established: repository license endpoint returned HTTP 404. Paper license does not establish model or dataset licenses."
+      },
+      "id": "r1016"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Detecting Churn Intent in Customer Chatbots: Typed Decision Models Compared with Language Models and Trained Classifiers",
+      "description": "Compares 16 typed decision models, including Jev 1.14, with prompted LLMs and trained classifiers on English churn intent. Measures discrimination, calibration, latency and selective automation. The small crowd-written corpus is not real customer traffic, and automation thresholds are evaluated on the same data used to define them.",
+      "status": "Preprint",
+      "icon": "chat",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35810"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.35810"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.35810"
+        },
+        {
+          "label": "Author-linked code",
+          "url": "https://github.com/fabian-lu/churn-typed-decision-models"
+        }
+      ],
+      "date": "2026-11-26",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.35810",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-26T09:31:16Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-01",
+      "cataloged_on": "2026-12-01",
+      "arxiv_id": "2611.35810",
+      "authors": [
+        "Weisser, Christoph",
+        "Lukassen, Fabian"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-01",
+        "sources": [
+          "https://arxiv.org/abs/2611.35810",
+          "https://arxiv.org/html/2611.35810",
+          "https://github.com/fabian-lu/churn-typed-decision-models"
+        ],
+        "scope": "Original abstract and relevant full-text sections inspected; no independent experiment reproduction. Paper specifies this exact code URL, but repository metadata and README endpoints returned HTTP 404; public code availability is not established.",
+        "license_note": "No code license established: repository license endpoint returned HTTP 404. Paper license does not establish model or dataset licenses."
+      },
+      "id": "r1021"
     },
     {
       "id": "r126",
