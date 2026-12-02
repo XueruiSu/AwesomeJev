@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -3500,6 +3500,39 @@
         "source": "https://hn.algolia.com/api/v1/items/50686453"
       },
       "id": "r1011"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Technical blogs and tutorials",
+      "title": "I Don’t Want the Model to Talk: A Review of Jev",
+      "description": "Reflective essay connects classroom grading and classification with Jev’s typed decision interface, arguing for separating reading from text generation. Discusses observability, restraint and escalation as design goals; it provides neither a controlled benchmark nor evidence of error-free decisions.",
+      "status": "Independent commentary",
+      "icon": "chat",
+      "links": [
+        {
+          "label": "Article",
+          "url": "https://statsig.substack.com/p/i-dont-want-the-model-to-talk-a-review"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50714215"
+        }
+      ],
+      "date": "2026-12-01",
+      "date_kind": "published",
+      "date_source": "https://statsig.substack.com/p/i-dont-want-the-model-to-talk-a-review",
+      "date_source_field": "JSON-LD.datePublished",
+      "date_source_timestamp": "2026-12-01T05:37:59+00:00",
+      "checked_on": "2026-12-02",
+      "cataloged_on": "2026-12-02",
+      "attention": {
+        "platform": "Hacker News",
+        "score": 1,
+        "comments": 1,
+        "checked_on": "2026-12-02",
+        "source": "https://news.ycombinator.com/item?id=50714215"
+      },
+      "id": "r1028"
     },
     {
       "id": "r035",
@@ -9781,6 +9814,74 @@
       "id": "r1014"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Judgy typed decision client for TypeScript",
+      "description": "Independent TypeScript client unifies Choice, Noul and Score calls across Jev and other decision providers. Supports text and image inputs and typed error results. Provider probabilities are passed through; a common interface does not establish cross-provider calibration. Oversized images can be dropped while the text request proceeds.",
+      "status": "Open-source code · MIT",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/feuersteiner/judgy"
+        }
+      ],
+      "date": "2026-12-01",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/feuersteiner/judgy",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-01T12:28:12Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-02",
+      "cataloged_on": "2026-12-02",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/feuersteiner/judgy",
+          "https://api.github.com/repos/feuersteiner/judgy/readme",
+          "https://api.github.com/repos/feuersteiner/judgy/license"
+        ],
+        "checked_on": "2026-12-02",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate.",
+        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction."
+      },
+      "id": "r1022"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Jevshard long-text decision aggregation for Go",
+      "description": "Independent Go package splits long text at paragraph and sentence boundaries, asks typed Jev questions over shards in parallel and merges responses with configurable rules. Token sizing is approximate; shard voting or probability aggregation does not establish equivalence to a decision over the full document.",
+      "status": "Public code · Apache-2.0 option",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alexlyee/jevshard"
+        }
+      ],
+      "date": "2026-12-01",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/alexlyee/jevshard",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-01T17:16:27Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-02",
+      "cataloged_on": "2026-12-02",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/alexlyee/jevshard",
+          "https://api.github.com/repos/alexlyee/jevshard/readme",
+          "https://api.github.com/repos/alexlyee/jevshard/license"
+        ],
+        "checked_on": "2026-12-02",
+        "license_note": "README advertises MIT OR Apache-2.0; Apache-2.0 license text inspected through the license endpoint. MIT option was not independently inspected.",
+        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction."
+      },
+      "id": "r1023"
+    },
+    {
       "id": "r060",
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
@@ -15178,6 +15279,44 @@
         "scope": "Project download table corroborates both exact Hub IDs. Hub DNS failed, so files, access restrictions and checkpoint license texts were not directly inspected or downloaded. Repository creation is not a weight release date."
       },
       "id": "r1006"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "myjev 4B independent decision-model training and serving",
+      "description": "Independent Jev-inspired 4B model pipeline provides LoRA training, calibration and serving with MLX and PyTorch. The author links decision weights and explicitly restricts them to research use because of ANLI training-data terms. Reports format sensitivity and calibration limitations; it is not TypeSafe Jev weights.",
+      "status": "MIT code · author-linked research-only weights",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/plmxx/myjev"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/zhangleibj/myjev-4b-decision"
+        }
+      ],
+      "date": "2026-12-01",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/plmxx/myjev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-01T02:28:48Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-02",
+      "cataloged_on": "2026-12-02",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/plmxx/myjev",
+          "https://api.github.com/repos/plmxx/myjev/readme",
+          "https://api.github.com/repos/plmxx/myjev/license"
+        ],
+        "checked_on": "2026-12-02",
+        "license_note": "MIT code license inspected. README and LICENSE explicitly mark weights research-only because ANLI training data is CC-BY-NC-4.0; this is author attribution, not an independently inspected Hub model license.",
+        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction. Exact model repository URL corroborated by author README. Hub DNS failure prevented direct inspection of checkpoint files, access state and model-card terms."
+      },
+      "id": "r1024"
     },
     {
       "id": "r070",
@@ -21039,6 +21178,44 @@
         "scope": "Public metadata, README and license inspected. No installation, archive execution, model download or independent benchmark reproduction."
       },
       "id": "r1013"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "DecisionRAG reproduction on Japanese privacy documents",
+      "description": "Independent reproduction uses Jev Noul and Choice to prune a document tree and retrieve passages before answer generation. Compares retrieval methods on 81 held-out Japanese privacy questions, with pooled relevance judgments. Reports weaker multi-evidence recall than long-context reading; answer-generation measurements use a separate development subset.",
+      "status": "Open-source code · MIT",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nibura2002/decision-rag"
+        },
+        {
+          "label": "Reproduced paper",
+          "url": "https://arxiv.org/abs/2610.35868"
+        }
+      ],
+      "date": "2026-12-01",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/nibura2002/decision-rag",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-01T01:43:46Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-02",
+      "cataloged_on": "2026-12-02",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/nibura2002/decision-rag",
+          "https://api.github.com/repos/nibura2002/decision-rag/readme",
+          "https://api.github.com/repos/nibura2002/decision-rag/license"
+        ],
+        "checked_on": "2026-12-02",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate.",
+        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction."
+      },
+      "id": "r1025"
     },
     {
       "id": "r086",
@@ -28224,7 +28401,7 @@
       "section": "4. Research papers",
       "category": "Agent memory, routing, and control",
       "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
-      "description": "Trains a Jev-like visual decision model to keep recurrent memory and select subgoals and objects for a frozen action policy. Reports experiments across 16 RoboMME tasks with three seeds. Bounded history cost assumes fixed recent-frame and candidate budgets; the project page’s code button was disabled when checked.",
+      "description": "Trains a Jev-like visual decision model to keep recurrent memory and select subgoals and objects for a frozen action policy. Reports experiments across 16 RoboMME tasks with three seeds. Bounded history cost assumes fixed recent-frame and candidate budgets; the author repository currently contains a project README and says code will be released soon.",
       "status": "Preprint",
       "icon": "brain",
       "links": [
@@ -28243,6 +28420,10 @@
         {
           "label": "Project",
           "url": "https://memjev.github.io/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jhq1234/MemJev"
         }
       ],
       "date": "2026-11-26",
@@ -28251,7 +28432,7 @@
       "date_source_field": "submission_history.v1",
       "date_source_timestamp": "2026-11-26T07:35:55Z",
       "date_note": "First arXiv submission, not a code, model or dataset release date.",
-      "checked_on": "2026-12-01",
+      "checked_on": "2026-12-02",
       "cataloged_on": "2026-12-01",
       "arxiv_id": "2611.35688",
       "authors": [
@@ -28262,13 +28443,15 @@
       ],
       "artifact_verification": {
         "method": "original_paper_and_available_author_artifacts",
-        "checked_on": "2026-12-01",
+        "checked_on": "2026-12-02",
         "sources": [
           "https://arxiv.org/abs/2611.35688",
           "https://arxiv.org/html/2611.35688",
-          "https://memjev.github.io/"
+          "https://memjev.github.io/",
+          "https://github.com/jhq1234/MemJev"
         ],
-        "scope": "Original abstract and relevant full-text sections inspected; no independent experiment reproduction. Project page read; Code button is disabled and has no target URL. No public MemJev weights or source release established."
+        "scope": "Original paper and project page previously inspected; author repository metadata and README inspected on 2026-12-02. The public repository is a placeholder whose README says code will be released soon. No implementation or public MemJev weights established.",
+        "license_note": "Repository license endpoint returned HTTP 404; no code or model license established."
       },
       "id": "r1020"
     },
@@ -33019,6 +33202,96 @@
         "license_note": "No code license established: repository license endpoint returned HTTP 404. Paper license does not establish model or dataset licenses."
       },
       "id": "r1021"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+      "description": "Benchmarks 22 decision-model reranking setups, including TypeSafe Jev 1.14, against nine dedicated rerankers on 35 test sets. Compares per-passage judgments with multiple-choice selection and measures ordering sensitivity, refusals, cost and latency. The strongest reported aggregate results belong to Perplexity models; results depend on benchmark family and request design.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35121"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.35121"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.35121"
+        }
+      ],
+      "date": "2026-11-25",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.35121",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-25T19:01:49Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-02",
+      "cataloged_on": "2026-12-02",
+      "arxiv_id": "2611.35121",
+      "authors": [
+        "Gruber, Jakob"
+      ],
+      "artifact_verification": {
+        "method": "original_arxiv_abstract_and_full_text",
+        "sources": [
+          "https://arxiv.org/abs/2611.35121",
+          "https://arxiv.org/html/2611.35121"
+        ],
+        "checked_on": "2026-12-02",
+        "scope": "Abstract, first-submission record and relevant full-text evaluation sections inspected. No independent benchmark reproduction; no new model-weight release established."
+      },
+      "id": "r1026"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Decision Models for Financial NLP: A Benchmark of Jev and OpenAI's Decisions API",
+      "description": "Evaluates Jev 1.13 and GPT-6 Luna across 21 financial tasks, including English and Chinese classification and financial-outcome prediction. Reports gains over embedding classifiers on most single-text tasks, while task-specific fine-tuned encoders remain stronger and outcome prediction shows limited improvement over simple baselines.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.38951"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.38951"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.38951"
+        }
+      ],
+      "date": "2026-11-28",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.38951",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-28T16:16:00Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-02",
+      "cataloged_on": "2026-12-02",
+      "arxiv_id": "2611.38951",
+      "authors": [
+        "Liu, Xingyuan",
+        "Huang, Allen H.",
+        "Yang, Yi"
+      ],
+      "artifact_verification": {
+        "method": "original_arxiv_abstract_and_full_text",
+        "sources": [
+          "https://arxiv.org/abs/2611.38951",
+          "https://arxiv.org/html/2611.38951"
+        ],
+        "checked_on": "2026-12-02",
+        "scope": "Abstract, first-submission record and relevant full-text evaluation sections inspected. No independent benchmark reproduction; no new model-weight release established."
+      },
+      "id": "r1027"
     },
     {
       "id": "r126",
