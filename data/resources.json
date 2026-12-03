@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -8230,6 +8230,40 @@
       "id": "r1015"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "GoodHunch maintainer checks with Jev",
+      "description": "Combines deterministic checks with Jev Noul and Box judgments for documentation drift, security-report triage and dependency changes. Produces fixed checklists and structured evidence, with different error policies for advisory and security checks. Includes offline replay and author-reported live evaluations; the sampled results are not a general security guarantee.",
+      "status": "Open-source code · MIT",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/onlydole/goodhunch"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/onlydole/goodhunch",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-02T17:57:39Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/onlydole/goodhunch",
+          "https://api.github.com/repos/onlydole/goodhunch/readme",
+          "https://api.github.com/repos/onlydole/goodhunch/license"
+        ],
+        "checked_on": "2026-12-03",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate.",
+        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction."
+      },
+      "id": "r1031"
+    },
+    {
       "id": "r055",
       "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
@@ -9880,6 +9914,40 @@
         "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction."
       },
       "id": "r1023"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Ask-kit-cite source-support checks",
+      "description": "Retrieves cited passages and uses Jev to judge whether they support a sentence, including Markdown notes and commit-pinned repository sources. Returns supported, unsupported or unsure with evidence. Its gate does not fail on unsure judgments or unavailable model checks; the small author evaluation also identifies missed scope-changing paraphrases.",
+      "status": "Open-source code · MIT",
+      "icon": "book",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/temet-ai/ask-kit-cite"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/temet-ai/ask-kit-cite",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-02T11:50:39Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/temet-ai/ask-kit-cite",
+          "https://api.github.com/repos/temet-ai/ask-kit-cite/readme",
+          "https://api.github.com/repos/temet-ai/ask-kit-cite/license"
+        ],
+        "checked_on": "2026-12-03",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate.",
+        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction."
+      },
+      "id": "r1032"
     },
     {
       "id": "r060",
@@ -15317,6 +15385,44 @@
         "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction. Exact model repository URL corroborated by author README. Hub DNS failure prevented direct inspection of checkpoint files, access state and model-card terms."
       },
       "id": "r1024"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Open-systemone multimodal pointer-head implementation",
+      "description": "Independent Qwen3.5-based implementation provides a bilinear pointer head, training code and a System One-compatible server for text and images. Author reports a 784-question transfer evaluation with weaker overall accuracy and slower long-context inference than hosted Jev. Supports Noul, Choice and Score but not Box; its architecture does not establish TypeSafe’s implementation.",
+      "status": "MIT code · author-linked weights",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/collinrijock/open-systemone"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/CollinR/open-systemone-qwen3.5-9b-pointer"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/collinrijock/open-systemone",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-02T18:26:37Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/collinrijock/open-systemone",
+          "https://api.github.com/repos/collinrijock/open-systemone/readme",
+          "https://api.github.com/repos/collinrijock/open-systemone/license"
+        ],
+        "checked_on": "2026-12-03",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate.",
+        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction. Exact model ID corroborated by author README. Hub DNS failure prevented direct inspection of weights, access restrictions and model license; no model-release date inferred."
+      },
+      "id": "r1029"
     },
     {
       "id": "r070",
@@ -21218,6 +21324,40 @@
       "id": "r1025"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Judgment-calibrate probability and threshold audit",
+      "description": "Python tool evaluates Jev Noul probabilities against labeled history, compares cost-implied and fitted thresholds on held-out cases and plots reliability with sampling uncertainty. The BANKING77 demonstration is sensitive to label definitions. This audits calibration and thresholds; it does not fit a probability recalibrator or establish transfer to future traffic.",
+      "status": "Open-source code · Apache-2.0",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vickyonit/judgment-calibrate"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/vickyonit/judgment-calibrate",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-02T08:21:22Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "sources": [
+          "https://api.github.com/repos/vickyonit/judgment-calibrate",
+          "https://api.github.com/repos/vickyonit/judgment-calibrate/readme",
+          "https://api.github.com/repos/vickyonit/judgment-calibrate/license"
+        ],
+        "checked_on": "2026-12-03",
+        "license_note": "Apache-2.0 code license inspected; model and dataset terms remain separate.",
+        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction."
+      },
+      "id": "r1030"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -25473,6 +25613,154 @@
       "id": "r1018"
     },
     {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection",
+      "description": "Compares hosted Jev, four open decision models, backbone readouts and generative judges for selecting data against human ratings. Finds overconfidence in top-quarter selections and large gains from small labeled calibration sets. Studies two English datasets enriched for disagreement; selection quality is not downstream training performance.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.01182"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.01182"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.01182"
+        }
+      ],
+      "date": "2026-12-01",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.01182",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-01T07:32:34Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2612.01182",
+      "authors": [
+        "Gondara, Lovedeep",
+        "Novikova, Jekaterina",
+        "Suresh, Sagarika",
+        "Ji, Jack",
+        "Pradeep, Jithin"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2612.01182",
+          "https://arxiv.org/html/2612.01182"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction."
+      },
+      "id": "r1033"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)",
+      "description": "Screens request-design techniques on Jev and retests selected methods across other decision models and datasets. Finds benefits from relevant labeled examples and informative option descriptions, with damage from wrong labels. Sequential adaptive selection, English-only choice tasks and partly private synthetic data limit generalization.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.39712"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.39712"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.39712"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BjBodner/decision-levers"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.39712",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-29T14:37:53Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.39712",
+      "authors": [
+        "Bodner, Benjamin Jacob"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.39712",
+          "https://arxiv.org/html/2611.39712",
+          "https://github.com/BjBodner/decision-levers"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Public author repository metadata and README inspected.",
+        "license_note": "Apache-2.0 license text inspected; model and dataset terms remain separate."
+      },
+      "id": "r1039"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "Option Order and Labels in Jev-Style Visual Decisions: What Training-Free Debiasing Transfers from Text to Vision",
+      "description": "Tests training-free option rotations and label-prior correction for Jev-style visual choices across seven VLMs. Reduces order sensitivity but finds model-dependent accuracy effects and frequent losses from pointwise scoring. Some corrections use evaluation-set marginals; held-out and subset checks qualify transfer claims.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.37999"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.37999"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.37999"
+        },
+        {
+          "label": "Author-linked code",
+          "url": "https://github.com/Youzhi333/Option_Order_Label_Visual_Jev"
+        }
+      ],
+      "date": "2026-11-21",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/api/query?search_query=all:Jev&start=0&max_results=40&sortBy=submittedDate&sortOrder=descending",
+      "date_source_field": "entry.published",
+      "date_source_timestamp": "2026-11-21T03:40:42Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.37999",
+      "authors": [
+        "Zhang, Youzhi"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.37999",
+          "https://arxiv.org/html/2611.37999",
+          "https://github.com/Youzhi333/Option_Order_Label_Visual_Jev"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Exact repository URL specified by paper; metadata, README and license endpoints returned HTTP 404. Public code availability was not established. Abstract HTTP 200 response was truncated after citation metadata; first-submission timestamp was verified against the arXiv Atom entry.published, with the same day in citation_date. Full HTML was accessible on retry.",
+        "license_note": "No code license established: repository license endpoint returned HTTP 404. Paper license does not establish code, model or dataset terms."
+      },
+      "id": "r1043"
+    },
+    {
       "id": "r101",
       "section": "4. Research papers",
       "category": "Robustness and security",
@@ -26801,6 +27089,162 @@
         "Williams, Mary-Anne",
         "Oliver, Ruth"
       ]
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Robustness and security",
+      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "description": "Introduces long-horizon agent-risk benchmarks and trajectory- and step-level guardrails, including single-pass AgentDoG-Jev classifiers. Evaluates goal manipulation and a preliminary safe self-improvement loop. Experiments primarily concern text trajectories; author-reported speed and safety results do not establish protection against novel multimodal attacks.",
+      "status": "Preprint",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41434"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.41434"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.41434"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AI45Lab/AgentDoG"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/collections/AI45Research/agentdog2"
+        },
+        {
+          "label": "AgentDoG-Jev 4B",
+          "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B"
+        },
+        {
+          "label": "ATBench-Pro",
+          "url": "https://huggingface.co/datasets/AI45Research/ATBench-Pro"
+        },
+        {
+          "label": "ManipulationArena",
+          "url": "https://huggingface.co/datasets/AI45Research/ManipulationArena"
+        }
+      ],
+      "date": "2026-11-30",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.41434",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-30T15:43:10Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.41434",
+      "authors": [
+        "Liu, Dongrui",
+        "Liu, Qingyu",
+        "Zhou, Tianyi",
+        "Duan, Donghang",
+        "Shi, Yilian",
+        "Mao, Qinghua",
+        "Li, Yu",
+        "Li, Xinhao",
+        "Wang, Haoyu",
+        "Guo, Dadi",
+        "Yang, Zhonghao",
+        "Ma, Jiachen",
+        "Huang, Peng",
+        "He, Xingbang",
+        "Qin, Ruiyang",
+        "Wang, Peng",
+        "Yuan, Leitao",
+        "Xie, Yuejin",
+        "He, Jinchen",
+        "Wu, Ning",
+        "Fang, Junfeng",
+        "Lyu, Yueming",
+        "Shen, Wen",
+        "Wang, Wenjie",
+        "Yang, Le",
+        "Zhang, Qiaosheng",
+        "Wang, Xiang",
+        "Zhang, Bo",
+        "Li, Mingjie",
+        "Dong, Yinpeng",
+        "Zhang, Zhuosheng",
+        "Ba, Zhongjie",
+        "Gu, Shangding",
+        "Zhang, Jie",
+        "Zou, Na",
+        "Zheng, Tianhang",
+        "Zhang, Quanshi",
+        "Ma, Xingjun",
+        "Xue, Hui",
+        "He, Xiangnan",
+        "Hu, Xia"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.41434",
+          "https://arxiv.org/html/2611.41434",
+          "https://github.com/AI45Lab/AgentDoG"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Public author repository metadata and README inspected. Exact Hub URLs corroborated by original paper or author README. Hub DNS failure prevented direct inspection of files, access restrictions and model/dataset license texts; release claims remain author-attributed.",
+        "license_note": "No code license established: repository license endpoint returned HTTP 404. Paper license does not establish code, model or dataset terms."
+      },
+      "id": "r1034"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Robustness and security",
+      "title": "Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond",
+      "description": "Studies reported vulnerabilities in 523 System One applications, including Jev integrations, and organizes 1,359 cases into workflow-stage causes and mitigation outcomes. Distinguishes residual and configuration-dependent exploitability. This is a study of selected application reports, not a measured vulnerability rate for all deployments.",
+      "status": "Preprint",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.38709"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.38709"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.38709"
+        }
+      ],
+      "date": "2026-11-28",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.38709",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-28T10:08:08Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.38709",
+      "authors": [
+        "Li, Bo",
+        "Yang, Yue",
+        "Zheng, Xin",
+        "Lemphers, David",
+        "Pan, Shirui",
+        "Yuan, Xingliang",
+        "Huang, Yujin"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.38709",
+          "https://arxiv.org/html/2611.38709"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction."
+      },
+      "id": "r1042"
     },
     {
       "id": "r104",
@@ -28454,6 +28898,175 @@
         "license_note": "Repository license endpoint returned HTTP 404; no code or model license established."
       },
       "id": "r1020"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "OLED: Online Latent Exception Detector via Semantic Rules and Jev for Embodied Tasks",
+      "description": "Combines online Jev judgments with offline semantic-rule generation to detect latent exceptions in embodied tasks. A temporal controller defers ambiguous goal-related signals and uses task-disjoint simulation and robot evaluations. Detects exceptions without accessing policy internals; it does not itself establish successful recovery.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40847"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.40847"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.40847"
+        },
+        {
+          "label": "Author-linked code",
+          "url": "https://github.com/xinshangqiu/OLED"
+        }
+      ],
+      "date": "2026-11-30",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.40847",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-30T10:13:40Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.40847",
+      "authors": [
+        "Sun, Xueliang",
+        "Liu, Ziyi",
+        "Liu, Bo",
+        "Wang, Wanyou",
+        "Tan, Qichen",
+        "Xu, Jiajie",
+        "Huang, He",
+        "Zhang, Min",
+        "Li, Zhijun"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.40847",
+          "https://arxiv.org/html/2611.40847",
+          "https://github.com/xinshangqiu/OLED"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Exact repository URL specified by paper; metadata, README and license endpoints returned HTTP 404. Public code availability was not established.",
+        "license_note": "No code license established: repository license endpoint returned HTTP 404. Paper license does not establish code, model or dataset terms."
+      },
+      "id": "r1037"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows",
+      "description": "Tests selected high-level Jev delegation points across six host LLMs and three agent benchmarks. Benefits depend on host, workflow and decision placement; adding more delegated decisions can hurt quality or token savings. Controls leave workflow changes as a possible explanation rather than isolating Jev’s judgment accuracy.",
+      "status": "Preprint",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.39088"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.39088"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.39088"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/0xCavaliers/Jev_Workflow"
+        }
+      ],
+      "date": "2026-11-28",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.39088",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-28T20:46:19Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.39088",
+      "authors": [
+        "Wu, Tongxi",
+        "Chen, Kai",
+        "Wang, Yukun",
+        "Li, Xinfeng",
+        "Bao, Yanqi",
+        "Gao, Yang"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.39088",
+          "https://arxiv.org/html/2611.39088",
+          "https://github.com/0xCavaliers/Jev_Workflow"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Public author repository metadata and README inspected.",
+        "license_note": "MIT license text inspected; model and dataset terms remain separate."
+      },
+      "id": "r1040"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation",
+      "description": "Maintains uncertainty over instruction progress and possible wrong turns for recoverable navigation, including Jev-based semantic assessments. Evaluates a 100-episode R2R-CE subset. Joint estimation improves success while sometimes lowering path efficiency; correlated evaluator errors and full-split generalization remain unresolved.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.38857"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.38857"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.38857"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yuminhhuang/BeliefNav"
+        },
+        {
+          "label": "Visual Jev",
+          "url": "https://huggingface.co/guanxuyu/visual-jev-4b-answer-sft"
+        }
+      ],
+      "date": "2026-11-28",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.38857",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-28T14:25:53Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.38857",
+      "authors": [
+        "Guo, Shenyan",
+        "Huang, Yuming",
+        "Zhang, Yu"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.38857",
+          "https://arxiv.org/html/2611.38857",
+          "https://github.com/yuminhhuang/BeliefNav"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Public author repository metadata and README inspected. Exact Hub URLs corroborated by original paper or author README. Hub DNS failure prevented direct inspection of files, access restrictions and model/dataset license texts; release claims remain author-attributed.",
+        "license_note": "MIT for project code; third-party components excluded license text inspected; model and dataset terms remain separate."
+      },
+      "id": "r1041"
     },
     {
       "id": "r110",
@@ -32913,12 +33526,20 @@
         {
           "label": "PDF",
           "url": "https://arxiv.org/pdf/2611.31056"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.31056"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/CaiZhiTech/DKnown-Jev-2"
         }
       ],
       "date": "2026-11-23",
       "date_kind": "submitted",
       "date_source": "https://arxiv.org/abs/2611.31056",
-      "checked_on": "2026-11-25",
+      "checked_on": "2026-12-03",
       "cataloged_on": "2026-11-25",
       "date_source_field": "submission_history.v1",
       "date_source_timestamp": "2026-11-23T17:18:23Z",
@@ -32928,7 +33549,16 @@
         "Xu, Jianjun",
         "Li, Jiu",
         "Wei, Pingtao"
-      ]
+      ],
+      "artifact_verification": {
+        "method": "original_paper_indirect_hub_identity",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.31056",
+          "https://arxiv.org/html/2611.31056"
+        ],
+        "scope": "Inspected v2 (2026-11-27T07:05:04Z), retaining the first-submission date and existing evaluation summary. Section 4.1 states that the exact Hub dataset contains 972 evaluation instances in test.jsonl. Hub DNS failure prevented direct file, access-state or dataset-license inspection; public availability is author-attributed."
+      }
     },
     {
       "id": "r981",
@@ -33292,6 +33922,211 @@
         "scope": "Abstract, first-submission record and relevant full-text evaluation sections inspected. No independent benchmark reproduction; no new model-weight release established."
       },
       "id": "r1027"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution",
+      "description": "Formulates image-forgery detection and source attribution as shared typed-choice tasks, with shuffled candidates to reduce position bias. Evaluates an independent Jev-style model on a benchmark spanning 85 forgery sources. Reported detection and attribution results concern this constructed benchmark rather than universal forensic reliability.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41318"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.41318"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.41318"
+        }
+      ],
+      "date": "2026-11-30",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.41318",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-30T14:47:27Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.41318",
+      "authors": [
+        "Li, Yaqi",
+        "Wang, Yabin",
+        "Hong, Xiaopeng"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.41318",
+          "https://arxiv.org/html/2611.41318"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction."
+      },
+      "id": "r1035"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+      "description": "Uses a Qwen backbone and an OpenJev-initialized adapter to score catalog-valid semantic-ID continuations for recommendation. Fine-tunes branching decisions and retrieves items with autoregressive beam search. Reports results on two Amazon subsets; the full retrieval procedure is not a single-pass decision over the catalog.",
+      "status": "Preprint",
+      "icon": "code",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41084"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.41084"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.41084"
+        }
+      ],
+      "date": "2026-11-30",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.41084",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-30T12:48:11Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.41084",
+      "authors": [
+        "Li, Jingyu",
+        "He, Chenhao",
+        "Xin, Qiuyi",
+        "Zhang, Pengcheng"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.41084",
+          "https://arxiv.org/html/2611.41084"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction."
+      },
+      "id": "r1036"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "ArtiFix: Localizing and Repairing Artifacts in AI-Generated Videos",
+      "description": "Localizes and inpaints artifacts in generated video, using Video Jev to rank samples for preference tuning. Preserves pixels outside the repair region and evaluates perceived repair quality. The main observer study uses ten clips and eleven observers; fast motion, large repair regions and false localizations remain limitations.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40165"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.40165"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.40165"
+        },
+        {
+          "label": "Video Jev",
+          "url": "https://huggingface.co/sp1d5r/video-jev"
+        }
+      ],
+      "date": "2026-11-29",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.40165",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-29T23:49:45Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2611.40165",
+      "authors": [
+        "Kam, Henry",
+        "Kang, Jenna",
+        "Williams, Niall L.",
+        "Zhang, Sai Qian",
+        "Sun, Qi"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2611.40165",
+          "https://arxiv.org/html/2611.40165"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Exact Hub URLs corroborated by original paper or author README. Hub DNS failure prevented direct inspection of files, access restrictions and model/dataset license texts; release claims remain author-attributed."
+      },
+      "id": "r1038"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+      "description": "Presents pointwise retrieval decision models in three sizes and compares ranking, selection and threshold behavior with rerankers and Jev. Separates new Jev 1.14 API tests from reused Jev 1.13 outputs. Calibration degrades on high-relevance targets, and evaluation measures candidate selection rather than end-to-end agent success.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.00868"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.00868"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.00868"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SerendipityOneInc/instinct-reranker"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/collections/srpone/zoowork-instinct-reranker-6afa7412c0f1dc548bbf02be"
+        },
+        {
+          "label": "Evaluation data",
+          "url": "https://huggingface.co/datasets/srpone/zoowork-instinct-reranker-eval"
+        }
+      ],
+      "date": "2026-12-01",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.00868",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-01T03:52:49Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-03",
+      "cataloged_on": "2026-12-03",
+      "arxiv_id": "2612.00868",
+      "authors": [
+        "Xue, Siqiao",
+        "Zhang, Zexian",
+        "Hu, Ning"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-03",
+        "sources": [
+          "https://arxiv.org/abs/2612.00868",
+          "https://arxiv.org/html/2612.00868",
+          "https://github.com/SerendipityOneInc/instinct-reranker"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Public author repository metadata and README inspected. Exact Hub URLs corroborated by original paper or author README. Hub DNS failure prevented direct inspection of files, access restrictions and model/dataset license texts; release claims remain author-attributed.",
+        "license_note": "Apache-2.0 license text inspected; model and dataset terms remain separate."
+      },
+      "id": "r1044"
     },
     {
       "id": "r126",
