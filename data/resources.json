@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -438,6 +438,47 @@
         "source": "https://cdn.syndication.twimg.com/tweet-result?id=2123901936642781590&lang=en&token=1",
         "url": "https://x.com/typesafeai/status/2123901935258636543"
       }
+    },
+    {
+      "section": "1. Origins and official resources",
+      "category": "Launch and first-party references",
+      "title": "Exa Decisions, powered by Jev",
+      "description": "Exa and TypeSafe integrate Jev judgments into search responses, supporting up to 100 named Noul, Choice or Score questions over retrieved highlights. The launch offers pay-as-you-go access without an additional decision charge; enterprise access is announced for mid-December and the EU endpoint is not yet supported. Probabilities are model judgments, not verified facts.",
+      "status": "Official partnership · hosted API",
+      "icon": "cloud",
+      "links": [
+        {
+          "label": "Announcement",
+          "url": "https://exa.ai/blog/exa-decisions"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://exa.ai/docs/search/decisions"
+        },
+        {
+          "label": "TypeSafe reference",
+          "url": "https://typesafe.ai/blog/exa-decisions"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "published",
+      "date_source": "https://exa.ai/blog/exa-decisions",
+      "date_source_field": "BlogPosting.datePublished",
+      "date_source_timestamp": "2026-12-02",
+      "date_note": "Exa announcement publication date, corroborated by article:published_time. TypeSafe’s linked announcement redirects to this original post; this is not the date of the earlier web-context demo.",
+      "checked_on": "2026-12-04",
+      "cataloged_on": "2026-12-04",
+      "artifact_verification": {
+        "method": "original_partner_announcement_and_documentation",
+        "checked_on": "2026-12-04",
+        "sources": [
+          "https://exa.ai/blog/exa-decisions",
+          "https://exa.ai/docs/search/decisions",
+          "https://typesafe.ai/blog/exa-decisions"
+        ],
+        "scope": "Original announcement, dated metadata and API documentation inspected. Hosted service availability is vendor-documented; no paid request or independent accuracy/latency test performed. No model weights or service implementation release established."
+      },
+      "id": "r1045"
     },
     {
       "id": "r013",
@@ -8264,6 +8305,74 @@
       "id": "r1031"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Kong request and response guards with Jev",
+      "description": "Kong plugins use Jev Noul, Choice and Score judgments to block, tag or route requests and responses. Policies include configurable failure handling. Response inspection buffers output and is incompatible with streaming SSE; bodyless requests and upstream error responses have distinct handling. Model scores do not guarantee detection of unsafe content.",
+      "status": "Open-source code · Apache-2.0",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mbergo/kong-plugin-ai-jev-guard"
+        }
+      ],
+      "date": "2026-12-03",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/mbergo/kong-plugin-ai-jev-guard",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-03T12:22:29Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-04",
+      "cataloged_on": "2026-12-04",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "checked_on": "2026-12-04",
+        "sources": [
+          "https://api.github.com/repos/mbergo/kong-plugin-ai-jev-guard",
+          "https://api.github.com/repos/mbergo/kong-plugin-ai-jev-guard/readme",
+          "https://api.github.com/repos/mbergo/kong-plugin-ai-jev-guard/license"
+        ],
+        "scope": "Public metadata, README and license text inspected. No installation, model download or independent experiment reproduction.",
+        "license_note": "Apache-2.0 code license inspected; model and dataset terms remain separate."
+      },
+      "id": "r1047"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "DynaJev dynamic planner and decision-model collaboration",
+      "description": "Research implementation combines a slow LLM planner, a formatter and a fast Jev Choice actor, with feedback controlling whether to retain or restart a plan. Includes Snake, Freeway and Overcooked tasks, token-budget experiments and a wall-clock Snake scheduler. Offline previews and mock tests are explicitly separate from experimental results.",
+      "status": "Open-source code · MIT",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ZUWQ/DynaJev"
+        }
+      ],
+      "date": "2026-12-03",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/ZUWQ/DynaJev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-03T13:07:12Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-04",
+      "cataloged_on": "2026-12-04",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "checked_on": "2026-12-04",
+        "sources": [
+          "https://api.github.com/repos/ZUWQ/DynaJev",
+          "https://api.github.com/repos/ZUWQ/DynaJev/readme",
+          "https://api.github.com/repos/ZUWQ/DynaJev/license"
+        ],
+        "scope": "Public metadata, README and license text inspected. No installation, model download or independent experiment reproduction.",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate."
+      },
+      "id": "r1048"
+    },
+    {
       "id": "r055",
       "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
@@ -15263,6 +15372,48 @@
       }
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Turion Jev 2B",
+      "description": "Independent Qwen3.5-2B decision model reads option-letter logits for Noul, Choice and Score questions, with per-type temperature calibration. Publishes merged weights and inference code. Its reported Decision Index score estimates the public suite from a stratified sample; latency measurements use an H200 and do not establish laptop performance.",
+      "status": "Open weights and code · Apache-2.0",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/turion-ai/turion-jev-2b"
+        }
+      ],
+      "date": "2026-11-25",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/turion-ai/turion-jev-2b",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-11-25T10:20:33.000Z",
+      "date_note": "Hugging Face repository creation timestamp; it does not establish when the model weights were first publicly released.",
+      "checked_on": "2026-12-04",
+      "cataloged_on": "2026-12-04",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_model_card_and_license",
+        "checked_on": "2026-12-04",
+        "sources": [
+          "https://huggingface.co/api/models/turion-ai/turion-jev-2b",
+          "https://huggingface.co/turion-ai/turion-jev-2b/raw/main/README.md",
+          "https://huggingface.co/turion-ai/turion-jev-2b/raw/main/LICENSE"
+        ],
+        "scope": "Public, ungated repository metadata, checkpoint filenames, original model card and license text inspected. No weight download or independent inference/benchmark reproduction.",
+        "license_note": "Apache-2.0 license text inspected for the model repository, which also distributes the inference code."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 39,
+        "likes": 0,
+        "observed_on": "2026-12-04",
+        "source": "https://huggingface.co/api/models/turion-ai/turion-jev-2b",
+        "note": "Hub-reported download window and likes, not lifetime users or independently measured adoption."
+      },
+      "id": "r1049"
+    },
+    {
       "id": "r987",
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
@@ -15352,8 +15503,8 @@
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
       "title": "myjev 4B independent decision-model training and serving",
-      "description": "Independent Jev-inspired 4B model pipeline provides LoRA training, calibration and serving with MLX and PyTorch. The author links decision weights and explicitly restricts them to research use because of ANLI training-data terms. Reports format sensitivity and calibration limitations; it is not TypeSafe Jev weights.",
-      "status": "MIT code · author-linked research-only weights",
+      "description": "Independent Jev-inspired 4B model pipeline provides LoRA training, calibration and serving with MLX and PyTorch. The public decision adapter is explicitly restricted to research use because of ANLI training-data terms. Reports format sensitivity and calibration limitations; it is not TypeSafe Jev weights.",
+      "status": "MIT code · public research-only adapter",
       "icon": "brain",
       "links": [
         {
@@ -15371,18 +15522,18 @@
       "date_source_field": "created_at",
       "date_source_timestamp": "2026-12-01T02:28:48Z",
       "date_note": "Repository creation, not an experiment date, package release date or model release date.",
-      "checked_on": "2026-12-02",
+      "checked_on": "2026-12-04",
       "cataloged_on": "2026-12-02",
       "artifact_verification": {
-        "method": "original_readme_and_license_via_github_api",
+        "method": "direct_hub_metadata_and_model_card",
+        "checked_on": "2026-12-04",
         "sources": [
-          "https://api.github.com/repos/plmxx/myjev",
-          "https://api.github.com/repos/plmxx/myjev/readme",
-          "https://api.github.com/repos/plmxx/myjev/license"
+          "https://huggingface.co/api/models/zhangleibj/myjev-4b-decision",
+          "https://huggingface.co/zhangleibj/myjev-4b-decision/raw/main/README.md",
+          "https://github.com/plmxx/myjev"
         ],
-        "checked_on": "2026-12-02",
-        "license_note": "MIT code license inspected. README and LICENSE explicitly mark weights research-only because ANLI training data is CC-BY-NC-4.0; this is author attribution, not an independently inspected Hub model license.",
-        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction. Exact model repository URL corroborated by author README. Hub DNS failure prevented direct inspection of checkpoint files, access state and model-card terms."
+        "scope": "Hub metadata is public and ungated, listing PEFT adapter_model.safetensors and MLX adapters.safetensors. Model card inspected; no adapter download or inference. Prior GitHub code/license inspection on 2026-12-02 retained.",
+        "license_note": "MIT code as previously verified. Hub card explicitly labels the adapter research-only (license: other), citing ANLI noncommercial training-data terms; not unrestricted open weights."
       },
       "id": "r1024"
     },
@@ -15391,7 +15542,7 @@
       "category": "Open-weight decision models",
       "title": "Open-systemone multimodal pointer-head implementation",
       "description": "Independent Qwen3.5-based implementation provides a bilinear pointer head, training code and a System One-compatible server for text and images. Author reports a 784-question transfer evaluation with weaker overall accuracy and slower long-context inference than hosted Jev. Supports Noul, Choice and Score but not Box; its architecture does not establish TypeSafe’s implementation.",
-      "status": "MIT code · author-linked weights",
+      "status": "MIT code · weight access unverified",
       "icon": "brain",
       "links": [
         {
@@ -15409,20 +15560,70 @@
       "date_source_field": "created_at",
       "date_source_timestamp": "2026-12-02T18:26:37Z",
       "date_note": "Repository creation, not an experiment date, package release date or model release date.",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "cataloged_on": "2026-12-03",
       "artifact_verification": {
-        "method": "original_readme_and_license_via_github_api",
+        "method": "prior_original_code_evidence_and_direct_hub_access_check",
         "sources": [
           "https://api.github.com/repos/collinrijock/open-systemone",
           "https://api.github.com/repos/collinrijock/open-systemone/readme",
-          "https://api.github.com/repos/collinrijock/open-systemone/license"
+          "https://api.github.com/repos/collinrijock/open-systemone/license",
+          "https://huggingface.co/api/models/CollinR/open-systemone-qwen3.5-9b-pointer",
+          "https://huggingface.co/CollinR/open-systemone-qwen3.5-9b-pointer/raw/main/README.md"
         ],
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "license_note": "MIT code license inspected; model and dataset terms remain separate.",
-        "scope": "Public metadata, README and license inspected. No installation, model download or independent benchmark reproduction. Exact model ID corroborated by author README. Hub DNS failure prevented direct inspection of weights, access restrictions and model license; no model-release date inferred."
+        "scope": "GitHub code metadata, README and MIT license were inspected on 2026-12-03; the exact Hub ID is author-linked. On 2026-12-04 both unauthenticated model metadata and raw README returned HTTP 401. This does not distinguish a private/nonexistent repository from restricted access and is not proof of a removed link. Weights, public download access and model license remain unverified."
       },
       "id": "r1029"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Jevma Gemma 4 E2B decision readout",
+      "description": "Independent text-only model prunes Gemma 4 E2B and adds a single-pass MLP readout for two to ten options. Publishes weights and training/serving code, removing vision, audio and language-generation heads. Author evaluation spans 231 public JevBench tasks, with much weaker accuracy on the hard subset than on easy tasks.",
+      "status": "Open weights and code · Apache-2.0",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/p-hoep/jevma-4-E2B-it"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/P-Hoep/Jevmma-2b"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/p-hoep/jevma-4-E2B-it",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-02T10:08:47.000Z",
+      "date_note": "Hugging Face repository creation timestamp; it does not establish when the model weights were first publicly released.",
+      "checked_on": "2026-12-04",
+      "cataloged_on": "2026-12-04",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_model_card_and_license",
+        "checked_on": "2026-12-04",
+        "sources": [
+          "https://huggingface.co/api/models/p-hoep/jevma-4-E2B-it",
+          "https://huggingface.co/p-hoep/jevma-4-E2B-it/raw/main/README.md",
+          "https://huggingface.co/p-hoep/jevma-4-E2B-it/raw/main/LICENSE",
+          "https://api.github.com/repos/P-Hoep/Jevmma-2b/readme",
+          "https://api.github.com/repos/P-Hoep/Jevmma-2b/license"
+        ],
+        "scope": "Public, ungated repository metadata, checkpoint filenames, original model card and license text inspected. No weight download or independent inference/benchmark reproduction.",
+        "license_note": "Apache-2.0 license text inspected for the model repository and the separate GitHub code repository."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 58,
+        "likes": 0,
+        "observed_on": "2026-12-04",
+        "source": "https://huggingface.co/api/models/p-hoep/jevma-4-E2B-it",
+        "note": "Hub-reported download window and likes, not lifetime users or independently measured adoption."
+      },
+      "id": "r1050"
     },
     {
       "id": "r070",
@@ -21358,6 +21559,40 @@
       "id": "r1030"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "DSPy versus Jev on facilities-support email classification",
+      "description": "Compares DeepSeek-backed DSPy classification and GEPA optimization with batched Jev questions, threshold fitting and question rewrites. Also explores DSPy ReAnchor and SideQuestions. Uses 66 training, 66 validation and 68 held-out emails; results concern this small task and depend on both question design and threshold selection.",
+      "status": "Open-source code · MIT",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Rhys-Lindmark/dspy-vs-jev"
+        }
+      ],
+      "date": "2026-12-03",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Rhys-Lindmark/dspy-vs-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-03T18:11:54Z",
+      "date_note": "Repository creation, not an experiment date, package release date or model release date.",
+      "checked_on": "2026-12-04",
+      "cataloged_on": "2026-12-04",
+      "artifact_verification": {
+        "method": "original_readme_and_license_via_github_api",
+        "checked_on": "2026-12-04",
+        "sources": [
+          "https://api.github.com/repos/Rhys-Lindmark/dspy-vs-jev",
+          "https://api.github.com/repos/Rhys-Lindmark/dspy-vs-jev/readme",
+          "https://api.github.com/repos/Rhys-Lindmark/dspy-vs-jev/license"
+        ],
+        "scope": "Public metadata, README and license text inspected. No installation, model download or independent experiment reproduction.",
+        "license_note": "MIT code license inspected; model and dataset terms remain separate."
+      },
+      "id": "r1046"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -25581,7 +25816,15 @@
         },
         {
           "label": "Dataset",
-          "url": "https://huggingface.co/datasets/andrewcheng12/jevidence-data"
+          "url": "https://huggingface.co/datasets/jeff-lab/jevidence-data"
+        },
+        {
+          "label": "Probe weights",
+          "url": "https://huggingface.co/jeff-lab/jevidence-probes"
+        },
+        {
+          "label": "Results",
+          "url": "https://huggingface.co/datasets/jeff-lab/jevidence-results"
         }
       ],
       "date": "2026-11-26",
@@ -25590,7 +25833,7 @@
       "date_source_field": "submission_history.v1",
       "date_source_timestamp": "2026-11-26T18:02:48Z",
       "date_note": "First arXiv submission, not a code, model or dataset release date.",
-      "checked_on": "2026-12-01",
+      "checked_on": "2026-12-04",
       "cataloged_on": "2026-12-01",
       "arxiv_id": "2611.36493",
       "authors": [
@@ -25600,15 +25843,20 @@
         "Radhakrishnan, Adityanarayanan"
       ],
       "artifact_verification": {
-        "method": "original_paper_and_available_author_artifacts",
-        "checked_on": "2026-12-01",
+        "method": "author_readme_and_direct_hub_artifact_cards",
+        "checked_on": "2026-12-04",
         "sources": [
-          "https://arxiv.org/abs/2611.36493",
-          "https://arxiv.org/html/2611.36493",
-          "https://github.com/andrewncheng/jevidence"
+          "https://github.com/andrewncheng/jevidence",
+          "https://api.github.com/repos/andrewncheng/jevidence/license",
+          "https://huggingface.co/api/models/jeff-lab/jevidence-probes",
+          "https://huggingface.co/jeff-lab/jevidence-probes/raw/main/README.md",
+          "https://huggingface.co/api/datasets/jeff-lab/jevidence-data",
+          "https://huggingface.co/datasets/jeff-lab/jevidence-data/raw/main/README.md",
+          "https://huggingface.co/api/datasets/jeff-lab/jevidence-results",
+          "https://huggingface.co/datasets/jeff-lab/jevidence-results/raw/main/README.md"
         ],
-        "scope": "Original abstract and relevant full-text sections inspected; no independent experiment reproduction. Author repository README inspected. Dataset identity corroborated by exact link in paper; Hub files and dataset license not directly inspected during DNS failure.",
-        "license_note": "MIT code license inspected; base models and datasets retain separate terms."
+        "scope": "Author README now links the jeff-lab namespace. Public, ungated metadata, artifact cards and file listings inspected for trained linear probes, data and results; these probes are not standalone language-model weights. Canonical data link updated from the earlier author namespace. No full dataset/model download, inference or experiment reproduction. Original paper date and evaluation description retained.",
+        "license_note": "MIT code license text inspected; probe card declares MIT. Dataset card retains mixed source-dataset licenses. Results card uses license: other / not-yet-chosen; no open license inferred. Base model terms remain separate."
       },
       "id": "r1018"
     },
@@ -30361,6 +30609,119 @@
       "id": "r1017"
     },
     {
+      "section": "4. Research papers",
+      "category": "Open and alternative decision-model methods",
+      "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+      "description": "Independent audio decision interface scores option tokens against a decision state, supporting variable-size choices and shared Noul/Score readouts. Tests two Qwen audio backbones and contrasts reimplemented fixed heads under matched training. English prompts, related backbones and dataset substitutions limit generalization; release links are author-provided and were not publicly retrievable.",
+      "status": "Preprint",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.04027"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.04027"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.04027"
+        },
+        {
+          "label": "Author-linked code",
+          "url": "https://github.com/idiap/optio-audio-jev"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/collections/Idiap/optio-audio-jev"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.04027",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-02T15:39:07Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-04",
+      "cataloged_on": "2026-12-04",
+      "arxiv_id": "2612.04027",
+      "authors": [
+        "Burdisso, Sergio",
+        "Watawana, Hasindri",
+        "Moreno-Galván, Diego A.",
+        "Kumar, Shashi",
+        "Labrak, Yanis",
+        "Sánchez-Cortés, Dairazalia",
+        "Villatoro-Tello, Esaú",
+        "Motlicek, Petr"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-04",
+        "sources": [
+          "https://arxiv.org/abs/2612.04027",
+          "https://arxiv.org/html/2612.04027",
+          "https://github.com/idiap/optio-audio-jev",
+          "https://huggingface.co/collections/Idiap/optio-audio-jev"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Exact code and collection URLs corroborated by original paper. GitHub metadata, README and license endpoints and the Hub collection page returned HTTP 404; public artifact availability was not established.",
+        "license_note": "Paper claims an Apache-2.0 release, but code/model license texts and downloadable weights could not be independently inspected."
+      },
+      "id": "r1051"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Open and alternative decision-model methods",
+      "title": "Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions",
+      "description": "Trains a vision interface while freezing an OpenJev receiver, then audits visual decisions with encoder substitutions and spatial interventions. Measures decision stability as well as decodability. Full-split results include development items and pretraining exposure is uncertain; the study does not fully isolate feature loss, interface distortion and receiver use.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.03252"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.03252"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.03252"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/staryzj/jev_visual"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.03252",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-02T06:28:32Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-04",
+      "cataloged_on": "2026-12-04",
+      "arxiv_id": "2612.03252",
+      "authors": [
+        "Zhu, Zhijie",
+        "Zhang, Youshan"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-04",
+        "sources": [
+          "https://arxiv.org/abs/2612.03252",
+          "https://arxiv.org/html/2612.03252",
+          "https://github.com/staryzj/jev_visual"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Public author repository metadata and README inspected; checkpoint release assets were not downloaded.",
+        "license_note": "MIT code license text inspected; this does not establish checkpoint or base-model terms."
+      },
+      "id": "r1052"
+    },
+    {
       "id": "r115",
       "section": "4. Research papers",
       "category": "Networking and edge systems",
@@ -33539,7 +33900,7 @@
       "date": "2026-11-23",
       "date_kind": "submitted",
       "date_source": "https://arxiv.org/abs/2611.31056",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "cataloged_on": "2026-11-25",
       "date_source_field": "submission_history.v1",
       "date_source_timestamp": "2026-11-23T17:18:23Z",
@@ -33551,13 +33912,16 @@
         "Wei, Pingtao"
       ],
       "artifact_verification": {
-        "method": "original_paper_indirect_hub_identity",
-        "checked_on": "2026-12-03",
+        "method": "original_paper_and_direct_hub_metadata",
+        "checked_on": "2026-12-04",
         "sources": [
           "https://arxiv.org/abs/2611.31056",
-          "https://arxiv.org/html/2611.31056"
+          "https://arxiv.org/html/2611.31056",
+          "https://huggingface.co/api/datasets/CaiZhiTech/DKnown-Jev-2",
+          "https://huggingface.co/datasets/CaiZhiTech/DKnown-Jev-2/raw/main/README.md"
         ],
-        "scope": "Inspected v2 (2026-11-27T07:05:04Z), retaining the first-submission date and existing evaluation summary. Section 4.1 states that the exact Hub dataset contains 972 evaluation instances in test.jsonl. Hub DNS failure prevented direct file, access-state or dataset-license inspection; public availability is author-attributed."
+        "scope": "Prior v2 paper inspection on 2026-12-03 retained, including its 972-instance evaluation claim. Hub metadata now returns HTTP 200 with public, ungated status and a test.jsonl file listing. The README path returns HTTP 404; this is a missing dataset card, not an unavailable dataset. Dataset contents and row count were not downloaded or independently verified.",
+        "license_note": "No dataset license established from the available metadata; no README card was available."
       }
     },
     {
@@ -34127,6 +34491,80 @@
         "license_note": "Apache-2.0 license text inspected; model and dataset terms remain separate."
       },
       "id": "r1044"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices",
+      "description": "Independent 4B decision model uses a shared adapter and profiles built from twenty observed choices to predict an individual’s purchasing preferences. Evaluates 397 held-out people and normalizes agreement by human retest consistency. The reported personalization and calibration results concern this study cohort and choice setting, not general human behavior.",
+      "status": "Preprint",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.03130"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.03130"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.03130"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.03130",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-02T04:29:51Z",
+      "date_note": "First arXiv submission, not a code, model or dataset release date.",
+      "checked_on": "2026-12-04",
+      "cataloged_on": "2026-12-04",
+      "arxiv_id": "2612.03130",
+      "authors": [
+        "Ye, Wanghao",
+        "Chen, Sihan",
+        "Tian, Bowei",
+        "Wang, Yiting",
+        "He, Shwai",
+        "Sun, Guoheng",
+        "Wang, Ziyi",
+        "Wang, Ziyao",
+        "He, Yexiao",
+        "Shen, Zheyu",
+        "Liu, Meng",
+        "Zhang, Yuning",
+        "Feng, Meng",
+        "Qian, Yanhong",
+        "Peng, Siyuan",
+        "Dai, Yilong",
+        "Duan, Zhenle",
+        "Liu, Joshua",
+        "Xiong, Lang",
+        "Liu, Zhaoyi",
+        "Jung, Daeun",
+        "Sarkar, Aditya",
+        "Pilevar, Parastoo",
+        "Gong, Xiaochuan",
+        "Zhu, Yancheng",
+        "Fan, Yingying",
+        "Wang, Qiong",
+        "Shah, Nikhil",
+        "Doo, Florence Xini",
+        "Qin, Hanzhang",
+        "Li, Ang"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_available_author_artifacts",
+        "checked_on": "2026-12-04",
+        "sources": [
+          "https://arxiv.org/abs/2612.03130",
+          "https://arxiv.org/html/2612.03130"
+        ],
+        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. No author release of code, model weights or data was established from the inspected paper. The cited Xiaooolong/vev repository is related work, not this paper’s implementation."
+      },
+      "id": "r1053"
     },
     {
       "id": "r126",
