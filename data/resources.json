@@ -33428,7 +33428,7 @@
           "https://api.github.com/repos/ys-qu/jev-ad/license"
         ],
         "scope": "Public author repository was created 2026-12-04T15:48:14Z. README matches the existing paper and project, but explicitly says code will be released. This is an announced implementation repository, not verified released experiment code. Original paper submission date retained.",
-        "license_note": "MIT license text exists in the repository; it does not establish that the promised implementation or model weights have been published."
+        "license_note": "Apache-2.0 license text exists in the repository; it does not establish that the promised implementation or model weights have been published."
       }
     },
     {
