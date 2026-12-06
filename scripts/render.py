@@ -59,7 +59,7 @@ sections = collections.defaultdict(lambda: collections.defaultdict(list))
 for resource in resources:
     sections[resource["section"]][resource["category"]].append(resource)
 
-papers = [r for r in resources if "arxiv_id" in r or "doi" in r]
+papers = [r for r in resources if r["section"] == "4. Research papers"]
 post_launch = sum(r["date"] >= data["scope_start"] for r in papers)
 earlier = len(papers) - post_launch
 for section, categories in sections.items():
@@ -196,7 +196,7 @@ for r in papers:
             "  title = {{" + r["title"].replace("&", r"\&") + "}},",
             "  author = {" + " and ".join(r["authors"]) + "},",
             "  year = {" + r["date"][:4] + "},",
-            "  doi = {" + r["doi"] + "},",
+            *(["  doi = {" + r["doi"] + "},"] if r.get("doi") else []),
             "  note = {" + r["status"] + "},",
             "  url = {" + r["links"][0]["url"] + "}",
             "}",
