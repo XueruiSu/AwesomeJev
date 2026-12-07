@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -8526,6 +8526,53 @@
       "id": "r1068"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Active Memory goal-conditioned context shaping",
+      "description": "Combines Jev step scoring, TracePress summarization and an external SQLite/FTS5 trace store to shape an agent’s working context. Author experiments cover attribution, database investigations and terminal tasks. On 21 paired Terminal-Bench tasks, the compressed arm used less input but solved 10 tasks versus 13 for raw history; the study does not isolate Jev’s contribution.",
+      "status": "Public code · license unverified",
+      "icon": "database",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kmad/active-memory"
+        },
+        {
+          "label": "Evaluation report",
+          "url": "https://github.com/kmad/active-memory/blob/main/REPORT.md"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/kmad/active-memory",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-06T21:45:28Z",
+      "date_note": "Repository creation, not an experiment date or package release date.",
+      "checked_on": "2026-12-07",
+      "cataloged_on": "2026-12-07",
+      "artifact_verification": {
+        "method": "original_readme_metadata_source_and_license_checks",
+        "checked_on": "2026-12-07",
+        "sources": [
+          "https://api.github.com/repos/kmad/active-memory",
+          "https://api.github.com/repos/kmad/active-memory/readme",
+          "https://api.github.com/repos/kmad/active-memory/license",
+          "https://api.github.com/repos/kmad/active-memory/git/trees/main?recursive=1",
+          "https://raw.githubusercontent.com/kmad/active-memory/main/src/active_memory/scorer.py",
+          "https://raw.githubusercontent.com/kmad/active-memory/main/REPORT.md"
+        ],
+        "scope": "Public metadata, original documentation, complete implementation-file listing and the Jev scoring/request source inspected. No installation, API inference or independent evaluation.",
+        "license_note": "Root license endpoint returned HTTP 404, and no repository-wide license file was found in the source listing. Public availability alone does not establish an open-source license."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-07",
+        "source": "https://api.github.com/repos/kmad/active-memory"
+      },
+      "id": "r1079"
+    },
+    {
       "id": "r055",
       "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
@@ -15693,9 +15740,9 @@
     {
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
-      "title": "Qwen-Audio-Jev Base and Tiny inference code",
-      "description": "Audio decision implementation with Choice, Noul and Score heads, HF loading, CLI and Python interfaces. Base handles complete recordings; Tiny also supports streaming decisions. Project documentation links Base and Tiny checkpoints. This is an independent audio decision implementation, not evidence that hosted TypeSafe Jev supports audio.",
-      "status": "MIT code · author-linked weights",
+      "title": "Qwen-Audio-Jev Base and Tiny models and runtimes",
+      "description": "Audio decision implementation with Choice, Noul and Score heads, public Base/Tiny checkpoints, HF loading and CLI/Python interfaces. Base handles complete recordings; Tiny also supports streaming. Author documentation links task-specific fine-tuning recipes and community CPU runtimes. This independent audio architecture does not establish audio support in hosted TypeSafe Jev.",
+      "status": "MIT code · CC-BY-NC-SA-4.0 weights",
       "icon": "phone",
       "links": [
         {
@@ -15712,11 +15759,11 @@
         },
         {
           "label": "Base weights",
-          "url": "https://huggingface.co/goodwin71/Qwen-Audio-Jev-Base"
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev"
         },
         {
           "label": "Tiny weights",
-          "url": "https://huggingface.co/goodwin71/Qwen-Audio-Jev-Tiny"
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny"
         }
       ],
       "date": "2026-11-29",
@@ -15725,21 +15772,31 @@
       "date_source_field": "created_at",
       "date_source_timestamp": "2026-11-29T15:18:00Z",
       "date_note": "Repository creation, not the date of experiments, later updates or a model release.",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "cataloged_on": "2026-11-30",
       "artifact_verification": {
-        "method": "project_documentation_and_indirect_first_party_weight_links",
+        "method": "author_readme_and_direct_canonical_hub_artifacts",
+        "checked_on": "2026-12-07",
         "sources": [
-          "https://api.github.com/repos/QwenAudio/Qwen-Audio-Jev/readme",
-          "https://github.com/QwenAudio/Qwen-Audio-Jev/blob/main/docs/huggingface.md",
-          "https://github.com/QwenAudio/Qwen-Audio-Jev/blob/main/THIRD_PARTY_NOTICES.md",
-          "https://github.com/QwenAudio/Qwen-Audio-Jev/blob/main/LICENSE"
+          "https://raw.githubusercontent.com/QwenAudio/Qwen-Audio-Jev/main/README.md",
+          "https://raw.githubusercontent.com/QwenAudio/Qwen-Audio-Jev/main/LICENSE",
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev/raw/main/README.md",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev/raw/main/LICENSE",
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny/raw/main/README.md",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny/raw/main/LICENSE"
         ],
-        "checked_on": "2026-11-30",
-        "license_note": "Original application code is MIT with separate bundled-component notices. Checkpoint licenses are not established by the code license; project notices defer to model packages.",
-        "scope": "Project download table corroborates both exact Hub IDs. Hub DNS failed, so files, access restrictions and checkpoint license texts were not directly inspected or downloaded. Repository creation is not a weight release date."
+        "scope": "Author README links both exact FunAudioLLM IDs. Public, ungated metadata, original model cards, checkpoint listings and license texts inspected. No weight download or inference. Original repository/paper dates and paper authors/results retained; November 30 Hub creation timestamps and current naming do not establish a new weight release.",
+        "license_note": "MIT application-code and CC-BY-NC-SA-4.0 weight license texts inspected. Bundled components and datasets retain separate notices."
       },
-      "id": "r1006"
+      "id": "r1006",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 259,
+        "observed_on": "2026-12-07",
+        "source": "https://api.github.com/repos/QwenAudio/Qwen-Audio-Jev"
+      }
     },
     {
       "section": "3. Infrastructure, models, and applications",
@@ -16107,6 +16164,227 @@
         "note": "Hub-reported download-window count and likes, not lifetime users."
       },
       "id": "r1070"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Jev-Tiny ESC-10 Choice-head specialist",
+      "description": "Adapts only the Choice head for ten environmental sound classes using source-grouped ESC-10 folds. The released checkpoint uses folds 1–3 for training, fold 4 for selection and fold 5 for testing; other held-out folds require their own heads. An optional post-SFT calibration run preserved labels but worsened both reported calibration metrics.",
+      "status": "Public weights · CC-BY-NC-SA-4.0",
+      "icon": "phone",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "Evaluation dataset",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-ESC10-CrossValidation"
+        },
+        {
+          "label": "Architecture paper",
+          "url": "https://arxiv.org/abs/2610.21614"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-06T15:30:12.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first public release of these weights or of the underlying model.",
+      "checked_on": "2026-12-07",
+      "cataloged_on": "2026-12-07",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_original_cards_and_author_code",
+        "checked_on": "2026-12-07",
+        "sources": [
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10/raw/main/README.md",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10/raw/main/LICENSE",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10/raw/main/LICENSE_CODE.txt",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-ESC10-CrossValidation/raw/main/README.md"
+        ],
+        "scope": "Public, ungated metadata, original cards and checkpoint/adapter file listings inspected. Author code links corroborate the artifacts. No binary download, model execution or independent reproduction.",
+        "license_note": "Weight LICENSE and separate MIT LICENSE_CODE.txt inspected; bundled components retain their own notices. The ESC-10 recordings retain source attribution and dataset terms."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 0,
+        "likes": 0,
+        "observed_on": "2026-12-07",
+        "source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1082"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Jev-Tiny Speech Commands Choice-head specialist",
+      "description": "Adapts the Choice head to ten English command words plus silence and unknown, with speaker-disjoint training and evaluation. Publishes native weights, CPU inference instructions and paired results on 4,890 official test paths. Most gains concern background and other-word rejection; quantized CPU inference changes some labels relative to native BF16.",
+      "status": "Public weights · CC-BY-NC-SA-4.0",
+      "icon": "phone",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "Evaluation dataset",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-Speech-Commands-v2-Test"
+        },
+        {
+          "label": "Architecture paper",
+          "url": "https://arxiv.org/abs/2610.21614"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-06T20:18:43.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first public release of these weights or of the underlying model.",
+      "checked_on": "2026-12-07",
+      "cataloged_on": "2026-12-07",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_original_cards_and_author_code",
+        "checked_on": "2026-12-07",
+        "sources": [
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands/raw/main/README.md",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands/raw/main/LICENSE",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands/raw/main/LICENSE_CODE.txt",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-Speech-Commands-v2-Test/raw/main/README.md"
+        ],
+        "scope": "Public, ungated metadata, original cards and checkpoint/adapter file listings inspected. Author code links corroborate the artifacts. No binary download, model execution or independent reproduction.",
+        "license_note": "Weight LICENSE and separate MIT LICENSE_CODE.txt inspected; bundled components retain their own notices. Speech Commands recordings are separately CC-BY-4.0."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 0,
+        "likes": 0,
+        "observed_on": "2026-12-07",
+        "source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1083"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Jev-Tiny CREMA-D listener-vote Noul adapter",
+      "description": "A 1,025-parameter Noul-head adapter estimates the fraction of audio-only listeners selecting happy for acted English clips, rather than the speaker’s internal emotion. Requires the original Tiny backbone. Actor-disjoint testing favors the adapter over a training-mean baseline, but the constant baseline wins on a separate eight-clip demo actor; pretraining overlap is unknown.",
+      "status": "Public adapter · CC-BY-NC-SA-4.0",
+      "icon": "phone",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "Evaluation dataset",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-CREMA-D-Listener-Votes"
+        },
+        {
+          "label": "Architecture paper",
+          "url": "https://arxiv.org/abs/2610.21614"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-06T23:37:19.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first public release of these weights or of the underlying model.",
+      "checked_on": "2026-12-07",
+      "cataloged_on": "2026-12-07",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_original_cards_and_author_code",
+        "checked_on": "2026-12-07",
+        "sources": [
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy/raw/main/README.md",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy/raw/main/LICENSE",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-CREMA-D-Listener-Votes/raw/main/README.md"
+        ],
+        "scope": "Public, ungated metadata, original cards and checkpoint/adapter file listings inspected. Author code links corroborate the artifacts. No binary download, model execution or independent reproduction.",
+        "license_note": "Adapter LICENSE specifies CC-BY-NC-SA-4.0 and MIT for score_joy.py. CREMA-D database and individual contents retain ODbL-1.0 and DbCL-1.0 terms; these are not replaced by the adapter license."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 0,
+        "likes": 0,
+        "observed_on": "2026-12-07",
+        "source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1084"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Independent Visual Jev 4B answer-supervised LoRA",
+      "description": "Single-seed reproduction trains a Qwen3-VL-4B LoRA with the vision tower frozen and reads answer probabilities from the language-model head. Publishes adapter deltas and a training notebook. Author results improve GQA and SNLI-VE, while TextVQA and a short TallyQA set do not improve; they do not establish broad parity with hosted Jev.",
+      "status": "Public adapter · Apache-2.0 declared",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/Janarthanan-Gnanamurthy/visual-jev-4b-raw"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Janarthanan-Gnanamurthy/visual-jev-4b-raw"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2609.25845"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/Janarthanan-Gnanamurthy/visual-jev-4b-raw",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-06T23:53:41.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first public release of these weights or of the underlying model.",
+      "checked_on": "2026-12-07",
+      "cataloged_on": "2026-12-07",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_original_cards_and_author_code",
+        "checked_on": "2026-12-07",
+        "sources": [
+          "https://huggingface.co/api/models/Janarthanan-Gnanamurthy/visual-jev-4b-raw",
+          "https://huggingface.co/Janarthanan-Gnanamurthy/visual-jev-4b-raw/raw/main/README.md",
+          "https://huggingface.co/Janarthanan-Gnanamurthy/visual-jev-4b-raw/raw/main/LICENSE",
+          "https://github.com/Janarthanan-Gnanamurthy/visual-jev-4b-raw"
+        ],
+        "scope": "Public, ungated metadata, original cards and checkpoint/adapter file listings inspected. Author code links corroborate the artifacts. No binary download, model execution or independent reproduction.",
+        "license_note": "Model card declares Apache-2.0 for adapter deltas; root Hub LICENSE returned HTTP 404. Repository README declares Apache-2.0 for the notebook but no root license file was found. Training data retain separate terms, including noncommercial research restrictions on Flickr30k-derived SNLI-VE."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 0,
+        "likes": 2,
+        "observed_on": "2026-12-07",
+        "source": "https://huggingface.co/api/models/Janarthanan-Gnanamurthy/visual-jev-4b-raw",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1085"
     },
     {
       "id": "r070",
@@ -22265,6 +22543,197 @@
       "id": "r1066"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Koopman forecasts with Jev uncertainty judgments",
+      "description": "Tests whether forecast-error bounds change Jev judgments of simulated actuator plans. The offline closed-loop benchmark uses a surrogate, not Jev. A separate four-panel pilot records 16 Jev connector calls: bounds changed probability scores but both arms selected the same plans. This small pilot establishes neither general calibration gains nor control safety.",
+      "status": "Open-source code · Apache-2.0",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/WSongMath/koopman-jev"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/WSongMath/koopman-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-06T18:29:54Z",
+      "date_note": "Repository creation, not an experiment date or package release date.",
+      "checked_on": "2026-12-07",
+      "cataloged_on": "2026-12-07",
+      "artifact_verification": {
+        "method": "original_readme_metadata_source_and_license_checks",
+        "checked_on": "2026-12-07",
+        "sources": [
+          "https://api.github.com/repos/WSongMath/koopman-jev",
+          "https://api.github.com/repos/WSongMath/koopman-jev/readme",
+          "https://api.github.com/repos/WSongMath/koopman-jev/license",
+          "https://api.github.com/repos/WSongMath/koopman-jev/git/trees/main?recursive=1",
+          "https://raw.githubusercontent.com/WSongMath/koopman-jev/main/koopman_jev/scoring.py"
+        ],
+        "scope": "Public metadata, original documentation, complete implementation-file listing and the Jev scoring/request source inspected. No installation, API inference or independent evaluation.",
+        "license_note": "Apache-2.0 code license text inspected; external data and models retain separate terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-07",
+        "source": "https://api.github.com/repos/WSongMath/koopman-jev"
+      },
+      "id": "r1080"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Fewer Calls synthetic insurance-page evaluation",
+      "description": "Uses hosted Jev to answer a fixed dental-insurance checklist from page text, routing missing or low-confidence answers to follow-up. On 100 fabricated patients and insurer pages, the author reports 973 of 1,010 present answers filled at a 90% cutoff with no wrong fills. Estimated avoided calls are not observed real-world workflow savings.",
+      "status": "Public code · license unverified",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/krtadev/fewer-calls"
+        },
+        {
+          "label": "Article",
+          "url": "https://krtadev.github.io/fewer-calls/"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/krtadev/fewer-calls",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-06T13:35:17Z",
+      "date_note": "Repository creation, not an experiment date or package release date.",
+      "checked_on": "2026-12-07",
+      "cataloged_on": "2026-12-07",
+      "artifact_verification": {
+        "method": "original_readme_metadata_source_and_license_checks",
+        "checked_on": "2026-12-07",
+        "sources": [
+          "https://api.github.com/repos/krtadev/fewer-calls",
+          "https://api.github.com/repos/krtadev/fewer-calls/readme",
+          "https://api.github.com/repos/krtadev/fewer-calls/license",
+          "https://api.github.com/repos/krtadev/fewer-calls/git/trees/main?recursive=1",
+          "https://raw.githubusercontent.com/krtadev/fewer-calls/main/code/src/jev.ts",
+          "https://krtadev.github.io/fewer-calls/"
+        ],
+        "scope": "Public metadata, original documentation, complete implementation-file listing and the Jev scoring/request source inspected. No installation, API inference or independent evaluation.",
+        "license_note": "Root license endpoint returned HTTP 404, and no repository-wide license file was found in the source listing. Public availability alone does not establish an open-source license."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-07",
+        "source": "https://api.github.com/repos/krtadev/fewer-calls"
+      },
+      "id": "r1081"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev-Tiny ESC-50 candidate-order evaluation",
+      "description": "Paired evaluation holds the waveform, checkpoint and question fixed across all 2,000 ESC-50 clips while rotating 50 candidate labels by 25 positions. The author records matching top labels on 117 clips, with full probability vectors and reproduction manifests. This tests two coupled option orders, not arbitrary permutations or isolated position effects; pretraining overlap is unknown.",
+      "status": "Public evaluation dataset · CC-BY-NC-3.0 declared",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-ESC50-Option-Order"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "Tiny model",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/datasets/FunAudioLLM/Jev-Tiny-ESC50-Option-Order",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-06T19:05:12.000Z",
+      "date_note": "Dataset repository creation, not the date of the original corpus, experiment or model release.",
+      "checked_on": "2026-12-07",
+      "cataloged_on": "2026-12-07",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_dataset_card_and_file_listing",
+        "checked_on": "2026-12-07",
+        "sources": [
+          "https://huggingface.co/api/datasets/FunAudioLLM/Jev-Tiny-ESC50-Option-Order",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-ESC50-Option-Order/raw/main/README.md",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-ESC50-Option-Order/raw/main/LICENSE",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        ],
+        "scope": "Public, ungated metadata, dataset card, protocol descriptions and file listings inspected; no full dataset download or independent inference.",
+        "license_note": "Dataset card declares CC-BY-NC-3.0 and retains source-corpus attribution. Root LICENSE returned HTTP 404, so this is a card declaration rather than an inspected standalone license text. Inference code is separately MIT."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 0,
+        "likes": 0,
+        "observed_on": "2026-12-07",
+        "source": "https://huggingface.co/api/datasets/FunAudioLLM/Jev-Tiny-ESC50-Option-Order",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1086"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Qwen-Audio-Jev NISQA live-call quality evaluation",
+      "description": "Publishes Base and Tiny predictions alongside 24 listener votes per clip for 232 German NISQA recordings, including 200 calls and 32 references. Controlled GPU comparisons and a separate Tiny CPU run show substantial upward bias in absolute quality scores despite some ranking agreement. Eight speakers and unknown pretraining overlap limit generalization.",
+      "status": "Public evaluation dataset · CC-BY-4.0 declared",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "Tiny model",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-06T21:34:32.000Z",
+      "date_note": "Dataset repository creation, not the date of the original corpus, experiment or model release.",
+      "checked_on": "2026-12-07",
+      "cataloged_on": "2026-12-07",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_dataset_card_and_file_listing",
+        "checked_on": "2026-12-07",
+        "sources": [
+          "https://huggingface.co/api/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation/raw/main/README.md",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation/raw/main/LICENSE",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        ],
+        "scope": "Public, ungated metadata, dataset card, protocol descriptions and file listings inspected; no full dataset download or independent inference.",
+        "license_note": "Dataset card declares CC-BY-4.0 and retains source-corpus attribution. Root LICENSE returned HTTP 404, so this is a card declaration rather than an inspected standalone license text. Inference code is separately MIT."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 0,
+        "likes": 0,
+        "observed_on": "2026-12-07",
+        "source": "https://huggingface.co/api/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1087"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -26488,15 +26957,15 @@
         },
         {
           "label": "Dataset",
-          "url": "https://huggingface.co/datasets/jeff-lab/jevidence-data"
+          "url": "https://huggingface.co/datasets/jevidence-lab/jevidence-data"
         },
         {
           "label": "Probe weights",
-          "url": "https://huggingface.co/jeff-lab/jevidence-probes"
+          "url": "https://huggingface.co/jevidence-lab/jevidence-probes"
         },
         {
           "label": "Results",
-          "url": "https://huggingface.co/datasets/jeff-lab/jevidence-results"
+          "url": "https://huggingface.co/datasets/jevidence-lab/jevidence-results"
         }
       ],
       "date": "2026-11-26",
@@ -26505,7 +26974,7 @@
       "date_source_field": "submission_history.v1",
       "date_source_timestamp": "2026-11-26T18:02:48Z",
       "date_note": "First arXiv submission, not a code, model or dataset release date.",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-07",
       "cataloged_on": "2026-12-01",
       "arxiv_id": "2611.36493",
       "authors": [
@@ -26515,20 +26984,22 @@
         "Radhakrishnan, Adityanarayanan"
       ],
       "artifact_verification": {
-        "method": "author_readme_and_direct_hub_artifact_cards",
-        "checked_on": "2026-12-04",
+        "method": "author_links_old_id_resolution_and_current_hub_cards",
+        "checked_on": "2026-12-07",
         "sources": [
-          "https://github.com/andrewncheng/jevidence",
-          "https://api.github.com/repos/andrewncheng/jevidence/license",
+          "https://raw.githubusercontent.com/andrewncheng/jevidence/main/README.md",
           "https://huggingface.co/api/models/jeff-lab/jevidence-probes",
-          "https://huggingface.co/jeff-lab/jevidence-probes/raw/main/README.md",
+          "https://huggingface.co/api/models/jevidence-lab/jevidence-probes",
+          "https://huggingface.co/jevidence-lab/jevidence-probes/raw/main/README.md",
           "https://huggingface.co/api/datasets/jeff-lab/jevidence-data",
-          "https://huggingface.co/datasets/jeff-lab/jevidence-data/raw/main/README.md",
+          "https://huggingface.co/api/datasets/jevidence-lab/jevidence-data",
+          "https://huggingface.co/datasets/jevidence-lab/jevidence-data/raw/main/README.md",
           "https://huggingface.co/api/datasets/jeff-lab/jevidence-results",
-          "https://huggingface.co/datasets/jeff-lab/jevidence-results/raw/main/README.md"
+          "https://huggingface.co/api/datasets/jevidence-lab/jevidence-results",
+          "https://huggingface.co/datasets/jevidence-lab/jevidence-results/raw/main/README.md"
         ],
-        "scope": "Author README now links the jeff-lab namespace. Public, ungated metadata, artifact cards and file listings inspected for trained linear probes, data and results; these probes are not standalone language-model weights. Canonical data link updated from the earlier author namespace. No full dataset/model download, inference or experiment reproduction. Original paper date and evaluation description retained.",
-        "license_note": "MIT code license text inspected; probe card declares MIT. Dataset card retains mixed source-dataset licenses. Results card uses license: other / not-yet-chosen; no open license inferred. Base model terms remain separate."
+        "scope": "All three author-linked jeff-lab metadata endpoints returned HTTP 200 with canonical IDs in jevidence-lab. Canonical URLs updated accordingly; public, ungated metadata and current cards inspected. This is a namespace change, not a new paper or weight release. No full artifact download or inference.",
+        "license_note": "Probe card declares MIT; data card retains mixed source licenses. Results card now explicitly declares CC-BY-SA-4.0, replacing the previously unresolved license declaration. The code MIT check from 2026-12-04 remains historical evidence; base models retain separate terms."
       },
       "id": "r1018"
     },
@@ -32996,9 +33467,17 @@
         {
           "label": "Demos",
           "url": "https://qwenaudio.github.io/qwen-audio-jev/"
+        },
+        {
+          "label": "Base weights",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev"
+        },
+        {
+          "label": "Tiny weights",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny"
         }
       ],
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "cataloged_on": "2026-10-16",
       "icon": "phone",
       "date_kind": "submitted",
@@ -33032,13 +33511,20 @@
       "date_source_timestamp": "2026-10-15T09:59:07Z",
       "metadata_note": "Author list checked against arXiv v2 (2026-10-22); the newer repository BibTeX lists a different, longer author set, which is not substituted for the arXiv record.",
       "artifact_verification": {
-        "method": "original_arxiv_record_and_project_repository",
-        "checked_on": "2026-11-30",
+        "method": "author_readme_and_direct_canonical_hub_artifacts",
+        "checked_on": "2026-12-07",
         "sources": [
-          "https://arxiv.org/abs/2610.21614",
-          "https://github.com/QwenAudio/Qwen-Audio-Jev"
+          "https://raw.githubusercontent.com/QwenAudio/Qwen-Audio-Jev/main/README.md",
+          "https://raw.githubusercontent.com/QwenAudio/Qwen-Audio-Jev/main/LICENSE",
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev/raw/main/README.md",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev/raw/main/LICENSE",
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny/raw/main/README.md",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny/raw/main/LICENSE"
         ],
-        "scope": "Updated paper authors from arXiv and added repository/demonstration links. Repository describes newer Base/Tiny artifacts; its benchmark values are not substituted for paper results."
+        "scope": "Author README links both exact FunAudioLLM IDs. Public, ungated metadata, original model cards, checkpoint listings and license texts inspected. No weight download or inference. Original repository/paper dates and paper authors/results retained; November 30 Hub creation timestamps and current naming do not establish a new weight release.",
+        "license_note": "MIT application-code and CC-BY-NC-SA-4.0 weight license texts inspected. Bundled components and datasets retain separate notices."
       }
     },
     {
