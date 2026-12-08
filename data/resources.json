@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -1065,6 +1065,49 @@
         "source": "https://hn.algolia.com/api/v1/search_by_date?query=%22Jev%22&tags=story",
         "url": "https://news.ycombinator.com/item?id=50648823"
       }
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Popular Hacker News discussions",
+      "title": "Contextwaise context-reduction discussion",
+      "description": "Show HN introduces Jev-assisted context reduction and discusses restoring omitted material through expand markers. A commenter reports fewer correct and fewer wrong answers after compression, with more abstentions; the author acknowledges that its benchmark does not yet separate errors from abstentions. These anecdotal results do not verify unchanged task performance.",
+      "status": "Community discussion",
+      "icon": "chat",
+      "links": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50792846"
+        },
+        {
+          "label": "Project",
+          "url": "https://contextwaise.com"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "submitted",
+      "date_source": "https://hn.algolia.com/api/v1/items/50792846",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-07T08:46:54.000Z",
+      "date_note": "Discussion submission date, not first product availability.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "original_discussion_and_project_page",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://hn.algolia.com/api/v1/items/50792846",
+          "https://contextwaise.com"
+        ],
+        "scope": "Original story, comments and project page inspected. No product trial or independent evaluation; discussion claims are attributed."
+      },
+      "attention": {
+        "platform": "Hacker News",
+        "points": 9,
+        "comments": 5,
+        "observed_on": "2026-12-08",
+        "source": "https://hn.algolia.com/api/v1/items/50792846"
+      },
+      "id": "r1102"
     },
     {
       "id": "r027",
@@ -8573,6 +8616,51 @@
       "id": "r1079"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "YoJo driving-video map-attribute review",
+      "description": "Combines Jev 1.14 questions, OCR and GPS-aligned driving frames to propose OpenStreetMap attribute corrections for human confirmation. Publishes pipeline code, question sets, maps and manuscript source. Own-drive video, labels and ledgers are described as separate releases whose link is still pending, limiting full result reproduction.",
+      "status": "Open-source code · MIT",
+      "icon": "compass",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/docilio/yojo"
+        },
+        {
+          "label": "Manuscript source",
+          "url": "https://github.com/docilio/yojo/tree/main/paper"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/docilio/yojo",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-07T12:29:56Z",
+      "date_note": "Repository creation, not an experiment date, manuscript publication or model release.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "original_documentation_metadata_license_and_tree",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://api.github.com/repos/docilio/yojo",
+          "https://github.com/docilio/yojo/blob/main/README.md",
+          "https://api.github.com/repos/docilio/yojo/git/trees/main?recursive=1",
+          "https://github.com/docilio/yojo/blob/main/LICENSE"
+        ],
+        "scope": "Original documentation, public repository metadata and complete source-file listing inspected. No code execution, model API calls or independent benchmark reproduction.",
+        "license_note": "Code license text inspected: MIT. Third-party models/data retain separate terms. Maps retain ODbL terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://api.github.com/repos/docilio/yojo"
+      },
+      "id": "r1090"
+    },
+    {
       "id": "r055",
       "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
@@ -15531,6 +15619,49 @@
       }
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Nexus SmallDecision 26B A4B v2",
+      "description": "Independent Gemma-based text decision model publishes weights and a standalone runtime. Author public-suite scores combine adaptation with a read-twice prompt layout, selected after observing public benchmarks; the adapter alone matches stock on that index. Runtime disagreements and public-set selection limit claims of generalization or private leaderboard equivalence.",
+      "status": "Public weights and runtime · Apache-2.0",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev"
+        }
+      ],
+      "date": "2026-11-21",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-11-21T04:16:40.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first weight release, current version launch or later evaluation date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_and_file_listing",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/models/nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev",
+          "https://huggingface.co/nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev/raw/main/README.md",
+          "https://huggingface.co/nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev/raw/main/LICENSE",
+          "https://huggingface.co/nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev/raw/main/nexus_systemone/LICENSE"
+        ],
+        "scope": "Public, ungated metadata, original model card, weight/adapter and inference-file listings inspected. No model execution or independent reproduction; published performance remains attributed to its author.",
+        "license_note": "Apache-2.0 model and standalone-runtime license texts inspected. Training sources retain their separate terms."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 123,
+        "likes": 2,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/models/nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1094"
+    },
+    {
       "id": "r968",
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
@@ -16168,6 +16299,49 @@
     {
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
+      "title": "Nexus TinyDecision L 1.7B v2",
+      "description": "Independent LFM3-based model returns probabilities over typed questions using reserved token rows and a read-twice layout. Publishes merged weights and a standalone runtime. Author public-suite results use a different reference runtime; short-prompt speed measurements on one RTX 5090 and noisy small-set calibration do not establish production performance.",
+      "status": "Public weights · LFM Open License v1.0",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/nexus-syntegra/Nexus-TinyDecision-L-1.7B-v2.0-SystemOne-Jev"
+        }
+      ],
+      "date": "2026-12-05",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/nexus-syntegra/Nexus-TinyDecision-L-1.7B-v2.0-SystemOne-Jev",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-05T04:37:15.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first weight release, current version launch or later evaluation date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_and_file_listing",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/models/nexus-syntegra/Nexus-TinyDecision-L-1.7B-v2.0-SystemOne-Jev",
+          "https://huggingface.co/nexus-syntegra/Nexus-TinyDecision-L-1.7B-v2.0-SystemOne-Jev/raw/main/README.md",
+          "https://huggingface.co/nexus-syntegra/Nexus-TinyDecision-L-1.7B-v2.0-SystemOne-Jev/raw/main/LICENSE",
+          "https://huggingface.co/nexus-syntegra/Nexus-TinyDecision-L-1.7B-v2.0-SystemOne-Jev/raw/main/nexus_tinydecision/LICENSE"
+        ],
+        "scope": "Public, ungated metadata, original model card, weight/adapter and inference-file listings inspected. No model execution or independent reproduction; published performance remains attributed to its author.",
+        "license_note": "LFM Open License v1.0 weight text and separate Apache-2.0 runtime text inspected. Weight terms include revenue-dependent commercial conditions; this is not an unrestricted Apache-2.0 model."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 42,
+        "likes": 1,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/models/nexus-syntegra/Nexus-TinyDecision-L-1.7B-v2.0-SystemOne-Jev",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1093"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
       "title": "Jev-Tiny ESC-10 Choice-head specialist",
       "description": "Adapts only the Choice head for ten environmental sound classes using source-grouped ESC-10 folds. The released checkpoint uses folds 1–3 for training, fold 4 for selection and fold 5 for testing; other held-out folds require their own heads. An optional post-SFT calibration run preserved labels but worsened both reported calibration metrics.",
       "status": "Public weights · CC-BY-NC-SA-4.0",
@@ -16385,6 +16559,196 @@
         "note": "Hub-reported download-window count and likes, not lifetime users."
       },
       "id": "r1085"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Inkling-Jev typed-decision LoRA",
+      "description": "Independent Inkling-2-Mini LoRA exposes Noul, Choice and Score through first-token option probabilities and a bundled endpoint handler. Publishes adapter weights. Most author evaluations use stratified slices and comparisons include published baselines; calibration and benchmark claims have not been independently reproduced.",
+      "status": "Public adapter · Apache-2.0 declared",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/perelman020306/Inkling-Jev"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/perelman020306/Inkling-Jev",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-07T23:12:42.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first weight release, current version launch or later evaluation date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_and_file_listing",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/models/perelman020306/Inkling-Jev",
+          "https://huggingface.co/perelman020306/Inkling-Jev/raw/main/README.md",
+          "https://huggingface.co/perelman020306/Inkling-Jev/raw/main/LICENSE"
+        ],
+        "scope": "Public, ungated metadata, original model card, weight/adapter and inference-file listings inspected. No model execution or independent reproduction; published performance remains attributed to its author.",
+        "license_note": "Card declares Apache-2.0; root LICENSE returned HTTP 404. No separate license text for the bundled handler was established."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 0,
+        "likes": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/models/perelman020306/Inkling-Jev",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1092"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Jev-Tiny NISQA live-call Score-head adapter",
+      "description": "Fits only the Score head on English telephone recordings to estimate five-level perceived speech quality. On 232 held-out German clips, author results improve over original Tiny and a training-fitted affine calibration baseline. Requires the original Tiny backbone; eight test speakers and unknown pretraining overlap limit transfer to other listening conditions.",
+      "status": "Public adapter · CC-BY-NC-SA-4.0",
+      "icon": "phone",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "Evaluation dataset",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-07T13:00:28.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first weight release, current version launch or later evaluation date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_and_file_listing",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live/raw/main/README.md",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live/raw/main/LICENSE",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live/raw/main/LICENSE_CODE.txt"
+        ],
+        "scope": "Public, ungated metadata, original model card, weight/adapter and inference-file listings inspected. No model execution or independent reproduction; published performance remains attributed to its author.",
+        "license_note": "CC-BY-NC-SA-4.0 head license and separate MIT code text inspected. Source recordings retain their own attribution and licensing."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 0,
+        "likes": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1095"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Jev-Tiny MInDS-14 banking-intent adapter",
+      "description": "Trains a Choice head on 397 en-US recordings for 14 spoken banking intents and compares both heads on 1,329 held-out en-US, en-GB and en-AU clips. Published head deltas require original Tiny. Some direct-debit cases regress; speaker identities, accents and pretraining overlap are unknown, and out-of-category or live banking calls were not tested.",
+      "status": "Public adapter · CC-BY-NC-SA-4.0",
+      "icon": "phone",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-MInDS14-en-US"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        },
+        {
+          "label": "Evaluation dataset",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-MInDS14-Intent-Evaluation"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-MInDS14-en-US",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-07T10:48:19.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first weight release, current version launch or later evaluation date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_and_file_listing",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-MInDS14-en-US",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-MInDS14-en-US/raw/main/README.md",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-MInDS14-en-US/raw/main/LICENSE",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev",
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-MInDS14-en-US/raw/main/LICENSE_CODE.txt",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-MInDS14-Intent-Evaluation/raw/main/README.md"
+        ],
+        "scope": "Public, ungated metadata, original model card, weight/adapter and inference-file listings inspected. No model execution or independent reproduction; published performance remains attributed to its author.",
+        "license_note": "CC-BY-NC-SA-4.0 head license and separate MIT code text inspected. MInDS-14 recordings are separately CC-BY-4.0."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 0,
+        "likes": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-MInDS14-en-US",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1096"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "RSI O Jev 9B decision checkpoint",
+      "description": "Qwen3.5-9B derivative preserves causal attention and uses cross-entropy plus Brier-loss fine-tuning for typed decisions. Publishes a merged checkpoint and a frozen Qev inference reference with release hashes. Historical public text and vision index scores are separate author reports; sequential inference branches are not a single joint multi-question evaluation.",
+      "status": "Public weights and inference code · Apache-2.0",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/jun-axi-2024/rsi-o-jev-9b"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/jun-axi-2024/rsi-o-jev-9b",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-07T07:59:35.000Z",
+      "date_note": "Hugging Face repository creation; not proof of the first weight release, current version launch or later evaluation date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_and_file_listing",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/models/jun-axi-2024/rsi-o-jev-9b",
+          "https://huggingface.co/jun-axi-2024/rsi-o-jev-9b/raw/main/README.md",
+          "https://huggingface.co/jun-axi-2024/rsi-o-jev-9b/raw/main/LICENSE",
+          "https://huggingface.co/jun-axi-2024/rsi-o-jev-9b/raw/main/inference/LICENSE"
+        ],
+        "scope": "Public, ungated metadata, original model card, weight/adapter and inference-file listings inspected. No model execution or independent reproduction; published performance remains attributed to its author.",
+        "license_note": "Apache-2.0 model and bundled Qev code license texts inspected. No binary download or independent verification of the published checkpoint hash."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 8,
+        "likes": 1,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/models/jun-axi-2024/rsi-o-jev-9b",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1097"
     },
     {
       "id": "r070",
@@ -20563,6 +20927,52 @@
       }
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev Agent Workflows evaluation inputs",
+      "description": "Six author-released datasets test skill selection, GUI spatial judgments, dialogue feedback, search routing, molecular screening and symbolic embodied actions. Prepared requests keep reference labels separate from model inputs. Dialogue uses a 533-turn corrected-label set while an earlier 4,114-turn file remains available; these task-specific tests do not establish general agent competence.",
+      "status": "Public dataset · Apache-2.0 declared",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/wuuuuuz/Jev-Agent-Workflows"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Wuzheng02/Jev-Agent-Workflows"
+        }
+      ],
+      "date": "2026-10-29",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/datasets/wuuuuuz/Jev-Agent-Workflows",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-10-29T06:17:09.000Z",
+      "date_note": "Dataset repository creation, not a model release, paper submission or experiment date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_original_dataset_card_and_files",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/datasets/wuuuuuz/Jev-Agent-Workflows",
+          "https://huggingface.co/datasets/wuuuuuz/Jev-Agent-Workflows/raw/main/README.md",
+          "https://github.com/Wuzheng02/Jev-Agent-Workflows"
+        ],
+        "scope": "Public, ungated metadata, dataset cards, protocol descriptions and file listings inspected. No full dataset download or independent evaluation.",
+        "license_note": "Dataset card declares Apache-2.0 and preserves an upstream SRA-Bench MIT notice; other source datasets retain separate rights. GitHub root LICENSE returned HTTP 404, so no repository-wide code license was established."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 68,
+        "likes": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/datasets/wuuuuuz/Jev-Agent-Workflows",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1101"
+    },
+    {
       "id": "r688",
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
@@ -21777,6 +22187,53 @@
       }
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "JevEmbed V2 typed-decision training data",
+      "description": "Publishes 5.9 million training questions for embedding-based Choice, Noul and Score decisions, with source provenance and group-preserving splits. The split named test is validation from the same construction process, not a separately collected benchmark. Rows mix synthetic and source-derived supervision and retain per-source licensing constraints.",
+      "status": "Public dataset · Mixed source licenses",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/HIT-TMG/JevEmbed-Data-V2"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/HITsz-TMG/JevEmbed"
+        }
+      ],
+      "date": "2026-11-18",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/datasets/HIT-TMG/JevEmbed-Data-V2",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-11-18T11:18:16.000Z",
+      "date_note": "Dataset repository creation, not a model release, paper submission or experiment date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_original_dataset_card_and_files",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/datasets/HIT-TMG/JevEmbed-Data-V2",
+          "https://huggingface.co/datasets/HIT-TMG/JevEmbed-Data-V2/raw/main/README.md",
+          "https://github.com/HITsz-TMG/JevEmbed",
+          "https://huggingface.co/datasets/HIT-TMG/JevEmbed-Data-V2/raw/main/docs/LICENSES.md"
+        ],
+        "scope": "Public, ungated metadata, dataset cards, protocol descriptions and file listings inspected. No full dataset download or independent evaluation.",
+        "license_note": "Source-license document inspected, including noncommercial and share-alike sources. Separate JevEmbed code is Apache-2.0; that does not replace dataset terms."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 157,
+        "likes": 2,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/datasets/HIT-TMG/JevEmbed-Data-V2",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1098"
+    },
+    {
       "id": "r906",
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
@@ -22634,8 +23091,8 @@
     {
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
-      "title": "Jev-Tiny ESC-50 candidate-order evaluation",
-      "description": "Paired evaluation holds the waveform, checkpoint and question fixed across all 2,000 ESC-50 clips while rotating 50 candidate labels by 25 positions. The author records matching top labels on 117 clips, with full probability vectors and reproduction manifests. This tests two coupled option orders, not arbitrary permutations or isolated position effects; pretraining overlap is unknown.",
+      "title": "Qwen-Audio-Jev ESC-50 candidate-order evaluations",
+      "description": "Paired evaluations rotate 50 candidate labels across all 2,000 ESC-50 clips with waveform, checkpoint and question fixed. A later comparison adds Base to the original Tiny study; Base retains its top label on 406 clips and Tiny on 117. Averaging both orders changes accuracy, but two coupled orders do not isolate arbitrary permutation effects; pretraining overlap is unknown.",
       "status": "Public evaluation dataset · CC-BY-NC-3.0 declared",
       "icon": "scales",
       "links": [
@@ -22650,6 +23107,10 @@
         {
           "label": "Tiny model",
           "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny"
+        },
+        {
+          "label": "Base/Tiny comparison",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-ESC50-Base-Tiny-Option-Order"
         }
       ],
       "date": "2026-12-06",
@@ -22658,19 +23119,18 @@
       "date_source_field": "createdAt",
       "date_source_timestamp": "2026-12-06T19:05:12.000Z",
       "date_note": "Dataset repository creation, not the date of the original corpus, experiment or model release.",
-      "checked_on": "2026-12-07",
+      "checked_on": "2026-12-08",
       "cataloged_on": "2026-12-07",
       "artifact_verification": {
-        "method": "direct_hub_metadata_dataset_card_and_file_listing",
-        "checked_on": "2026-12-07",
+        "method": "original_and_extended_dataset_cards_and_metadata",
+        "checked_on": "2026-12-08",
         "sources": [
-          "https://huggingface.co/api/datasets/FunAudioLLM/Jev-Tiny-ESC50-Option-Order",
           "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-ESC50-Option-Order/raw/main/README.md",
-          "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-ESC50-Option-Order/raw/main/LICENSE",
-          "https://github.com/QwenAudio/Qwen-Audio-Jev"
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-ESC50-Base-Tiny-Option-Order/raw/main/README.md",
+          "https://huggingface.co/api/datasets/FunAudioLLM/Jev-ESC50-Base-Tiny-Option-Order"
         ],
-        "scope": "Public, ungated metadata, dataset card, protocol descriptions and file listings inspected; no full dataset download or independent inference.",
-        "license_note": "Dataset card declares CC-BY-NC-3.0 and retains source-corpus attribution. Root LICENSE returned HTTP 404, so this is a card declaration rather than an inspected standalone license text. Inference code is separately MIT."
+        "scope": "Author-linked extended comparison and public, ungated metadata inspected. Original Tiny dataset and its repository-creation date retained. No independent inference.",
+        "license_note": "Both cards declare CC-BY-NC-3.0 with ESC-50 attribution; source WAVs remain hosted by the original corpus. Model and code licenses remain separate."
       },
       "attention": {
         "platform": "Hugging Face",
@@ -22686,7 +23146,7 @@
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
       "title": "Qwen-Audio-Jev NISQA live-call quality evaluation",
-      "description": "Publishes Base and Tiny predictions alongside 24 listener votes per clip for 232 German NISQA recordings, including 200 calls and 32 references. Controlled GPU comparisons and a separate Tiny CPU run show substantial upward bias in absolute quality scores despite some ranking agreement. Eight speakers and unknown pretraining overlap limit generalization.",
+      "description": "Publishes Base and Tiny predictions with 24 listener votes per clip for 232 German NISQA recordings. Retains the original uncalibrated runs and adds native/C++ comparisons with a separately trained Tiny Score head. Original scores show substantial upward bias; adaptation improves this held-out sample, but eight speakers and unknown pretraining overlap limit generalization.",
       "status": "Public evaluation dataset · CC-BY-4.0 declared",
       "icon": "scales",
       "links": [
@@ -22701,6 +23161,10 @@
         {
           "label": "Tiny model",
           "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny"
+        },
+        {
+          "label": "Adapted Score head",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live"
         }
       ],
       "date": "2026-12-06",
@@ -22709,19 +23173,18 @@
       "date_source_field": "createdAt",
       "date_source_timestamp": "2026-12-06T21:34:32.000Z",
       "date_note": "Dataset repository creation, not the date of the original corpus, experiment or model release.",
-      "checked_on": "2026-12-07",
+      "checked_on": "2026-12-08",
       "cataloged_on": "2026-12-07",
       "artifact_verification": {
-        "method": "direct_hub_metadata_dataset_card_and_file_listing",
-        "checked_on": "2026-12-07",
+        "method": "updated_original_dataset_card_and_adapter_metadata",
+        "checked_on": "2026-12-08",
         "sources": [
-          "https://huggingface.co/api/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation",
           "https://huggingface.co/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation/raw/main/README.md",
-          "https://huggingface.co/datasets/FunAudioLLM/Jev-NISQA-LIVETALK-Evaluation/raw/main/LICENSE",
-          "https://github.com/QwenAudio/Qwen-Audio-Jev"
+          "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live/raw/main/README.md",
+          "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live"
         ],
-        "scope": "Public, ungated metadata, dataset card, protocol descriptions and file listings inspected; no full dataset download or independent inference.",
-        "license_note": "Dataset card declares CC-BY-4.0 and retains source-corpus attribution. Root LICENSE returned HTTP 404, so this is a card declaration rather than an inspected standalone license text. Inference code is separately MIT."
+        "scope": "Updated dataset card and author-linked adapter checked; original baseline measurements and dataset creation date retained. Public adapter listings inspected, without inference.",
+        "license_note": "Dataset card retains CC-BY-4.0 source attribution. Separate adapter is CC-BY-NC-SA-4.0, with MIT code; inspected license texts do not change the corpus terms."
       },
       "attention": {
         "platform": "Hugging Face",
@@ -22732,6 +23195,221 @@
         "note": "Hub-reported download-window count and likes, not lifetime users."
       },
       "id": "r1087"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Fastbrowse with Jev versus direct Luna",
+      "description": "Compares Fastbrowse with Jev action selection and Luna planning against direct Luna/Playwright on 20 mock-site tasks, three attempts each. Author traces show lower time and model cost but 53/60 passes versus 58/60. Both runs share prompts and graders; different browser-control stacks prevent attributing the difference to Jev alone.",
+      "status": "Public code · license unverified",
+      "icon": "browser",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/m13v/fastbrowse-jev-vs-luna"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/m13v/fastbrowse-jev-vs-luna",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-07T22:28:56Z",
+      "date_note": "Repository creation, not an experiment date, manuscript publication or model release.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "original_documentation_metadata_license_and_tree",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://api.github.com/repos/m13v/fastbrowse-jev-vs-luna",
+          "https://github.com/m13v/fastbrowse-jev-vs-luna/blob/main/README.md",
+          "https://api.github.com/repos/m13v/fastbrowse-jev-vs-luna/git/trees/main?recursive=1",
+          "https://github.com/m13v/fastbrowse-jev-vs-luna/blob/main/LICENSE"
+        ],
+        "scope": "Original documentation, public repository metadata and complete source-file listing inspected. No code execution, model API calls or independent benchmark reproduction.",
+        "license_note": "Root LICENSE returned HTTP 404. The vendored Fastbrowse MIT license does not establish terms for the new experiment code."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://api.github.com/repos/m13v/fastbrowse-jev-vs-luna"
+      },
+      "id": "r1088"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Proof-screen Jev strategy and step checks",
+      "description": "MCP plugin screens mathematical claims, proof strategies and quoted steps with Jev. Publishes a 103-item benchmark whose labels were generated by an AI assistant without human review. Checking a known broken step repairs paired-case errors, but that protocol supplies the error location and does not establish general proof verification.",
+      "status": "Open-source code · MIT",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/WSongMath/proof-screen-jev"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/WSongMath/proof-screen-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-07T09:42:52Z",
+      "date_note": "Repository creation, not an experiment date, manuscript publication or model release.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "original_documentation_metadata_license_and_tree",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://api.github.com/repos/WSongMath/proof-screen-jev",
+          "https://github.com/WSongMath/proof-screen-jev/blob/main/README.md",
+          "https://api.github.com/repos/WSongMath/proof-screen-jev/git/trees/main?recursive=1",
+          "https://github.com/WSongMath/proof-screen-jev/blob/main/LICENSE"
+        ],
+        "scope": "Original documentation, public repository metadata and complete source-file listing inspected. No code execution, model API calls or independent benchmark reproduction.",
+        "license_note": "Code license text inspected: MIT. Third-party models/data retain separate terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://api.github.com/repos/WSongMath/proof-screen-jev"
+      },
+      "id": "r1089"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "PGuard-Jev frozen-backbone decision probe",
+      "description": "Trains an 86M-parameter probe over a frozen Qwen3.5-4B backbone for Open-Jev Choice, Noul and Score tasks. Reported performance varies with score-scale size and prompt rendering differs from the reference model. Training/evaluation code is public, but the README-linked pretrained-output directory is absent from the inspected repository tree.",
+      "status": "Open-source code · Apache-2.0",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lanzer-tree/PGuard-Jev"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/lanzer-tree/PGuard-Jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-07T05:49:01Z",
+      "date_note": "Repository creation, not an experiment date, manuscript publication or model release.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "original_documentation_metadata_license_and_tree",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://api.github.com/repos/lanzer-tree/PGuard-Jev",
+          "https://github.com/lanzer-tree/PGuard-Jev/blob/main/README.md",
+          "https://api.github.com/repos/lanzer-tree/PGuard-Jev/git/trees/main?recursive=1",
+          "https://github.com/lanzer-tree/PGuard-Jev/blob/main/LICENSE"
+        ],
+        "scope": "Original documentation, public repository metadata and complete source-file listing inspected. No code execution, model API calls or independent benchmark reproduction. No public pretrained probe file was established: the documented output/jev_probe_option_full directory is absent, and the download helper fetches a supplied backbone ID.",
+        "license_note": "Code license text inspected: Apache-2.0. Third-party models/data retain separate terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://api.github.com/repos/lanzer-tree/PGuard-Jev"
+      },
+      "id": "r1091"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev-Tiny avatar turn-policy replay",
+      "description": "Replays 23 selected recordings through a community INT8 Tiny model and a pinned avatar turn manager with speaking state off or on. All six stop utterances open turns while idle but are suppressed while speaking. This diagnoses the combined model/policy behavior on a small selected sample; it does not measure live network or conversation performance.",
+      "status": "Public dataset · CC-BY-4.0 declared",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-Voice-Turn-Replay"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/datasets/FunAudioLLM/Jev-Tiny-Voice-Turn-Replay",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-07T10:10:48.000Z",
+      "date_note": "Dataset repository creation, not a model release, paper submission or experiment date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_original_dataset_card_and_files",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/datasets/FunAudioLLM/Jev-Tiny-Voice-Turn-Replay",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-Tiny-Voice-Turn-Replay/raw/main/README.md",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        ],
+        "scope": "Public, ungated metadata, dataset cards, protocol descriptions and file listings inspected. No full dataset download or independent evaluation.",
+        "license_note": "Dataset card declares CC-BY-4.0 and retains Speech Commands/AMI attribution. Application code and model weights have separate terms."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 16,
+        "likes": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/datasets/FunAudioLLM/Jev-Tiny-Voice-Turn-Replay",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1099"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Qwen-Audio-Jev Taiwan Mandarin listener-preference study",
+      "description": "Compares Base and Tiny with 74 listener ballots over 71 TTS pairs using crossed audio/option orders. On 66 non-tie ballots, Base agrees 42 times and Tiny 33, while always choosing the fixed B recording agrees 43 times. Repeated sentences, unknown independent-listener count and differing model runtimes limit conclusions.",
+      "status": "Public dataset · CC-BY-4.0 declared",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/FunAudioLLM/Jev-TTS-Listener-Preference-zh-TW"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/datasets/FunAudioLLM/Jev-TTS-Listener-Preference-zh-TW",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-07T08:31:40.000Z",
+      "date_note": "Dataset repository creation, not a model release, paper submission or experiment date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_original_dataset_card_and_files",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://huggingface.co/api/datasets/FunAudioLLM/Jev-TTS-Listener-Preference-zh-TW",
+          "https://huggingface.co/datasets/FunAudioLLM/Jev-TTS-Listener-Preference-zh-TW/raw/main/README.md",
+          "https://github.com/QwenAudio/Qwen-Audio-Jev"
+        ],
+        "scope": "Public, ungated metadata, dataset cards, protocol descriptions and file listings inspected. No full dataset download or independent evaluation.",
+        "license_note": "Dataset card declares CC-BY-4.0 for repackaged source audio and votes with attribution. Checkpoint licenses remain separate."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "downloads": 14,
+        "likes": 0,
+        "observed_on": "2026-12-08",
+        "source": "https://huggingface.co/api/datasets/FunAudioLLM/Jev-TTS-Listener-Preference-zh-TW",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1100"
     },
     {
       "id": "r086",
@@ -27249,6 +27927,109 @@
       "id": "r1076"
     },
     {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "description": "JASCO combines Jev 1.13 confidence, a stronger DeepSeek judge and selectively revealed reference labels to adapt online cascade thresholds. Evaluations replay fixed benchmark pools in 100 orders. Its conditional asymptotic error bound assumes i.i.d. data; it is not a finite-sample guarantee under distribution shift, and human feedback is simulated.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06384"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.06384"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.06384v1"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Liuyiquan461/JASCO"
+        }
+      ],
+      "date": "2026-12-03",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.06384",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-03T15:45:20Z",
+      "date_note": "First arXiv submission, not an artifact release or indexing date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "arxiv_id": "2612.06384",
+      "authors": [
+        "Liu, Yiquan",
+        "Chang, Sheng",
+        "Gao, Webo",
+        "Hu, Zirui",
+        "Zhang, Zheng"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_investigation",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://arxiv.org/abs/2612.06384",
+          "https://arxiv.org/html/2612.06384v1",
+          "https://github.com/Liuyiquan461/JASCO",
+          "https://api.github.com/repos/Liuyiquan461/JASCO/git/trees/main?recursive=1"
+        ],
+        "scope": "Original paper, author-linked repository README and source listing inspected. Released workflow replays cached outputs with no API calls; no independent reproduction.",
+        "license_note": "Public code, but root LICENSE returned HTTP 404 and no repository-wide license file was found. Benchmark data and provider terms remain separate."
+      },
+      "id": "r1108"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
+      "description": "Studies typed probabilities as semantic measurements, distinguishing calibration from discrimination and missing-evidence uncertainty. Training experiments show that temperature scaling can correct aggregate confidence without restoring lost ranking information. Choice tests on balanced tasks find persistent confidence after evidence removal in Jev and open models; they do not generalize directly to Noul predicates.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07552"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.07552"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.07552v1"
+        }
+      ],
+      "date": "2026-12-04",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.07552",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-04T14:30:03Z",
+      "date_note": "First arXiv submission, not an artifact release or indexing date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "arxiv_id": "2612.07552",
+      "authors": [
+        "Sifa, Rafet",
+        "Ramamurthy, Rajkumar",
+        "Deußer, Tobias",
+        "Berghaus, David"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_investigation",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://arxiv.org/abs/2612.07552",
+          "https://arxiv.org/html/2612.07552v1"
+        ],
+        "scope": "Original abstract, submission history, relevant methods, results and limitations inspected. No independent reproduction. No author implementation release established from original links and targeted searches.",
+        "license_note": "Paper availability does not establish code, model or dataset licenses."
+      },
+      "id": "r1104"
+    },
+    {
       "id": "r101",
       "section": "4. Research papers",
       "category": "Robustness and security",
@@ -28790,6 +29571,52 @@
         "license_note": "Paper terms do not establish code, model or dataset reuse rights."
       },
       "id": "r1075"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Robustness and security",
+      "title": "Evaluating Jev for LLM Moderation and Cascaded Guardrails",
+      "description": "Tests pinned Jev 1.13 against two rerun moderation baselines and selective Qwen3Guard cascades. Prompt cascading improves some matched results, whereas response cascading does not. Policy wording and thresholds matter: hard benign prompts trigger many false positives, and separate instruction fields still permit fake-verdict attacks in the tested setting.",
+      "status": "Preprint",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07408"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.07408"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.07408v1"
+        }
+      ],
+      "date": "2026-12-04",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.07408",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-04T12:51:23Z",
+      "date_note": "First arXiv submission, not an artifact release or indexing date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "arxiv_id": "2612.07408",
+      "authors": [
+        "Karakadioglu, Tugrahan",
+        "Ozcan, Deniz"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_investigation",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://arxiv.org/abs/2612.07408",
+          "https://arxiv.org/html/2612.07408v1"
+        ],
+        "scope": "Original abstract, submission history, relevant methods, results and limitations inspected. No independent reproduction. No author implementation release established from original links and targeted searches.",
+        "license_note": "Paper availability does not establish code, model or dataset licenses."
+      },
+      "id": "r1106"
     },
     {
       "id": "r104",
@@ -30835,6 +31662,126 @@
         "license_note": "Paper terms do not establish code, model or dataset reuse rights."
       },
       "id": "r1077"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
+      "description": "Trains an independent Jev-style video controller to choose Silence, Hold or Response, invoking a separate frozen generator only when needed. Whole-episode RL tunes response timing. Reported speedups are amortized over streaming decisions; transfer to unseen generators and some task subsets loses quality. Public release covers inference and controller weights, not training data/code.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07612"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.07612"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.07612v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://bliplive.salesforceresearch.ai/blip-live-jev/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SalesforceAIResearch/BLIPLiveJev"
+        },
+        {
+          "label": "Controller weights",
+          "url": "https://huggingface.co/Salesforce/BLIP-Live-Jev"
+        }
+      ],
+      "date": "2026-12-04",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.07612",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-04T15:05:35Z",
+      "date_note": "First arXiv submission, not an artifact release or indexing date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "arxiv_id": "2612.07612",
+      "authors": [
+        "Ranasinghe, Kanchana",
+        "Panagopoulou, Artemis",
+        "Zhao, Wenting",
+        "Heinecke, Shelby",
+        "Wang, Huan",
+        "Savarese, Silvio",
+        "Zhou, Honglu"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_investigation",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://arxiv.org/abs/2612.07612",
+          "https://arxiv.org/html/2612.07612v1",
+          "https://bliplive.salesforceresearch.ai/blip-live-jev/",
+          "https://github.com/SalesforceAIResearch/BLIPLiveJev",
+          "https://huggingface.co/Salesforce/BLIP-Live-Jev",
+          "https://huggingface.co/api/models/Salesforce/BLIP-Live-Jev",
+          "https://huggingface.co/Salesforce/BLIP-Live-Jev/raw/main/LICENSE_SCOPE.md",
+          "https://huggingface.co/Salesforce/BLIP-Live-Jev/raw/main/LICENSE-WEIGHTS.txt",
+          "https://raw.githubusercontent.com/SalesforceAIResearch/BLIPLiveJev/main/LICENSE.txt"
+        ],
+        "scope": "Original paper and author project links inspected. Public, ungated Hub metadata and merged controller shard/pointer listings inspected; GitHub provides inference/evaluation, excluding training code and data. No binary download or inference.",
+        "license_note": "Apache-2.0 code license and CC-BY-NC-4.0 controller modifications/pointer license texts inspected. Bundled Qwen base materials retain Apache-2.0 terms under the explicit license-scope document."
+      },
+      "id": "r1103"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "ReMind: Selective Memory Access for Streaming Video Understanding",
+      "description": "Uses independent Jev-Vision and Valen-style typed modules to route streaming-video queries and select historical frames before generative answering. Fine-tuning adapts routing and answering while preserving frame selection. Reported latency improvements depend on the routed workload; heuristic event segmentation and linearly growing history limit lifelong-stream scalability.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07124"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.07124"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.07124v1"
+        }
+      ],
+      "date": "2026-12-04",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.07124",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-04T09:16:51Z",
+      "date_note": "First arXiv submission, not an artifact release or indexing date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "arxiv_id": "2612.07124",
+      "authors": [
+        "Lu, Yi",
+        "Feng, Yutong",
+        "Bu, Tong",
+        "Wang, Zhebo",
+        "Yu, Zhaofei",
+        "Li, Ge"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_investigation",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://arxiv.org/abs/2612.07124",
+          "https://arxiv.org/html/2612.07124v1"
+        ],
+        "scope": "Original abstract, submission history, relevant methods, results and limitations inspected. No independent reproduction. No author implementation release established from original links and targeted searches.",
+        "license_note": "Paper availability does not establish code, model or dataset licenses."
+      },
+      "id": "r1107"
     },
     {
       "id": "r110",
@@ -36240,6 +37187,60 @@
         "license_note": "Apache-2.0 code license text inspected. Clinical source-data access and reuse remain governed by separate PhysioNet terms."
       },
       "id": "r1063"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
+      "description": "Evaluates Jev on medical exams and 69 lung-cancer management scenarios. Reordering choices has little effect, but replacing the correct answer with an exclusion option sharply lowers accuracy. Clinical ranking uses low-similarity distractors and does not recover every valid option; examination performance and retrospective vignettes do not establish clinical safety.",
+      "status": "Preprint",
+      "icon": "heart",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07479"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.07479"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.07479v1"
+        }
+      ],
+      "date": "2026-12-04",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.07479",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-04T13:44:06Z",
+      "date_note": "First arXiv submission, not an artifact release or indexing date.",
+      "checked_on": "2026-12-08",
+      "cataloged_on": "2026-12-08",
+      "arxiv_id": "2612.07479",
+      "authors": [
+        "Zheng, Xiangyu",
+        "He, Jiayi",
+        "Deng, Jiaming",
+        "Liu, Hao",
+        "Sun, Zewen",
+        "Li, Yun",
+        "Wang, Jun",
+        "Zhao, Jing",
+        "Tang, Yongqiang",
+        "Chen, Xiuyuan"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_investigation",
+        "checked_on": "2026-12-08",
+        "sources": [
+          "https://arxiv.org/abs/2612.07479",
+          "https://arxiv.org/html/2612.07479v1"
+        ],
+        "scope": "Original abstract, submission history, relevant methods, results and limitations inspected. No independent reproduction. No author implementation release established from original links and targeted searches.",
+        "license_note": "Paper availability does not establish code, model or dataset licenses."
+      },
+      "id": "r1105"
     },
     {
       "id": "r126",
