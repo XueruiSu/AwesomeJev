@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -10750,6 +10750,62 @@
       "date_source": "https://strandsagents.com/blog/introducing-strands-decider/"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Atlas3D JEV-27B-VL quantizations",
+      "description": "GGUF, FP8 and NVFP4 conversions of the independent autotrust model preserve its typed decision readout. The GGUF build requires a bundled llama.cpp patch. Author tests find more decision disagreements at four bits; small decision-head samples do not establish general equivalence, generation quality or measured V100 performance.",
+      "status": "Public weights · Apache-2.0",
+      "icon": "chip",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/Atlas3D/JEV-27B-VL-GGUF"
+        },
+        {
+          "label": "FP8",
+          "url": "https://huggingface.co/Atlas3D/JEV-27B-VL-FP8"
+        },
+        {
+          "label": "NVFP4",
+          "url": "https://huggingface.co/Atlas3D/JEV-27B-VL-NVFP4"
+        }
+      ],
+      "date": "2026-10-02",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/Atlas3D/JEV-27B-VL-GGUF",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-10-02T23:09:50.000Z",
+      "date_note": "Creation of the primary Hugging Face repository, not proof of first weight publication or the date of a later revision. Companion quantizations have their own repository histories.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_checks_and_file_listing",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://huggingface.co/api/models/Atlas3D/JEV-27B-VL-GGUF",
+          "https://huggingface.co/Atlas3D/JEV-27B-VL-GGUF/raw/main/README.md",
+          "https://huggingface.co/Atlas3D/JEV-27B-VL-GGUF/raw/main/LICENSE",
+          "https://huggingface.co/api/models/Atlas3D/JEV-27B-VL-FP8",
+          "https://huggingface.co/Atlas3D/JEV-27B-VL-FP8/raw/main/README.md",
+          "https://huggingface.co/Atlas3D/JEV-27B-VL-FP8/raw/main/LICENSE",
+          "https://huggingface.co/api/models/Atlas3D/JEV-27B-VL-NVFP4",
+          "https://huggingface.co/Atlas3D/JEV-27B-VL-NVFP4/raw/main/README.md",
+          "https://huggingface.co/Atlas3D/JEV-27B-VL-NVFP4/raw/main/LICENSE"
+        ],
+        "scope": "Public, ungated metadata, original model cards and checkpoint/quantization listings inspected. No weight downloads, custom-code execution or independent benchmark reproduction.",
+        "license_note": "Apache-2.0 weight license texts inspected for all three repositories. GGUF card identifies its llama.cpp patch as modifying MIT code; no independent license audit of that patch. Weight licensing does not replace upstream runtime terms."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "likes": 10,
+        "downloads": 5286,
+        "observed_on": "2026-12-09",
+        "source": "https://huggingface.co/api/models/Atlas3D/JEV-27B-VL-GGUF",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1109"
+    },
+    {
       "id": "r135",
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
@@ -15230,6 +15286,56 @@
       }
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "MiniCPM-OCR-Jev Paretrix quantizations",
+      "description": "Mixed-precision GGUF conversions of the OCR correctness verifier include a quantized vision projector. Author comparisons use 300 JevOCRBench rows, single-question inference and an RTX 4060; file-size, accuracy and agreement tradeoffs are protocol-specific. Reported star tiers are the quantizer’s own empirical criteria, not independent certification.",
+      "status": "Public weights · Apache-2.0 declared",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/Soulfate24/MiniCPM-OCR-Jev-Paretrix-GGUF"
+        },
+        {
+          "label": "Base verifier",
+          "url": "https://huggingface.co/openbmb/MiniCPM-OCR-Jev"
+        },
+        {
+          "label": "Quantization suite",
+          "url": "https://huggingface.co/Soulfate24/Paretrix_Quantization_Suite"
+        }
+      ],
+      "date": "2026-11-15",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/Soulfate24/MiniCPM-OCR-Jev-Paretrix-GGUF",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-11-15T14:07:22.000Z",
+      "date_note": "Creation of the primary Hugging Face repository, not proof of first weight publication or the date of a later revision. Companion quantizations have their own repository histories.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_checks_and_file_listing",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://huggingface.co/api/models/Soulfate24/MiniCPM-OCR-Jev-Paretrix-GGUF",
+          "https://huggingface.co/Soulfate24/MiniCPM-OCR-Jev-Paretrix-GGUF/raw/main/README.md",
+          "https://huggingface.co/Soulfate24/MiniCPM-OCR-Jev-Paretrix-GGUF/raw/main/LICENSE"
+        ],
+        "scope": "Public, ungated metadata, original model cards and checkpoint/quantization listings inspected. No weight downloads, custom-code execution or independent benchmark reproduction.",
+        "license_note": "Card declares Apache-2.0; root LICENSE returned HTTP 404. Quantized GGUF and projector files are listed. No separate suite or runtime code license was established by this model check."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "likes": 0,
+        "downloads": 4100,
+        "observed_on": "2026-12-09",
+        "source": "https://huggingface.co/api/models/Soulfate24/MiniCPM-OCR-Jev-Paretrix-GGUF",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1110"
+    },
+    {
       "id": "r886",
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
@@ -16200,7 +16306,7 @@
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
       "title": "JevAgent BALROG supervised game checkpoint",
-      "description": "Independent multimodal decision checkpoint fine-tuned on demonstrations from six BALROG games, using a 255-way action readout. Public shard and custom-inference listings are available. The card reports game progress but retains placeholder paper and code links; its exact SFT dataset link is corroborated by the card, while direct dataset metadata access returned HTTP 401.",
+      "description": "Independent multimodal decision checkpoint fine-tuned on six BALROG games, with a 255-way FP32 readout and a 16,384-token default input limit. Public weights initialize the later Crafter RL model. The author-linked SFT dataset still returns HTTP 401, so its identity is corroborated without establishing public download access.",
       "status": "Public weights · CC-BY-NC-4.0 declared",
       "icon": "brain",
       "links": [
@@ -16211,6 +16317,10 @@
         {
           "label": "SFT dataset",
           "url": "https://huggingface.co/datasets/taoszhang/JevAgent-SFT"
+        },
+        {
+          "label": "Crafter RL successor",
+          "url": "https://huggingface.co/taoszhang/JevAgent-BALROG-Crafter-RL-27B"
         }
       ],
       "date": "2026-12-04",
@@ -16219,25 +16329,26 @@
       "date_source_field": "createdAt",
       "date_source_timestamp": "2026-12-04T02:35:48.000Z",
       "date_note": "Hugging Face repository creation; this is not proof of the first public release of the weights.",
-      "checked_on": "2026-12-06",
+      "checked_on": "2026-12-09",
       "cataloged_on": "2026-12-06",
       "artifact_verification": {
         "method": "direct_hub_metadata_model_card_and_linked_artifacts",
-        "checked_on": "2026-12-06",
+        "checked_on": "2026-12-09",
         "sources": [
           "https://huggingface.co/api/models/taoszhang/JevAgent-BALROG-SFT-27B",
           "https://huggingface.co/taoszhang/JevAgent-BALROG-SFT-27B/raw/main/README.md",
           "https://huggingface.co/taoszhang/JevAgent-BALROG-SFT-27B/raw/main/LICENSE",
-          "https://huggingface.co/api/datasets/taoszhang/JevAgent-SFT"
+          "https://huggingface.co/api/datasets/taoszhang/JevAgent-SFT",
+          "https://huggingface.co/taoszhang/JevAgent-BALROG-Crafter-RL-27B"
         ],
-        "scope": "Public, ungated model metadata, original card and checkpoint/code listings inspected. No weight download, custom-code execution or independent evaluation. Linked dataset identity can be established by the author card without proving download access.",
+        "scope": "Updated model card, public ungated metadata and checkpoint/code file listing inspected. Current card specifies FP32 readout and 16,384-token default limit. Dataset API and card both return HTTP 401; this does not establish deletion. No weights or restricted data downloaded, no code executed.",
         "license_note": "Model card declares noncommercial CC-BY-NC-4.0 terms; root LICENSE returned HTTP 404. No separate custom inference-code license was established. Dataset availability and terms were not verified from its HTTP 401 response."
       },
       "attention": {
         "platform": "Hugging Face",
-        "downloads": 20,
+        "downloads": 30,
         "likes": 0,
-        "observed_on": "2026-12-06",
+        "observed_on": "2026-12-09",
         "source": "https://huggingface.co/api/models/taoszhang/JevAgent-BALROG-SFT-27B",
         "note": "Hub-reported download-window count and likes, not lifetime users."
       },
@@ -16749,6 +16860,140 @@
         "note": "Hub-reported download-window count and likes, not lifetime users."
       },
       "id": "r1097"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "JevAgent GUI supervised decision checkpoint",
+      "description": "Independent mobile-UI model adapts the JevAgent base to AndroidControl and AndroidWorld demonstrations. Scores supplied UI-operation candidates from screenshots, visible nodes and interaction history in one pass. Publishes checkpoint shards and custom inference code; candidate quality and environment execution remain outside the classifier.",
+      "status": "Public weights · CC-BY-NC-4.0 declared",
+      "icon": "phone",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/taoszhang/JevAgent-GUI-SFT-27B"
+        }
+      ],
+      "date": "2026-12-08",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/taoszhang/JevAgent-GUI-SFT-27B",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-08T09:30:45.000Z",
+      "date_note": "Creation of the primary Hugging Face repository, not proof of first weight publication or the date of a later revision. Companion quantizations have their own repository histories.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_checks_and_file_listing",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://huggingface.co/api/models/taoszhang/JevAgent-GUI-SFT-27B",
+          "https://huggingface.co/taoszhang/JevAgent-GUI-SFT-27B/raw/main/README.md",
+          "https://huggingface.co/taoszhang/JevAgent-GUI-SFT-27B/raw/main/LICENSE"
+        ],
+        "scope": "Public, ungated metadata, original model cards and checkpoint/quantization listings inspected. No weight downloads, custom-code execution or independent benchmark reproduction.",
+        "license_note": "Card declares the stated weight license; root LICENSE returned HTTP 404. No separate bundled inference-code license was established. Upstream models and training data retain their own terms."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "likes": 0,
+        "downloads": 0,
+        "observed_on": "2026-12-09",
+        "source": "https://huggingface.co/api/models/taoszhang/JevAgent-GUI-SFT-27B",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1111"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "JevAgent GUI reinforcement-learning checkpoint",
+      "description": "Mobile-UI decision model initialized from JevAgent GUI SFT and refined through online environment interaction. Publishes merged weights, a typed candidate readout and custom inference files. The model card establishes the training lineage and interface, without independently verified general GUI-success claims.",
+      "status": "Public weights · CC-BY-NC-4.0 declared",
+      "icon": "phone",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/taoszhang/JevAgent-GUI-RL-27B"
+        },
+        {
+          "label": "SFT initialization",
+          "url": "https://huggingface.co/taoszhang/JevAgent-GUI-SFT-27B"
+        }
+      ],
+      "date": "2026-12-08",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/taoszhang/JevAgent-GUI-RL-27B",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-08T10:20:38.000Z",
+      "date_note": "Creation of the primary Hugging Face repository, not proof of first weight publication or the date of a later revision. Companion quantizations have their own repository histories.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_checks_and_file_listing",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://huggingface.co/api/models/taoszhang/JevAgent-GUI-RL-27B",
+          "https://huggingface.co/taoszhang/JevAgent-GUI-RL-27B/raw/main/README.md",
+          "https://huggingface.co/taoszhang/JevAgent-GUI-RL-27B/raw/main/LICENSE"
+        ],
+        "scope": "Public, ungated metadata, original model cards and checkpoint/quantization listings inspected. No weight downloads, custom-code execution or independent benchmark reproduction.",
+        "license_note": "Card declares the stated weight license; root LICENSE returned HTTP 404. No separate bundled inference-code license was established. Upstream models and training data retain their own terms."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "likes": 0,
+        "downloads": 0,
+        "observed_on": "2026-12-09",
+        "source": "https://huggingface.co/api/models/taoszhang/JevAgent-GUI-RL-27B",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1112"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "JevAgent Crafter reinforcement-learning checkpoint",
+      "description": "Independent game decision model initialized from BALROG SFT and optimized through online Crafter interaction. Scores candidate actions using a frame, inventory and interaction history. Public weights and custom inference files are available; task-specific reinforcement learning does not establish performance across all BALROG games.",
+      "status": "Public weights · CC-BY-NC-4.0 declared",
+      "icon": "gamepad",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/taoszhang/JevAgent-BALROG-Crafter-RL-27B"
+        },
+        {
+          "label": "SFT initialization",
+          "url": "https://huggingface.co/taoszhang/JevAgent-BALROG-SFT-27B"
+        }
+      ],
+      "date": "2026-12-08",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/taoszhang/JevAgent-BALROG-Crafter-RL-27B",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-08T13:28:12.000Z",
+      "date_note": "Creation of the primary Hugging Face repository, not proof of first weight publication or the date of a later revision. Companion quantizations have their own repository histories.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_license_checks_and_file_listing",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://huggingface.co/api/models/taoszhang/JevAgent-BALROG-Crafter-RL-27B",
+          "https://huggingface.co/taoszhang/JevAgent-BALROG-Crafter-RL-27B/raw/main/README.md",
+          "https://huggingface.co/taoszhang/JevAgent-BALROG-Crafter-RL-27B/raw/main/LICENSE"
+        ],
+        "scope": "Public, ungated metadata, original model cards and checkpoint/quantization listings inspected. No weight downloads, custom-code execution or independent benchmark reproduction.",
+        "license_note": "Card declares the stated weight license; root LICENSE returned HTTP 404. No separate bundled inference-code license was established. Upstream models and training data retain their own terms."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "likes": 0,
+        "downloads": 0,
+        "observed_on": "2026-12-09",
+        "source": "https://huggingface.co/api/models/taoszhang/JevAgent-BALROG-Crafter-RL-27B",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1113"
     },
     {
       "id": "r070",
@@ -23412,6 +23657,93 @@
       "id": "r1100"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Diffusion-model typed control in ViZDoom",
+      "description": "Tests masked-slot legal-action scoring with three independent diffusion VLMs and an OpenJEV baseline. Publishes a control harness, replay checks and local experiment reports. Paused-simulation gains do not transfer to wall-clock play, and a strong chunking result is reproduced by a fixed action cycle rather than model understanding.",
+      "status": "Open-source code · MIT",
+      "icon": "gamepad",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/harryslimes/open-jev-diffusion"
+        },
+        {
+          "label": "Experiment report",
+          "url": "https://github.com/harryslimes/open-jev-diffusion/blob/main/research/final_report.md"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/harryslimes/open-jev-diffusion",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-07T03:54:07Z",
+      "date_note": "Repository creation, not the date of experiments or historical reports included in the repository.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "artifact_verification": {
+        "method": "original_readme_metadata_license_and_complete_tree",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/harryslimes/open-jev-diffusion",
+          "https://github.com/harryslimes/open-jev-diffusion/blob/main/README.md",
+          "https://api.github.com/repos/harryslimes/open-jev-diffusion/git/trees/main?recursive=1",
+          "https://github.com/harryslimes/open-jev-diffusion/blob/main/LICENSE",
+          "https://github.com/harryslimes/open-jev-diffusion/blob/main/research/final_report.md"
+        ],
+        "scope": "Original documentation and public file listing inspected; no code execution, restricted-archive access or independent result reproduction.",
+        "license_note": "MIT code license text inspected; upstream model weights and game assets retain separate terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-09",
+        "source": "https://api.github.com/repos/harryslimes/open-jev-diffusion"
+      },
+      "id": "r1115"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev compiler-schedule selection evaluation",
+      "description": "Evaluates Jev for TVM schedule selection on TenSet and XLA tile selection on TpuGraphs, with context ablations and scripts for fresh experiments. Saved ranking archives require an Illinois institutional Google account, so the public code alone does not provide unrestricted replay of all reported results.",
+      "status": "Public code · license unverified",
+      "icon": "chip",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/changju784/jev-ml-compiler-eval"
+        }
+      ],
+      "date": "2026-12-08",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/changju784/jev-ml-compiler-eval",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-08T22:26:47Z",
+      "date_note": "Repository creation, not the date of experiments or historical reports included in the repository.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "artifact_verification": {
+        "method": "original_readme_metadata_license_and_complete_tree",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/changju784/jev-ml-compiler-eval",
+          "https://github.com/changju784/jev-ml-compiler-eval/blob/main/README.md",
+          "https://api.github.com/repos/changju784/jev-ml-compiler-eval/git/trees/main?recursive=1",
+          "https://github.com/changju784/jev-ml-compiler-eval/blob/main/LICENSE"
+        ],
+        "scope": "Original documentation and public file listing inspected; no code execution, restricted-archive access or independent result reproduction.",
+        "license_note": "Root LICENSE returned HTTP 404 and no root license was established from the complete tree. Dataset and restricted result-archive terms remain separate."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-09",
+        "source": "https://api.github.com/repos/changju784/jev-ml-compiler-eval"
+      },
+      "id": "r1114"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -28030,6 +28362,64 @@
       "id": "r1104"
     },
     {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost",
+      "description": "Compares seven decision models and two LLM judges on 8,496 rubric evaluations of simulated clinical conversations. Jev 1.14 shows high agreement with the reference labels, but grading uses English translations, one physician and two students; no harmful-management penalty is triggered. Public scores/code exclude the full transcripts, cases and rubric text.",
+      "status": "Preprint",
+      "icon": "heart",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.09244"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.09244"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.09244v1"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CRASH-Lab/indic-bench/tree/public"
+        }
+      ],
+      "date": "2026-12-05",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.09244",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-05T23:35:42Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "arxiv_id": "2612.09244",
+      "authors": [
+        "Gangadharan, Anirudh",
+        "Pallala, Rakesh",
+        "Gangadharan, Anjali",
+        "Niom, Telcia",
+        "Agrawal, Disha",
+        "Agrawal, Anurag",
+        "Datta, Suvrankar"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://arxiv.org/abs/2612.09244",
+          "https://arxiv.org/html/2612.09244v1",
+          "https://github.com/CRASH-Lab/indic-bench/tree/public",
+          "https://raw.githubusercontent.com/CRASH-Lab/indic-bench/public/README.md",
+          "https://raw.githubusercontent.com/CRASH-Lab/indic-bench/public/LICENSE"
+        ],
+        "scope": "Author-linked public branch, complete source tree, original README and license inspected. Scores and scripts are public; transcripts, rubrics and patient cases are withheld. No rerun.",
+        "license_note": "MIT code license inspected. README declares CC-BY-4.0 for released scores; withheld benchmark material is not established as open data."
+      },
+      "id": "r1120"
+    },
+    {
       "id": "r101",
       "section": "4. Research papers",
       "category": "Robustness and security",
@@ -29617,6 +30007,53 @@
         "license_note": "Paper availability does not establish code, model or dataset licenses."
       },
       "id": "r1106"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Robustness and security",
+      "title": "Can Decision Models Authorize Actions Safely When Visual Relations Change?",
+      "description": "Tests ten configurations on held-out paired visual authorization tasks where relations and jointly required conditions change. Jev can approve after one condition is repaired while another remains unmet; verified facts trade some unsafe approvals for false blocks. The synthetic templates diagnose relation/constraint errors without identifying internal mechanisms or deployment safety.",
+      "status": "Preprint",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10068"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.10068"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.10068v1"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.10068",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-06T22:36:26Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "arxiv_id": "2612.10068",
+      "authors": [
+        "Ma, Yaoshuai",
+        "Meng, Jingxiang",
+        "Bhardwaj, Yash"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://arxiv.org/abs/2612.10068",
+          "https://arxiv.org/html/2612.10068v1"
+        ],
+        "scope": "Original paper, first-submission history, methods/results and limitations inspected. No independent reproduction. No author implementation release was established from original links and targeted discovery.",
+        "license_note": "Paper access does not establish code, dataset or model licensing."
+      },
+      "id": "r1118"
     },
     {
       "id": "r104",
@@ -31564,6 +32001,60 @@
     {
       "section": "4. Research papers",
       "category": "Agent memory, routing, and control",
+      "title": "gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research",
+      "description": "Uses a Jev yes/no router to select expert skills before scientific agent sessions. On four gravitational-wave tasks, large libraries suppress relevant skill loading and routing restores much of the benefit for a weaker model. Results depend on curated skills, the tested task library and harness; frontier models gain less, and the Jev alias is unpinned.",
+      "status": "Preprint",
+      "icon": "flask",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10543"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.10543"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.10543v1"
+        },
+        {
+          "label": "Skill library",
+          "url": "https://github.com/tousifislam/gwSkills"
+        }
+      ],
+      "date": "2026-12-02",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.10543",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-02T16:03:02Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "arxiv_id": "2612.10543",
+      "authors": [
+        "Islam, Tousif",
+        "Zhou, Zihan",
+        "Wadekar, Digvijay"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://arxiv.org/abs/2612.10543",
+          "https://arxiv.org/html/2612.10543v1",
+          "https://github.com/tousifislam/gwSkills",
+          "https://github.com/tousifislam/gwSkills/blob/main/README.md",
+          "https://github.com/tousifislam/gwSkills/blob/main/LICENSE"
+        ],
+        "scope": "Original paper and its linked skill library, complete tree and license inspected. Library availability is not a claim that every experiment artifact or checkpoint is bundled. No scientific-agent execution.",
+        "license_note": "Repository license splits Python code under MIT and other content under CC-BY-4.0; third-party material retains applicable terms."
+      },
+      "id": "r1123"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
       "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
       "description": "Benchmarks agent teams in a real-time puzzle platformer and MMO raids, contrasting live clocks with paused inference. Its Jev-style mode scores actions and message tokens on open models rather than calling hosted TypeSafe Jev. Compact scoring improves responsiveness but constrains communication; interface and control-stack co-design complicate model-only comparisons.",
       "status": "Preprint",
@@ -31782,6 +32273,181 @@
         "license_note": "Paper availability does not establish code, model or dataset licenses."
       },
       "id": "r1107"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+      "description": "Adapts an independent Qwen-based Jev-style selector to choose motion segments from a shared human/robot action representation, then executes them with a world action model. Bare-hand prompting avoids paired human-robot training data, but parallel-jaw assumptions and multi-second control rounds limit scope. Only part of the code is released; checkpoints remain planned.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.09104"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.09104"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.09104v1"
+        },
+        {
+          "label": "Project",
+          "url": "https://primorlee.github.io/JEV-WAM/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/primorLee/JEV-WAM"
+        },
+        {
+          "label": "Model release plan",
+          "url": "https://huggingface.co/wenqqqq/JEV-WAM"
+        }
+      ],
+      "date": "2026-12-05",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.09104",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-05T18:28:36Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "arxiv_id": "2612.09104",
+      "authors": [
+        "Li, Wenzhen",
+        "Ma, Weitao",
+        "Zhang, Chenxu",
+        "Wu, Xiaofang",
+        "Huang, Haojian",
+        "Huang, Qiang",
+        "Zhao, Qichao",
+        "Song, Yixing",
+        "Zhang, Lei",
+        "Cao, Heng",
+        "Liu, Qunyou",
+        "Yin, Dongfu",
+        "Dong, Haoye",
+        "Guo, Shengran",
+        "Zhai, Wei",
+        "Wang, Chenpeng",
+        "Shan, Yuhu"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://arxiv.org/abs/2612.09104",
+          "https://arxiv.org/html/2612.09104v1",
+          "https://primorlee.github.io/JEV-WAM/",
+          "https://github.com/primorLee/JEV-WAM",
+          "https://huggingface.co/wenqqqq/JEV-WAM",
+          "https://huggingface.co/api/models/wenqqqq/JEV-WAM",
+          "https://raw.githubusercontent.com/primorLee/JEV-WAM/main/LICENSE"
+        ],
+        "scope": "Paper connection to TypeSafe Jev explicitly verified in selector design; this is an independent Qwen implementation. Author/project identity, repository and Hub card corroborate one another. GitHub releases preprocessing/selector training components; world-action implementation, evaluation and weights remain planned. Public Hub listing contains only two files and no checkpoint.",
+        "license_note": "Apache-2.0 code license inspected. Upstream noncommercial dependencies retain their terms; no released model-weight license established."
+      },
+      "id": "r1121"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation",
+      "description": "Combines Jev-inspired first-token candidate scoring, order averaging, revisable task memory and selective verification for vision-and-language navigation. Uses a frozen open VLM rather than hosted Jev. Full-split unseen-environment results are distinct from near-perfect replay of memorized successful routes, which is not unseen-route generalization.",
+      "status": "Preprint",
+      "icon": "compass",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.08977"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.08977"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.08977v1"
+        }
+      ],
+      "date": "2026-12-05",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.08977",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-05T15:33:09Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "arxiv_id": "2612.08977",
+      "authors": [
+        "Lu, Haodong",
+        "Kang, Zejian",
+        "Chen, Zekai",
+        "Li, Xunkai",
+        "Huang, Xiangru"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://arxiv.org/abs/2612.08977",
+          "https://arxiv.org/html/2612.08977v1"
+        ],
+        "scope": "Original paper, first-submission history, methods/results and limitations inspected. No independent reproduction. No author implementation release was established from original links and targeted discovery.",
+        "license_note": "Paper access does not establish code, dataset or model licensing."
+      },
+      "id": "r1122"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G",
+      "description": "Uses Jev to map actions to domain agents in an emulated terrestrial/non-terrestrial mobile network, with typed tools, checkpoints and rollback. An independent oracle still rejects roughly a quarter of agent PASS reports, and Jev confidence is uncalibrated. Faster routing does not establish safe end-to-end network operation.",
+      "status": "Preprint",
+      "icon": "network",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11301"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.11301"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.11301v1"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.11301",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-07T15:28:25Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "arxiv_id": "2612.11301",
+      "authors": [
+        "Zacarias, Iulisloi",
+        "Gentzen, Fin",
+        "Grunewald, Marla",
+        "Jukan, Admela"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://arxiv.org/abs/2612.11301",
+          "https://arxiv.org/html/2612.11301v1"
+        ],
+        "scope": "Original paper, first-submission history, methods/results and limitations inspected. No independent reproduction. No author implementation release was established from original links and targeted discovery.",
+        "license_note": "Paper access does not establish code, dataset or model licensing."
+      },
+      "id": "r1117"
     },
     {
       "id": "r110",
@@ -33187,6 +33853,59 @@
         "license_note": "MIT code license text inspected; this does not establish checkpoint or base-model terms."
       },
       "id": "r1052"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Open and alternative decision-model methods",
+      "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
+      "description": "Unifies retrieval and Jev-style option selection in a sparse mixture-of-experts embedder using task-dependent contrastive losses and negative sampling. Evaluates decision and multimodal retrieval benchmarks with instruction variation. Robustness to arbitrary open-ended prompts remains future work; reported results do not establish a hosted TypeSafe Jev implementation.",
+      "status": "Preprint",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11604"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.11604"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.11604v1"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.11604",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-07T18:10:42Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "arxiv_id": "2612.11604",
+      "authors": [
+        "Cui, Xuanming",
+        "Mishra, Shlok Kumar",
+        "Bao, Wentao",
+        "Singh, Aashu",
+        "Wang, Zihao",
+        "Fan, Xiangjun",
+        "Xiao, Jun",
+        "Lim, Ser-Nam",
+        "Cheng, Jianpeng"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://arxiv.org/abs/2612.11604",
+          "https://arxiv.org/html/2612.11604v1"
+        ],
+        "scope": "Original paper, first-submission history, methods/results and limitations inspected. No independent reproduction. No author implementation release was established from original links and targeted discovery.",
+        "license_note": "Paper access does not establish code, dataset or model licensing."
+      },
+      "id": "r1116"
     },
     {
       "id": "r115",
@@ -37241,6 +37960,123 @@
         "license_note": "Paper availability does not establish code, model or dataset licenses."
       },
       "id": "r1105"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
+      "description": "Studies Jev-style typed classification with three open Clef models on 85 private marketplace tasks. Joint questions and surface-specific adaptation improve tested quality/cost tradeoffs. Matched comparisons combine interface, post-training and readout changes; private data, rare-label weaknesses and serving-stack differences limit generalization and causal attribution.",
+      "status": "Preprint",
+      "icon": "database",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.08250"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.08250"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.08250v1"
+        }
+      ],
+      "date": "2026-12-04",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.08250",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-04T19:50:27Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "arxiv_id": "2612.08250",
+      "authors": [
+        "Wang, Zhengxiang",
+        "Chen, Shitai",
+        "Lyu, Mingrui",
+        "Chen, Yi",
+        "Liu, Chengkai",
+        "Li, Zichao",
+        "Wang, Bin",
+        "Nie, Chengyi",
+        "Wang, Chen",
+        "Wajjala, Phani Harish",
+        "Wei, Xiaokai",
+        "Taghavi, Mohammad H.",
+        "Dabiri, Foad"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://arxiv.org/abs/2612.08250",
+          "https://arxiv.org/html/2612.08250v1"
+        ],
+        "scope": "Original paper, first-submission history, methods/results and limitations inspected. No independent reproduction. No author implementation release was established from original links and targeted discovery.",
+        "license_note": "Paper access does not establish code, dataset or model licensing."
+      },
+      "id": "r1124"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "TabJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification",
+      "description": "Compares typed decision models on 12 tabular datasets with LLMs and supervised trees. Fine-tuning gains depend strongly on target-source coverage, while trees remain stronger on most datasets. The author repository currently lists code, data and the checkpoint as pending internal review, despite the paper’s release wording.",
+      "status": "Preprint",
+      "icon": "database",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.09765"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.09765"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.09765v1"
+        },
+        {
+          "label": "Artifact status",
+          "url": "https://github.com/CatherineHao/TableJEV"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.09765",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-06T14:35:34Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-09",
+      "cataloged_on": "2026-12-09",
+      "arxiv_id": "2612.09765",
+      "authors": [
+        "Tu, Zhi",
+        "Hao, Jianing",
+        "Fang, Shuai",
+        "Gao, Lirong",
+        "Chen, Yudong",
+        "Xiong, Zihua",
+        "Gan, Leilei",
+        "Wu, Fei",
+        "Guo, Sheng"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://arxiv.org/abs/2612.09765",
+          "https://arxiv.org/html/2612.09765v1",
+          "https://github.com/CatherineHao/TabJEV",
+          "https://github.com/CatherineHao/TableJEV",
+          "https://github.com/CatherineHao/TableJEV/blob/main/README.md"
+        ],
+        "scope": "Paper-linked TabJEV URL redirects to TableJEV. Canonical metadata, README and complete tree inspected: only README is present, with code, data and weights pending internal review.",
+        "license_note": "No released code, dataset or checkpoint license established; do not treat a public announcement repository as an open model."
+      },
+      "id": "r1119"
     },
     {
       "id": "r126",
