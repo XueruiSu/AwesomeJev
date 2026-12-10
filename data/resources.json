@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -1108,6 +1108,50 @@
         "source": "https://hn.algolia.com/api/v1/items/50792846"
       },
       "id": "r1102"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Popular Hacker News discussions",
+      "title": "Show HN: MyHN — personalized Hacker News with Jev",
+      "description": "Author discussion of a reader that uses public HN activity to ask Jev whether a particular reader or a typical HN user would click each story. Ranks the top 200 stories by that probability gap and shows 30 suggestions. Describes a personalization prototype, without independent relevance or privacy validation.",
+      "status": "Community discussion",
+      "icon": "chat",
+      "links": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50831073"
+        },
+        {
+          "label": "Project",
+          "url": "https://myhn.mertdev.dev/"
+        }
+      ],
+      "date": "2026-12-09",
+      "date_kind": "submitted",
+      "date_source": "https://hn.algolia.com/api/v1/items/50831073",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-09T23:47:11.000Z",
+      "date_note": "HN submission time, not proof of initial project launch.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "artifact_verification": {
+        "method": "original_author_discussion_and_project_page",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://news.ycombinator.com/item?id=50831073",
+          "https://hn.algolia.com/api/v1/items/50831073",
+          "https://myhn.mertdev.dev/"
+        ],
+        "scope": "Original author post and project page inspected. No account data submitted, personalized request made or application code/privacy audit."
+      },
+      "attention": {
+        "platform": "Hacker News",
+        "points": 1,
+        "comments": 1,
+        "observed_on": "2026-12-10",
+        "source": "https://hn.algolia.com/api/v1/items/50831073"
+      },
+      "id": "r1130"
     },
     {
       "id": "r027",
@@ -3546,6 +3590,49 @@
         "event_date": "2026-11-19",
         "note": "Engagement on the later organizational post, not proof of performance or the article publication date."
       }
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Technical blogs and tutorials",
+      "title": "Gemini Decision 1 vs. Jev on chatbot intent routing",
+      "description": "ChatFrom compares Jev and Gemini Decision 1 on 30 author-labeled refund, support and ambiguous messages. Contrasts choice and yes/no routing, sequential request latency and usage costs. The small task set and one warm-connection setup support a workflow case study, not a general accuracy, calibration or deployment-cost ranking.",
+      "status": "Technical blog",
+      "icon": "gauge",
+      "links": [
+        {
+          "label": "Blog",
+          "url": "https://chatfrom.io/blog/gemini-decision-1-vs-jev-chatbot-intent-routing"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50824758"
+        }
+      ],
+      "date": "2026-11-25",
+      "date_kind": "published",
+      "date_source": "https://chatfrom.io/blog/gemini-decision-1-vs-jev-chatbot-intent-routing",
+      "date_source_field": "JSON-LD.datePublished",
+      "date_source_timestamp": "2026-11-25",
+      "date_note": "Original page datePublished; dateModified is 2026-11-30. HN submission on 2026-12-09 is a later discussion, not this article publication date.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "artifact_verification": {
+        "method": "original_article_metadata_and_discussion",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://chatfrom.io/blog/gemini-decision-1-vs-jev-chatbot-intent-routing",
+          "https://hn.algolia.com/api/v1/items/50824758"
+        ],
+        "scope": "Original article, explicit structured publication/update dates and HN submission inspected. No API calls or reproduction of vendor cost/latency claims."
+      },
+      "attention": {
+        "platform": "Hacker News",
+        "points": 2,
+        "comments": 0,
+        "observed_on": "2026-12-10",
+        "source": "https://hn.algolia.com/api/v1/items/50824758"
+      },
+      "id": "r1131"
     },
     {
       "section": "2. Community discussion and writing",
@@ -8619,7 +8706,7 @@
       "section": "3. Infrastructure, models, and applications",
       "category": "Browser and agent infrastructure",
       "title": "YoJo driving-video map-attribute review",
-      "description": "Combines Jev 1.14 questions, OCR and GPS-aligned driving frames to propose OpenStreetMap attribute corrections for human confirmation. Publishes pipeline code, question sets, maps and manuscript source. Own-drive video, labels and ledgers are described as separate releases whose link is still pending, limiting full result reproduction.",
+      "description": "Combines Jev 1.14 questions, OCR and GPS-aligned driving frames to propose OpenStreetMap attribute corrections for human confirmation. Publishes pipeline code, questions and maps. The paper selects thresholds on the same four-drive footage; night-time signs remain difficult. Own-drive video, labels and ledger release links are still pending.",
       "status": "Open-source code · MIT",
       "icon": "compass",
       "links": [
@@ -8630,6 +8717,10 @@
         {
           "label": "Manuscript source",
           "url": "https://github.com/docilio/yojo/tree/main/paper"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.13112"
         }
       ],
       "date": "2026-12-07",
@@ -8638,18 +8729,20 @@
       "date_source_field": "created_at",
       "date_source_timestamp": "2026-12-07T12:29:56Z",
       "date_note": "Repository creation, not an experiment date, manuscript publication or model release.",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-10",
       "cataloged_on": "2026-12-08",
       "artifact_verification": {
         "method": "original_documentation_metadata_license_and_tree",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/docilio/yojo",
           "https://github.com/docilio/yojo/blob/main/README.md",
           "https://api.github.com/repos/docilio/yojo/git/trees/main?recursive=1",
-          "https://github.com/docilio/yojo/blob/main/LICENSE"
+          "https://github.com/docilio/yojo/blob/main/LICENSE",
+          "https://arxiv.org/abs/2612.13112",
+          "https://arxiv.org/html/2612.13112v1"
         ],
-        "scope": "Original documentation, public repository metadata and complete source-file listing inspected. No code execution, model API calls or independent benchmark reproduction.",
+        "scope": "Original README and newly indexed paper inspected. Threshold selection uses the same footage as evaluation; own-drive video/label/ledger release remains pending. No execution or independent reproduction.",
         "license_note": "Code license text inspected: MIT. Third-party models/data retain separate terms. Maps retain ODbL terms."
       },
       "attention": {
@@ -10753,7 +10846,7 @@
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
       "title": "Atlas3D JEV-27B-VL quantizations",
-      "description": "GGUF, FP8 and NVFP4 conversions of the independent autotrust model preserve its typed decision readout. The GGUF build requires a bundled llama.cpp patch. Author tests find more decision disagreements at four bits; small decision-head samples do not establish general equivalence, generation quality or measured V100 performance.",
+      "description": "GGUF, FP8 and NVFP4 conversions of the independent autotrust decision model include a version-specific llama.cpp patch. Updated cards disclose different, unarchived agreement-test samples and temperatures not refitted after quantization. Text-choice tests do not establish multimodal, Noul/Score or generation parity, and V100 performance remains unmeasured.",
       "status": "Public weights · Apache-2.0",
       "icon": "chip",
       "links": [
@@ -10776,11 +10869,11 @@
       "date_source_field": "createdAt",
       "date_source_timestamp": "2026-10-02T23:09:50.000Z",
       "date_note": "Creation of the primary Hugging Face repository, not proof of first weight publication or the date of a later revision. Companion quantizations have their own repository histories.",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-10",
       "cataloged_on": "2026-12-09",
       "artifact_verification": {
         "method": "direct_hub_metadata_cards_license_checks_and_file_listing",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://huggingface.co/api/models/Atlas3D/JEV-27B-VL-GGUF",
           "https://huggingface.co/Atlas3D/JEV-27B-VL-GGUF/raw/main/README.md",
@@ -10792,14 +10885,14 @@
           "https://huggingface.co/Atlas3D/JEV-27B-VL-NVFP4/raw/main/README.md",
           "https://huggingface.co/Atlas3D/JEV-27B-VL-NVFP4/raw/main/LICENSE"
         ],
-        "scope": "Public, ungated metadata, original model cards and checkpoint/quantization listings inspected. No weight downloads, custom-code execution or independent benchmark reproduction.",
+        "scope": "All three updated model cards, public ungated metadata and file listings inspected. Cards disclose unarchived harness/samples, unequal evaluation sample counts and inherited temperatures not refitted after quantization. No weight download, execution or independent parity test; prior license evidence retained.",
         "license_note": "Apache-2.0 weight license texts inspected for all three repositories. GGUF card identifies its llama.cpp patch as modifying MIT code; no independent license audit of that patch. Weight licensing does not replace upstream runtime terms."
       },
       "attention": {
         "platform": "Hugging Face",
         "likes": 10,
-        "downloads": 5286,
-        "observed_on": "2026-12-09",
+        "downloads": 5956,
+        "observed_on": "2026-12-10",
         "source": "https://huggingface.co/api/models/Atlas3D/JEV-27B-VL-GGUF",
         "note": "Hub-reported download-window count and likes, not lifetime users."
       },
@@ -16675,13 +16768,17 @@
       "section": "3. Infrastructure, models, and applications",
       "category": "Open-weight decision models",
       "title": "Inkling-Jev typed-decision LoRA",
-      "description": "Independent Inkling-2-Mini LoRA exposes Noul, Choice and Score through first-token option probabilities and a bundled endpoint handler. Publishes adapter weights. Most author evaluations use stratified slices and comparisons include published baselines; calibration and benchmark claims have not been independently reproduced.",
-      "status": "Public adapter · Apache-2.0 declared",
+      "description": "Independent Inkling-2-Mini LoRA exposes Noul, Choice and Score through first-token option probabilities and a bundled handler. Adds merged Q4/Q8 GGUF weights for local runtimes. Author GGUF calibration evidence consists of three toy checks on Apple M4; these do not establish general calibration preservation or parity with full-precision benchmarks.",
+      "status": "Public adapter and GGUF · Apache-2.0 declared",
       "icon": "brain",
       "links": [
         {
           "label": "Hugging Face",
           "url": "https://huggingface.co/perelman020306/Inkling-Jev"
+        },
+        {
+          "label": "Merged GGUF",
+          "url": "https://huggingface.co/perelman020306/Inkling-Jev-GGUF"
         }
       ],
       "date": "2026-12-07",
@@ -16690,24 +16787,27 @@
       "date_source_field": "createdAt",
       "date_source_timestamp": "2026-12-07T23:12:42.000Z",
       "date_note": "Hugging Face repository creation; not proof of the first weight release, current version launch or later evaluation date.",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-10",
       "cataloged_on": "2026-12-08",
       "artifact_verification": {
         "method": "direct_hub_metadata_cards_license_and_file_listing",
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://huggingface.co/api/models/perelman020306/Inkling-Jev",
           "https://huggingface.co/perelman020306/Inkling-Jev/raw/main/README.md",
-          "https://huggingface.co/perelman020306/Inkling-Jev/raw/main/LICENSE"
+          "https://huggingface.co/perelman020306/Inkling-Jev/raw/main/LICENSE",
+          "https://huggingface.co/api/models/perelman020306/Inkling-Jev-GGUF",
+          "https://huggingface.co/perelman020306/Inkling-Jev-GGUF/raw/main/README.md",
+          "https://huggingface.co/perelman020306/Inkling-Jev-GGUF/raw/main/LICENSE"
         ],
-        "scope": "Public, ungated metadata, original model card, weight/adapter and inference-file listings inspected. No model execution or independent reproduction; published performance remains attributed to its author.",
-        "license_note": "Card declares Apache-2.0; root LICENSE returned HTTP 404. No separate license text for the bundled handler was established."
+        "scope": "Original adapter and merged-GGUF cards, public ungated metadata and file listings inspected. Q4/Q8 GGUF files are listed; local calibration claims rely on three toy checks. No weights downloaded, code executed or benchmark parity reproduced.",
+        "license_note": "Both cards declare Apache-2.0; the GGUF root LICENSE returned HTTP 404, as the earlier adapter check did. No separate handler/runtime-code license established; upstream terms remain separate."
       },
       "attention": {
         "platform": "Hugging Face",
-        "downloads": 0,
         "likes": 0,
-        "observed_on": "2026-12-08",
+        "downloads": 14,
+        "observed_on": "2026-12-10",
         "source": "https://huggingface.co/api/models/perelman020306/Inkling-Jev",
         "note": "Hub-reported download-window count and likes, not lifetime users."
       },
@@ -16994,6 +17094,109 @@
         "note": "Hub-reported download-window count and likes, not lifetime users."
       },
       "id": "r1113"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Jevora 27B V1.7",
+      "description": "Independent Qwen3.5-27B decision model combines rank-64 LoRA with a 255-option head and a custom text-only loader. Publishes checkpoint shards and inference code; temperature 1 is explicitly uncalibrated. Author-run Decision Index results are skill scores, not accuracy or an independently verified leaderboard position. Training data and training implementation remain unpublished.",
+      "status": "Public weights and code · Apache-2.0",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/kadirbekovvv/jevora-27b-v1"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/doxanocap/jevora-27b-v1"
+        }
+      ],
+      "date": "2026-12-09",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/kadirbekovvv/jevora-27b-v1",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-09T09:02:49.000Z",
+      "date_note": "Hugging Face repository creation, not proof of first weight publication or the launch date of the current model revision.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_files_and_author_code",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://huggingface.co/api/models/kadirbekovvv/jevora-27b-v1",
+          "https://huggingface.co/kadirbekovvv/jevora-27b-v1/raw/main/README.md",
+          "https://huggingface.co/kadirbekovvv/jevora-27b-v1/raw/main/LICENSE",
+          "https://github.com/doxanocap/jevora-27b-v1/blob/main/README.md",
+          "https://github.com/doxanocap/jevora-27b-v1/blob/main/LICENSE",
+          "https://github.com/doxanocap/jevora-27b-v1/blob/main/LICENSES.md"
+        ],
+        "scope": "Public, ungated Hub metadata, original cards, checkpoint shard listings and author inference repositories inspected. No weight downloads, custom-code execution or independent benchmark reproduction.",
+        "license_note": "Apache-2.0 weight and code license texts inspected. Upstream backbone/tokenizer, dependencies and benchmark data retain their own terms; this does not establish a license for unpublished training materials."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "likes": 0,
+        "downloads": 0,
+        "observed_on": "2026-12-10",
+        "source": "https://huggingface.co/api/models/kadirbekovvv/jevora-27b-v1",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1125"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "autolab-jev-27b",
+      "description": "Independent Qwen3.5-27B System One model uses non-causal full attention and a last-token FP32 255-slot readout. Publishes merged weights, an inference engine and Decision Index outputs. Inference takes one forward pass per question; its temperature is uncalibrated, and author-run results do not establish independent benchmark parity.",
+      "status": "Public weights and code · Apache-2.0",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/tinnel123/autolab-jev-27b"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tinnel123666888/autolab-jev-27b"
+        },
+        {
+          "label": "Evaluation outputs",
+          "url": "https://huggingface.co/datasets/tinnel123/autolab-jev-27b-results"
+        }
+      ],
+      "date": "2026-12-09",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/tinnel123/autolab-jev-27b",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-09T04:03:09.000Z",
+      "date_note": "Hugging Face repository creation, not proof of first weight publication or the launch date of the current model revision.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_files_and_author_code",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://huggingface.co/api/models/tinnel123/autolab-jev-27b",
+          "https://huggingface.co/tinnel123/autolab-jev-27b/raw/main/README.md",
+          "https://huggingface.co/tinnel123/autolab-jev-27b/raw/main/LICENSE",
+          "https://github.com/tinnel123666888/autolab-jev-27b/blob/main/README.md",
+          "https://github.com/tinnel123666888/autolab-jev-27b/blob/main/LICENSE",
+          "https://huggingface.co/datasets/tinnel123/autolab-jev-27b-results/raw/main/README.md",
+          "https://huggingface.co/datasets/tinnel123/autolab-jev-27b-results/raw/main/runs/autolab-jev-27b/scores.json"
+        ],
+        "scope": "Public, ungated Hub metadata, original cards, checkpoint shard listings and author inference repositories inspected. No weight downloads, custom-code execution or independent benchmark reproduction.",
+        "license_note": "Apache-2.0 weight and code license texts inspected. Upstream backbone/tokenizer, dependencies and benchmark data retain their own terms; this does not establish a license for unpublished training materials."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "likes": 0,
+        "downloads": 32,
+        "observed_on": "2026-12-10",
+        "source": "https://huggingface.co/api/models/tinnel123/autolab-jev-27b",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1126"
     },
     {
       "id": "r070",
@@ -17658,6 +17861,65 @@
         "license_note": "Apache-2.0 code license inspected. Font and data licenses are separate; real scans are not included, and a public trained-weight release was not established.",
         "scope": "Documentation and available license inspected; no code execution or independent performance reproduction."
       }
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Training pipelines and announced releases",
+      "title": "Optio-Audio-Jev training and serving toolkit",
+      "description": "Public audio-decision toolkit supports option-token readouts, training recipes, recalibration and System One serving for two Qwen audio backbones. Source code is available under Apache-2.0. Author-hosted cards corroborate the exact model links and declare the weight license; Hugging Face returns HTTP 401, so direct weight access remains unconfirmed.",
+      "status": "Open-source code · Apache-2.0",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/idiap/optio-audio-jev"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04027"
+        },
+        {
+          "label": "Qwen2 Audio model",
+          "url": "https://huggingface.co/idiap/Optio-Qwen2-Audio-7B"
+        },
+        {
+          "label": "Qwen3 Omni model",
+          "url": "https://huggingface.co/idiap/Optio-Qwen3-Omni-30B-A3B"
+        }
+      ],
+      "date": "2026-12-09",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/idiap/optio-audio-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-09T13:27:58Z",
+      "date_note": "Repository creation, not the date of experiments, paper submission or model-weight release.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "artifact_verification": {
+        "method": "original_documentation_metadata_license_and_tree",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/idiap/optio-audio-jev",
+          "https://github.com/idiap/optio-audio-jev/blob/main/README.md",
+          "https://api.github.com/repos/idiap/optio-audio-jev/git/trees/main?recursive=1",
+          "https://github.com/idiap/optio-audio-jev/blob/main/LICENSE",
+          "https://github.com/idiap/optio-audio-jev/blob/main/model_cards/Optio-Qwen2-Audio-7B/README.md",
+          "https://github.com/idiap/optio-audio-jev/blob/main/model_cards/Optio-Qwen3-Omni-30B-A3B/README.md",
+          "https://huggingface.co/idiap/Optio-Qwen2-Audio-7B/raw/main/README.md",
+          "https://huggingface.co/idiap/Optio-Qwen3-Omni-30B-A3B/raw/main/README.md",
+          "https://huggingface.co/api/models/idiap/Optio-Qwen2-Audio-7B",
+          "https://huggingface.co/api/models/idiap/Optio-Qwen3-Omni-30B-A3B"
+        ],
+        "scope": "Public code, recipes and complete repository tree inspected. Author README and bundled model cards corroborate both exact model IDs. Both Hub model APIs, cards and LICENSE endpoints returned HTTP 401; direct weight availability remains unconfirmed, not established as a dead link. No restricted access, weight downloads or execution.",
+        "license_note": "Apache-2.0 code license text inspected. Author-hosted model cards declare Apache-2.0 for weights, but Hub weight/license files were not directly accessible. Upstream model and audio-dataset terms remain separate."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 1,
+        "observed_on": "2026-12-10",
+        "source": "https://api.github.com/repos/idiap/optio-audio-jev"
+      },
+      "id": "r1127"
     },
     {
       "id": "r071",
@@ -23444,6 +23706,53 @@
     {
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
+      "title": "SessionWiki-JEV-v2 training and evaluation corpora",
+      "description": "Independent agent-memory post-training artifacts combine causal memory tasks with single-token Jev-style replay across 264 verbalizer slots. Publishes training data, lineage adapters and evaluation reports. Suite B and Realworld metrics guided checkpoint selection, so they are not untouched holdouts. Source-specific terms and unresolved documentation licenses prevent treating the entire collection as uniformly Apache-2.0.",
+      "status": "Public artifacts · mixed source terms",
+      "icon": "database",
+      "links": [
+        {
+          "label": "Evaluation dataset",
+          "url": "https://huggingface.co/datasets/philbert440/sessionwiki-jev-v2-eval"
+        },
+        {
+          "label": "Training dataset",
+          "url": "https://huggingface.co/datasets/philbert440/sessionwiki-jev-v2-train"
+        }
+      ],
+      "date": "2026-12-06",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/datasets/philbert440/sessionwiki-jev-v2-eval",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-06T15:33:03.000Z",
+      "date_note": "Creation of the evaluation repository. The training repository was created on 2026-12-07T06:00:39.000Z and its card describes deletion/recreation to purge older revisions. Neither timestamp establishes a first model release.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "artifact_verification": {
+        "method": "direct_hub_metadata_cards_and_file_listings",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://huggingface.co/api/datasets/philbert440/sessionwiki-jev-v2-eval",
+          "https://huggingface.co/datasets/philbert440/sessionwiki-jev-v2-eval/raw/main/README.md",
+          "https://huggingface.co/api/datasets/philbert440/sessionwiki-jev-v2-train",
+          "https://huggingface.co/datasets/philbert440/sessionwiki-jev-v2-train/raw/main/README.md"
+        ],
+        "scope": "Public ungated metadata, both original dataset cards and artifact file listings inspected. Cards explicitly disclose checkpoint selection and upstream source terms. No corpus/adapter download, trace audit or training/evaluation reproduction.",
+        "license_note": "Cards declare Apache-2.0 for owned synthetic data/code; upstream Halo uses supplemental terms. Embedded source material retains MIT, Apache-2.0 and CC-BY-4.0 terms. Evaluation card flags Caddy and Prisma documentation license uncertainty. Training-card removal and scrubbing claims were not independently audited."
+      },
+      "attention": {
+        "platform": "Hugging Face",
+        "likes": 0,
+        "downloads": 26,
+        "observed_on": "2026-12-10",
+        "source": "https://huggingface.co/api/datasets/philbert440/sessionwiki-jev-v2-eval",
+        "note": "Hub-reported download-window count and likes, not lifetime users."
+      },
+      "id": "r1129"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
       "title": "Fastbrowse with Jev versus direct Luna",
       "description": "Compares Fastbrowse with Jev action selection and Luna planning against direct Luna/Playwright on 20 mock-site tasks, three attempts each. Author traces show lower time and model cost but 53/60 passes versus 58/60. Both runs share prompts and graders; different browser-control stacks prevent attributing the difference to Jev alone.",
       "status": "Public code · license unverified",
@@ -23742,6 +24051,47 @@
         "source": "https://api.github.com/repos/changju784/jev-ml-compiler-eval"
       },
       "id": "r1114"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Decision-model context and probability canaries",
+      "description": "Checks Jev 1.14, Luna, Clef and Clef Flash using context-fact retrieval and synthetic urn probabilities, with public code and run outputs. One seed and one day of tests do not establish general reasoning or calibration. Text and option order are coupled, and rounded probabilities limit precision.",
+      "status": "Public code · license unverified",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/markjacksonfishing/decision-model-canary"
+        }
+      ],
+      "date": "2026-12-09",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/markjacksonfishing/decision-model-canary",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-09T15:42:51Z",
+      "date_note": "Repository creation, not the date of experiments, paper submission or model-weight release.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "artifact_verification": {
+        "method": "original_documentation_metadata_license_and_tree",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/markjacksonfishing/decision-model-canary",
+          "https://github.com/markjacksonfishing/decision-model-canary/blob/main/README.md",
+          "https://api.github.com/repos/markjacksonfishing/decision-model-canary/git/trees/main?recursive=1",
+          "https://github.com/markjacksonfishing/decision-model-canary/blob/main/LICENSE"
+        ],
+        "scope": "Original README, repository metadata, source/output listing and complete tree inspected. No execution or independent reproduction.",
+        "license_note": "Root LICENSE returned HTTP 404; no license file established in the complete tree. Public visibility does not establish an open-source license."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 2,
+        "observed_on": "2026-12-10",
+        "source": "https://api.github.com/repos/markjacksonfishing/decision-model-canary"
+      },
+      "id": "r1128"
     },
     {
       "id": "r086",
@@ -28420,6 +28770,54 @@
       "id": "r1120"
     },
     {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "Decision Models Are Fast but Lenient Judges",
+      "description": "Finds that Jev can select correct answers while accepting incorrect responses when used as a judge. Threshold tuning helps but leaves gaps on the tested hard examples; supplying a trusted answer helps more, though it is usually unavailable. Open-model comparisons distinguish discrimination from verdict thresholds, limiting general claims about decision-model judging.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.12159"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.12159"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.12159v1"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.12159",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-07T22:23:05Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "arxiv_id": "2612.12159",
+      "authors": [
+        "Dan, Soham",
+        "Li, Yuan (Christy)",
+        "Zhang, Daniel Yue",
+        "Xue, Yuan (Emily)"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://arxiv.org/abs/2612.12159",
+          "https://arxiv.org/html/2612.12159v1"
+        ],
+        "scope": "Original paper, first-submission history, methods/results and limitations inspected. No independent reproduction. No author implementation release established from original links and targeted discovery. Author names use the full paper byline because the abstract citation metadata incorrectly splits two names into separate authors.",
+        "license_note": "Paper access does not establish a code, dataset or model license."
+      },
+      "id": "r1133"
+    },
+    {
       "id": "r101",
       "section": "4. Research papers",
       "category": "Robustness and security",
@@ -32450,6 +32848,58 @@
       "id": "r1117"
     },
     {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+      "description": "Combines offline quantized tool retrieval, schema pruning and confidence-gated routing through Jev. Publishes an implementation and scoped tool-selection evaluations. Upfront per-query pruning can break prefix caching and raise costs; missed shortlist tools cannot be recovered. Direct dispatch selects a tool name rather than generating arguments, and retrieval speed is not end-to-end agent latency.",
+      "status": "Preprint",
+      "icon": "code",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.12523"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.12523"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.12523v1"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hemanth/tool-prune"
+        }
+      ],
+      "date": "2026-12-08",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.12523",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-08T05:58:02Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "arxiv_id": "2612.12523",
+      "authors": [
+        "HM, Hemanth"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://arxiv.org/abs/2612.12523",
+          "https://arxiv.org/html/2612.12523v1",
+          "https://github.com/hemanth/tool-prune",
+          "https://github.com/hemanth/tool-prune/blob/main/README.md",
+          "https://github.com/hemanth/tool-prune/blob/main/LICENSE"
+        ],
+        "scope": "Original full paper and author-linked repository, README, complete tree and license evidence inspected. No experiment execution or independent result reproduction.",
+        "license_note": "MIT code license inspected; third-party datasets, model weights and hosted services retain separate terms."
+      },
+      "id": "r1134"
+    },
+    {
       "id": "r110",
       "section": "4. Research papers",
       "category": "Open and alternative decision-model methods",
@@ -33745,7 +34195,7 @@
       "section": "4. Research papers",
       "category": "Open and alternative decision-model methods",
       "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
-      "description": "Independent audio decision interface scores option tokens against a decision state, supporting variable-size choices and shared Noul/Score readouts. Tests two Qwen audio backbones and contrasts reimplemented fixed heads under matched training. English prompts, related backbones and dataset substitutions limit generalization; release links are author-provided and were not publicly retrievable.",
+      "description": "Independent audio decision interface scores option tokens against a decision state, supporting variable-size choices and shared Noul/Score readouts. Tests two Qwen audio backbones under matched training. Code and recipes are now public; author-hosted cards corroborate model identities, but direct Hub weight access is unconfirmed. English prompts and dataset substitutions limit generalization.",
       "status": "Preprint",
       "icon": "brain",
       "links": [
@@ -33762,12 +34212,20 @@
           "url": "https://arxiv.org/html/2612.04027"
         },
         {
-          "label": "Author-linked code",
+          "label": "GitHub",
           "url": "https://github.com/idiap/optio-audio-jev"
         },
         {
           "label": "Models",
           "url": "https://huggingface.co/collections/Idiap/optio-audio-jev"
+        },
+        {
+          "label": "Qwen2 Audio model",
+          "url": "https://huggingface.co/idiap/Optio-Qwen2-Audio-7B"
+        },
+        {
+          "label": "Qwen3 Omni model",
+          "url": "https://huggingface.co/idiap/Optio-Qwen3-Omni-30B-A3B"
         }
       ],
       "date": "2026-12-02",
@@ -33776,7 +34234,7 @@
       "date_source_field": "submission_history.v1",
       "date_source_timestamp": "2026-12-02T15:39:07Z",
       "date_note": "First arXiv submission, not a code, model or dataset release date.",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-10",
       "cataloged_on": "2026-12-04",
       "arxiv_id": "2612.04027",
       "authors": [
@@ -33790,16 +34248,24 @@
         "Motlicek, Petr"
       ],
       "artifact_verification": {
-        "method": "original_paper_and_available_author_artifacts",
-        "checked_on": "2026-12-04",
+        "method": "original_paper_and_direct_code_with_indirect_model_evidence",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://arxiv.org/abs/2612.04027",
           "https://arxiv.org/html/2612.04027",
           "https://github.com/idiap/optio-audio-jev",
-          "https://huggingface.co/collections/Idiap/optio-audio-jev"
+          "https://huggingface.co/collections/Idiap/optio-audio-jev",
+          "https://github.com/idiap/optio-audio-jev/blob/main/README.md",
+          "https://github.com/idiap/optio-audio-jev/blob/main/LICENSE",
+          "https://github.com/idiap/optio-audio-jev/blob/main/model_cards/Optio-Qwen2-Audio-7B/README.md",
+          "https://github.com/idiap/optio-audio-jev/blob/main/model_cards/Optio-Qwen3-Omni-30B-A3B/README.md",
+          "https://huggingface.co/idiap/Optio-Qwen2-Audio-7B/raw/main/README.md",
+          "https://huggingface.co/idiap/Optio-Qwen3-Omni-30B-A3B/raw/main/README.md",
+          "https://huggingface.co/api/models/idiap/Optio-Qwen2-Audio-7B",
+          "https://huggingface.co/api/models/idiap/Optio-Qwen3-Omni-30B-A3B"
         ],
-        "scope": "Original abstract, submission history and relevant full-text sections inspected; no independent experiment reproduction. Exact code and collection URLs corroborated by original paper. GitHub metadata, README and license endpoints and the Hub collection page returned HTTP 404; public artifact availability was not established.",
-        "license_note": "Paper claims an Apache-2.0 release, but code/model license texts and downloadable weights could not be independently inspected."
+        "scope": "Public code, recipes and complete repository tree inspected. Author README and bundled model cards corroborate both exact model IDs. Both Hub model APIs, cards and LICENSE endpoints returned HTTP 401; direct weight availability remains unconfirmed, not established as a dead link. No restricted access, weight downloads or execution.",
+        "license_note": "Apache-2.0 code license text inspected. Author-hosted model cards declare Apache-2.0 for weights, but Hub weight/license files were not directly accessible. Upstream model and audio-dataset terms remain separate."
       },
       "id": "r1051"
     },
@@ -35683,6 +36149,58 @@
       ],
       "date_source_field": "submission_history.v1",
       "date_source_timestamp": "2026-10-24T15:06:27Z"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+      "description": "Compares Jev and open decision models on five Bengali tasks and a separate native-romanization consistency test. Rule-based romanization harms accuracy; temperature fitting improves selected calibration measures. Dakshina measures self-agreement, not correctness. Dataset overlap, task-specific training and prompt sensitivity limit comparisons; public predictions omit raw Jev probability vectors.",
+      "status": "Preprint",
+      "icon": "globe",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11745"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.11745"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.11745v1"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ihpolash/system-one-testing-for-bengali"
+        }
+      ],
+      "date": "2026-10-24",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.11745",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-10-24T06:47:02Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date. The original abstract metadata and v1 history both give 2026-10-24 despite the 2612 identifier and a December 9 manuscript title-page date. Preserve the explicitly stated submission date; do not infer a new submission from the identifier or recent indexing.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "arxiv_id": "2612.11745",
+      "authors": [
+        "Polas, Ismail Hossain"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://arxiv.org/abs/2612.11745",
+          "https://arxiv.org/html/2612.11745v1",
+          "https://github.com/ihpolash/system-one-testing-for-bengali",
+          "https://github.com/ihpolash/system-one-testing-for-bengali/blob/main/README.md",
+          "https://github.com/ihpolash/system-one-testing-for-bengali/blob/main/LICENSE"
+        ],
+        "scope": "Original full paper and author-linked repository, README, complete tree and license evidence inspected. No experiment execution or independent result reproduction. Public tables and predictions omit raw Jev responses/cache and item files required for a complete rebuild.",
+        "license_note": "MIT code license inspected; third-party datasets, model weights and hosted services retain separate terms. Source data are not uniformly permissive; SentNoB licensing remains unconfirmed."
+      },
+      "id": "r1132"
     },
     {
       "id": "r634",
@@ -38077,6 +38595,61 @@
         "license_note": "No released code, dataset or checkpoint license established; do not treat a public announcement repository as an open model."
       },
       "id": "r1119"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "YoJo: Low-Cost Verification and Correction of Road Map Attributes from Driving Video",
+      "description": "Uses Jev 1.14 questions, OCR and GPS-aligned driving frames to propose road-map corrections for human review. Tests four Abu Dhabi drives; thresholds were selected on the same footage, and night-time speed signs remain difficult. Missing detector baselines and pending video/label releases limit validation and reproduction.",
+      "status": "Preprint",
+      "icon": "compass",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.13112"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.13112"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.13112v1"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/docilio/yojo"
+        }
+      ],
+      "date": "2026-12-08",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.13112",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-08T12:56:40Z",
+      "date_note": "First arXiv submission, not indexing, artifact release or cataloging date.",
+      "checked_on": "2026-12-10",
+      "cataloged_on": "2026-12-10",
+      "arxiv_id": "2612.13112",
+      "authors": [
+        "Caldeira, Tiago",
+        "Khonji, Majid",
+        "Dias, Jorge",
+        "Lima, Pedro U."
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifact_checks",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://arxiv.org/abs/2612.13112",
+          "https://arxiv.org/html/2612.13112v1",
+          "https://github.com/docilio/yojo",
+          "https://github.com/docilio/yojo/blob/main/README.md",
+          "https://github.com/docilio/yojo/blob/main/LICENSE"
+        ],
+        "scope": "Original full paper and author-linked repository, README, complete tree and license evidence inspected. No experiment execution or independent result reproduction. Author README still marks the separate own-drive video, label and ledger release link as pending.",
+        "license_note": "MIT code license inspected; third-party datasets, model weights and hosted services retain separate terms. OpenStreetMap-derived maps retain ODbL terms; pending own-drive data are not established as publicly downloadable."
+      },
+      "id": "r1135"
     },
     {
       "id": "r126",
