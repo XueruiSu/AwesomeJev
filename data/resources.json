@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -1152,6 +1152,93 @@
         "source": "https://hn.algolia.com/api/v1/items/50831073"
       },
       "id": "r1130"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Popular Hacker News discussions",
+      "title": "Show HN: Christmas card composition with Jev",
+      "description": "Author describes a six-question card builder that filters a curated asset catalog, uses Jev to score eligible illustrations, greetings and decorations, then samples among high-scoring candidates. Deterministic layout and PDF rendering assemble the result; this is asset selection, not Jev image generation.",
+      "status": "Community discussion",
+      "icon": "chat",
+      "links": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50844795"
+        },
+        {
+          "label": "Project",
+          "url": "https://studio.sonyasupposedly.com/christmas/"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "submitted",
+      "date_source": "https://hn.algolia.com/api/v1/items/50844795",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-10T21:28:09.000Z",
+      "date_note": "HN submission timestamp; not proof of first project or episode release.",
+      "artifact_verification": {
+        "method": "original_author_discussion_and_correlated_links",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://news.ycombinator.com/item?id=50844795",
+          "https://hn.algolia.com/api/v1/items/50844795",
+          "https://studio.sonyasupposedly.com/christmas/"
+        ],
+        "scope": "Original author discussion and public quiz landing page inspected. No answers submitted, PDF generated or asset-license/code audit performed."
+      },
+      "attention": {
+        "platform": "Hacker News",
+        "points": 2,
+        "comments": 0,
+        "observed_on": "2026-12-11",
+        "source": "https://hn.algolia.com/api/v1/items/50844795"
+      },
+      "id": "r1139",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Popular Hacker News discussions",
+      "title": "BlitzRank and Jev listwise reranking — Weaviate Podcast #152",
+      "description": "Author announcement discusses using parallel Jev pairwise comparisons and a BlitzRank tournament to rerank retrieval candidates, with Collin Prather from Splice. Covers music search and retrieval ordering. Reported latency is an interview claim rather than an independently reproduced end-to-end benchmark.",
+      "status": "Community discussion",
+      "icon": "chat",
+      "links": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50839357"
+        },
+        {
+          "label": "Podcast video",
+          "url": "https://www.youtube.com/watch?v=ynIpF0spHxo"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "submitted",
+      "date_source": "https://hn.algolia.com/api/v1/items/50839357",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-10T15:19:22.000Z",
+      "date_note": "HN submission timestamp; not proof of first project or episode release.",
+      "artifact_verification": {
+        "method": "original_author_discussion_and_correlated_links",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://news.ycombinator.com/item?id=50839357",
+          "https://hn.algolia.com/api/v1/items/50839357"
+        ],
+        "scope": "Original author announcement read. It corroborates the exact podcast-video URL; video access failed, and no transcript or recording was inspected. The date identifies the HN announcement, not independently verified episode publication."
+      },
+      "attention": {
+        "platform": "Hacker News",
+        "points": 1,
+        "comments": 0,
+        "observed_on": "2026-12-11",
+        "source": "https://hn.algolia.com/api/v1/items/50839357"
+      },
+      "id": "r1140",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
     },
     {
       "id": "r027",
@@ -3743,6 +3830,118 @@
       "id": "r1059"
     },
     {
+      "section": "2. Community discussion and writing",
+      "category": "Technical blogs and tutorials",
+      "title": "HiRoute + Jev: intelligent model routing in practice",
+      "description": "Shows how HiRoute uses the Model Studio System One API for Jev-style structured decisions to switch between economy and stronger models, assess task competence and check stage completion. Historical research-case costs cover three repeats, with savings calculated only for qualified pairs. These author case studies do not establish statistical equivalence or universal savings.",
+      "status": "Technical blog",
+      "icon": "network",
+      "links": [
+        {
+          "label": "Blog",
+          "url": "https://www.alibabacloud.com/blog/hiroute-jev-intelligent-model-routing-in-practice_603864"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/higress-group/HiRoute"
+        },
+        {
+          "label": "Research case",
+          "url": "https://github.com/higress-group/HiRoute/blob/5232db559bb8e856d44549d5e1488c7cf4f78d83/experiments/cases/research-cost-quality/README.md"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "published",
+      "date_source": "https://www.alibabacloud.com/blog/hiroute-jev-intelligent-model-routing-in-practice_603864",
+      "date_source_field": "Visible article publication date",
+      "date_note": "Original article publication date, separate from the dates of described experiments and artifacts.",
+      "artifact_verification": {
+        "method": "original_article_and_linked_first_party_evidence",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://www.alibabacloud.com/blog/hiroute-jev-intelligent-model-routing-in-practice_603864",
+          "https://github.com/higress-group/HiRoute/blob/5232db559bb8e856d44549d5e1488c7cf4f78d83/experiments/cases/research-cost-quality/README.md"
+        ],
+        "scope": "Original tutorial and pinned research-case report inspected. The report retains failed quality gates and distinguishes API-equivalent cost bounds from subscription charges. Historical experiments date to October; December 10 is the tutorial date. No code/license audit, reproduction or paid calls."
+      },
+      "id": "r1141",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Technical blogs and tutorials",
+      "title": "When Can You Trust a Jev Probability? Calibration Can Be Repaired, Discrimination Cannot",
+      "description": "Explains calibration, discrimination and aggregate-label estimation through a recent paper, including Jev interface tests with missing evidence. Distinguishes hosted-model observations from training remedies tested on an independent Qwen readout. Temperature fitting cannot generally repair weak discrimination or transfer calibration to a different population.",
+      "status": "Technical blog",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "Blog",
+          "url": "https://redreamality.com/blog/jev-probability-calibration-vs-discrimination/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.07552"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "published",
+      "date_source": "https://redreamality.com/blog/jev-probability-calibration-vs-discrimination/",
+      "date_source_field": "JSON-LD.datePublished",
+      "date_note": "Original article publication date, separate from the dates of described experiments and artifacts.",
+      "artifact_verification": {
+        "method": "original_article_and_linked_first_party_evidence",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://redreamality.com/blog/jev-probability-calibration-vs-discrimination/"
+        ],
+        "scope": "Original commentary, explicit datePublished and cited paper identity inspected. This entry is a paper explanation, not a separate experimental release."
+      },
+      "date_source_timestamp": "2026-12-10T02:35:00.000Z",
+      "id": "r1142",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Technical blogs and tutorials",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "description": "Compares Jev 1.14, Gemini Decision 1 and Clef on tool-call gating, including 1,019 main rows and 116 paired hard cases. Separates threshold errors, hidden attack text, repeatability and public benchmarks. Model-generated labels, one-day API measurements and uncorrected multiple comparisons limit the reported rankings.",
+      "status": "Technical blog",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "Blog",
+          "url": "https://latent.space/p/decision-models-security/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Katawwr/decision-models-review"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "published",
+      "date_source": "https://latent.space/p/decision-models-security/",
+      "date_source_field": "JSON-LD.datePublished",
+      "date_note": "Original article publication date, separate from the dates of described experiments and artifacts.",
+      "artifact_verification": {
+        "method": "original_article_and_linked_first_party_evidence",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://latent.space/p/decision-models-security/",
+          "https://github.com/Katawwr/decision-models-review/blob/main/README.md",
+          "https://github.com/Katawwr/decision-models-review/blob/main/LICENSE"
+        ],
+        "scope": "Original article, structured publication date, author repository README and MIT license inspected. Repository documents synthetic labels checked by models, no multiple-comparison correction, and one-day API observations. Raw runs were not independently audited or reproduced.",
+        "license_note": "MIT license text inspected for repository code and owned artifacts. Upstream datasets retain their own licenses; this does not relicense the article or all source data."
+      },
+      "date_source_timestamp": "2026-12-10T06:00:00-08:00",
+      "id": "r1143",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
+    },
+    {
       "id": "r035",
       "section": "2. Community discussion and writing",
       "category": "Reddit debates",
@@ -4889,6 +5088,47 @@
       "icon": "brain",
       "date_kind": "repository_created",
       "date_source": "https://api.github.com/repos/libingzheren/Jev-Mem"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "jevgrep — hierarchical code search for agents",
+      "description": "Uses Jev to rank folders, files and declarations before returning verbatim source with line anchors to coding agents. Supports several decision-model providers. Author cost comparisons use ten tuned Python SWE-bench tasks with single runs; savings vary by version and accounting, and do not establish general capability parity.",
+      "status": "Open-source code · MIT",
+      "icon": "compass",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dzhng/jevgrep"
+        }
+      ],
+      "date": "2026-09-26",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/dzhng/jevgrep",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-09-26T04:06:56Z",
+      "date_note": "Repository creation, not a model release or the date this project was discovered through a later fork.",
+      "artifact_verification": {
+        "method": "original_upstream_documentation_metadata_and_files",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://api.github.com/repos/dzhng/jevgrep",
+          "https://github.com/dzhng/jevgrep/blob/main/README.md",
+          "https://api.github.com/repos/dzhng/jevgrep/git/trees/main?recursive=1",
+          "https://github.com/dzhng/jevgrep/blob/main/LICENSE"
+        ],
+        "scope": "Canonical upstream README, public non-fork metadata, complete tree and root license inspected. No execution or independent benchmark reproduction.",
+        "license_note": "MIT root license text inspected. Dependencies and bundled third-party assets retain their own terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 3360,
+        "observed_on": "2026-12-11",
+        "source": "https://api.github.com/repos/dzhng/jevgrep"
+      },
+      "id": "r1137",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
     },
     {
       "id": "r150",
@@ -8754,6 +8994,47 @@
       "id": "r1090"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Semantic Resilience for Spring WebFlux",
+      "description": "Uses Jev Noul scores to detect semantic failures inside successful HTTP responses and turn them into errors that Resilience4j can count. The default fails open when evaluation fails; missing credentials can leave responses unscreened. Per-item evaluation adds a network round trip, and stub-server tests do not establish detection accuracy.",
+      "status": "Open-source code · MIT",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Vicente-MD/jev-resilience"
+        }
+      ],
+      "date": "2026-09-17",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Vicente-MD/jev-resilience",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-09-17T19:26:12Z",
+      "date_note": "Repository creation, not a model release or the date this project was discovered through a later fork.",
+      "artifact_verification": {
+        "method": "original_upstream_documentation_metadata_and_files",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://api.github.com/repos/Vicente-MD/jev-resilience",
+          "https://github.com/Vicente-MD/jev-resilience/blob/main/README.md",
+          "https://api.github.com/repos/Vicente-MD/jev-resilience/git/trees/main?recursive=1",
+          "https://github.com/Vicente-MD/jev-resilience/blob/main/LICENSE"
+        ],
+        "scope": "Canonical upstream README, public non-fork metadata, complete tree and root license inspected. No execution or independent benchmark reproduction.",
+        "license_note": "MIT root license text inspected. Dependencies and bundled third-party assets retain their own terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 2,
+        "observed_on": "2026-12-11",
+        "source": "https://api.github.com/repos/Vicente-MD/jev-resilience"
+      },
+      "id": "r1138",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
+    },
+    {
       "id": "r055",
       "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
@@ -10513,6 +10794,46 @@
         "source": "https://api.github.com/repos/sangddn/jevy"
       },
       "id": "r1065"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "jevotator — conditional annotation with Jev",
+      "description": "Configurable annotation framework batches sibling questions, follows probability-based branches and compares annotators on quality-control samples. Its Jev backend uses OpenRouter Decisions for choices; text and JSON answers use other backends. Agreement reports are not ground-truth accuracy measurements. Public code has no established license.",
+      "status": "Public code · license unverified",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/colin-fraser/jevotator"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/colin-fraser/jevotator",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-10T20:39:19Z",
+      "date_note": "Repository creation, not a model release or the date this project was discovered through a later fork.",
+      "artifact_verification": {
+        "method": "original_upstream_documentation_metadata_and_files",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://api.github.com/repos/colin-fraser/jevotator",
+          "https://github.com/colin-fraser/jevotator/blob/main/README.md",
+          "https://api.github.com/repos/colin-fraser/jevotator/git/trees/main?recursive=1"
+        ],
+        "scope": "Original README, repository metadata, complete tree, Jev backend implementation, Decisions client and pyproject.toml inspected. No paid annotation calls or execution.",
+        "license_note": "No license file established in the complete repository tree, and pyproject.toml supplies no license declaration. Public visibility alone is not an open-source license."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-11",
+        "source": "https://api.github.com/repos/colin-fraser/jevotator"
+      },
+      "id": "r1136",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
     },
     {
       "id": "r060",
@@ -34374,6 +34695,51 @@
       "id": "r1116"
     },
     {
+      "section": "4. Research papers",
+      "category": "Open and alternative decision-model methods",
+      "title": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+      "description": "Studies repeating decision fields within a single prefill, mixed-budget adaptation and length-based repetition policies for open 4B decision models. Gains vary by checkpoint, task and layout, with additional input-token and attention costs. Experiments do not evaluate hosted Jev; code and data are announced for future release.",
+      "status": "Preprint",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15110"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.15110"
+        }
+      ],
+      "date": "2026-12-09",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.15110",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-09T15:06:00Z",
+      "date_note": "First submission timestamp in the original arXiv record, not the catalog date.",
+      "arxiv_id": "2612.15110",
+      "authors": [
+        "Lu, Yuheng",
+        "Liu, Zeming",
+        "Lei, Zeyang",
+        "Wang, Yunhong",
+        "Wang, Haifeng"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_release_search",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://arxiv.org/abs/2612.15110",
+          "https://arxiv.org/html/2612.15110v1"
+        ],
+        "scope": "Original abstract metadata, submission history and full HTML paper inspected, including methods, results and limitations. No confirmed author code/data release found; no independent experiments performed.",
+        "license_note": "No public implementation or weight license established. An announcement of future code/data is not an open-source or open-weight release."
+      },
+      "id": "r1144",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
+    },
+    {
       "id": "r115",
       "section": "4. Research papers",
       "category": "Networking and edge systems",
@@ -36070,6 +36436,52 @@
       ],
       "date_source_field": "submission_history.v1",
       "date_source_timestamp": "2026-10-22T05:56:54Z"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+      "description": "Evaluates Jev as a medical-agent decision primitive across 18 tracks and 152 closed-loop cases. Lower cost and waiting time accompany mixed quality results; the closed-loop confidence interval does not establish the stated three-point parity margin. Vignette tools are simulated, and code/data release remains pending.",
+      "status": "Preprint",
+      "icon": "heart",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11744"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.11744"
+        }
+      ],
+      "date": "2026-10-23",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.11744",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-10-23T16:15:09Z",
+      "date_note": "First submission timestamp in the original arXiv record, not the catalog date. Both citation metadata and v1 history give October 23 despite the 2612 identifier and later discovery; preserve the explicit source date.",
+      "arxiv_id": "2612.11744",
+      "authors": [
+        "Wei, Hao",
+        "Qi, Wenjin",
+        "He, Mengxian",
+        "Zhang, Minqing",
+        "Li, Linyuan",
+        "Yuan, Wu"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_release_search",
+        "checked_on": "2026-12-11",
+        "sources": [
+          "https://arxiv.org/abs/2612.11744",
+          "https://arxiv.org/html/2612.11744v1"
+        ],
+        "scope": "Original abstract metadata, submission history and full HTML paper inspected, including methods, results and limitations. No confirmed author code/data release found; no independent experiments performed.",
+        "license_note": "No public implementation or weight license established. An announcement of future code/data is not an open-source or open-weight release. MedNLI and MedDec access remains subject to PhysioNet agreements; a planned release does not waive upstream restrictions."
+      },
+      "id": "r1145",
+      "checked_on": "2026-12-11",
+      "cataloged_on": "2026-12-11"
     },
     {
       "id": "r631",
