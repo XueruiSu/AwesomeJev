@@ -3942,6 +3942,37 @@
       "cataloged_on": "2026-12-11"
     },
     {
+      "section": "2. Community discussion and writing",
+      "category": "Technical blogs and tutorials",
+      "title": "Jev pricing in 2026: what TypeSafe's decision model really costs",
+      "description": "Vendor-authored budgeting guide separates shared input state, question tokens, gateway charges and operational costs for Jev workflows. Includes illustrative request-volume calculations and batching advice. Its worked budgets and product comparisons are not independently measured production costs.",
+      "status": "Technical guide",
+      "icon": "coins",
+      "links": [
+        {
+          "label": "Blog",
+          "url": "https://www.rezolve.ai/blog/jev-pricing"
+        }
+      ],
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "date_source": "https://www.rezolve.ai/blog/jev-pricing",
+      "date_source_field": "JSON-LD datePublished",
+      "date_source_timestamp": "2026-12-11T14:33:05.823+00:00",
+      "date_note": "Article publication timestamp corroborated by the visible December 11 byline. Illustrative budgets are not measured deployment results.",
+      "artifact_verification": {
+        "method": "original_sources_and_author_artifacts",
+        "checked_on": "2026-12-12",
+        "sources": [
+          "https://www.rezolve.ai/blog/jev-pricing"
+        ],
+        "scope": "Original article, author byline and structured publication timestamp inspected. Pricing examples are attributed to this vendor guide; code was not executed and current commercial rate claims are not independently endorsed."
+      },
+      "id": "r1153",
+      "checked_on": "2026-12-12",
+      "cataloged_on": "2026-12-12"
+    },
+    {
       "id": "r035",
       "section": "2. Community discussion and writing",
       "category": "Reddit debates",
@@ -10834,6 +10865,48 @@
       "id": "r1136",
       "checked_on": "2026-12-11",
       "cataloged_on": "2026-12-11"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "JevRef — local rules with bounded Jev fallback",
+      "description": "Local rules and answer banks handle known cases before one bounded Jev request handles an eligible miss. Scoped, expiring verdicts and maintainer corrections support refresh without silently reusing stale answers. The SQLite design targets one server; fixture tests do not establish live decision accuracy.",
+      "status": "Open-source code · MIT",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/flowwweb/jevref"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/flowwweb/jevref",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-10T05:39:06Z",
+      "date_note": "Repository creation, not a model release, experiment date or first application deployment.",
+      "artifact_verification": {
+        "method": "original_sources_and_author_artifacts",
+        "checked_on": "2026-12-12",
+        "sources": [
+          "https://api.github.com/repos/flowwweb/jevref",
+          "https://github.com/flowwweb/jevref/blob/main/README.md",
+          "https://github.com/flowwweb/jevref/blob/main/DESIGN.md",
+          "https://github.com/flowwweb/jevref/blob/main/jev-provider.mjs",
+          "https://github.com/flowwweb/jevref/blob/main/LICENSE"
+        ],
+        "scope": "Original repository metadata, README and listed implementation or analysis files inspected. No independent execution, paid API calls or benchmark reproduction.",
+        "license_note": "MIT root license text inspected. Upstream data, models and services retain separate terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-12",
+        "source": "https://api.github.com/repos/flowwweb/jevref"
+      },
+      "id": "r1146",
+      "checked_on": "2026-12-12",
+      "cataloged_on": "2026-12-12"
     },
     {
       "id": "r060",
@@ -24415,6 +24488,88 @@
       "id": "r1128"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev confidence and abstention — behavioral replication",
+      "description": "Tests whether Jev 1.13 selected-option probabilities and self-evaluation predict voluntary abstention on trivia questions. Reports observational associations and a coverage–accuracy tradeoff; no hidden-activation intervention or causal steering test is performed. The repository includes code, raw outputs and an analysis report.",
+      "status": "Open-source code · MIT",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rdji20/jev-confidence-drives-abstention"
+        }
+      ],
+      "date": "2026-12-11",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/rdji20/jev-confidence-drives-abstention",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-11T22:53:46Z",
+      "date_note": "Repository creation, not a model release, experiment date or first application deployment.",
+      "artifact_verification": {
+        "method": "original_sources_and_author_artifacts",
+        "checked_on": "2026-12-12",
+        "sources": [
+          "https://api.github.com/repos/rdji20/jev-confidence-drives-abstention",
+          "https://github.com/rdji20/jev-confidence-drives-abstention/blob/main/README.md",
+          "https://github.com/rdji20/jev-confidence-drives-abstention/blob/main/results/REPORT.md",
+          "https://github.com/rdji20/jev-confidence-drives-abstention/blob/main/PREREGISTRATION.md",
+          "https://github.com/rdji20/jev-confidence-drives-abstention/blob/main/LICENSE"
+        ],
+        "scope": "Original repository metadata, README and listed implementation or analysis files inspected. No independent execution, paid API calls or benchmark reproduction. The preregistration file claims an earlier date, but this check does not establish prospective registration from the later-created public repository.",
+        "license_note": "MIT root license text inspected. Upstream data, models and services retain separate terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-12",
+        "source": "https://api.github.com/repos/rdji20/jev-confidence-drives-abstention"
+      },
+      "id": "r1148",
+      "checked_on": "2026-12-12",
+      "cataloged_on": "2026-12-12"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "JEV shrinkage — task adaptation and knowledge-floor experiments",
+      "description": "Course research compares prompting, probing and task fine-tuning across small-model ladders, using published Jev results as a reference. Explores adaptation versus retained task knowledge. Teacher agreement is not ground-truth accuracy, and inferred effective model size does not reveal Jev architecture. Public code has no established license.",
+      "status": "Public code · license unverified",
+      "icon": "flask",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/NickBernardini/JEV_shrinkage"
+        }
+      ],
+      "date": "2026-12-11",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/NickBernardini/JEV_shrinkage",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-11T18:46:16Z",
+      "date_note": "Repository creation, not a model release, experiment date or first application deployment.",
+      "artifact_verification": {
+        "method": "original_sources_and_author_artifacts",
+        "checked_on": "2026-12-12",
+        "sources": [
+          "https://api.github.com/repos/NickBernardini/JEV_shrinkage",
+          "https://github.com/NickBernardini/JEV_shrinkage/blob/main/README.md",
+          "https://github.com/NickBernardini/JEV_shrinkage/blob/main/06_results/tables/e0b_summary.md"
+        ],
+        "scope": "Original repository metadata, README and listed implementation or analysis files inspected. No independent execution, paid API calls or benchmark reproduction. Earlier experiment dates are not repository release dates; some reproduction steps depend on earlier local artifacts.",
+        "license_note": "No root license text or repository license metadata established; public visibility is not an open-source license."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-12",
+        "source": "https://api.github.com/repos/NickBernardini/JEV_shrinkage"
+      },
+      "id": "r1149",
+      "checked_on": "2026-12-12",
+      "cataloged_on": "2026-12-12"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -26054,6 +26209,47 @@
         "scope": "Documentation and available license inspected; no installation, execution or independent benchmark reproduction."
       },
       "id": "r1003"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Croma Jev — Colombian public-data decision workflows",
+      "description": "GovTech hackathon application combines Jev answers with explicit action and human-review rules for Colombian court, procurement, disaster-assistance and education records. Includes cached examples and optional live inference. Fewer uncertain answers in a sample do not establish decision accuracy or deployment readiness.",
+      "status": "Open-source code · MIT",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/croma-labs/croma-jev"
+        }
+      ],
+      "date": "2026-12-12",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/croma-labs/croma-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-12T00:59:33Z",
+      "date_note": "Repository creation, not a model release, experiment date or first application deployment.",
+      "artifact_verification": {
+        "method": "original_sources_and_author_artifacts",
+        "checked_on": "2026-12-12",
+        "sources": [
+          "https://api.github.com/repos/croma-labs/croma-jev",
+          "https://github.com/croma-labs/croma-jev/blob/main/README.md",
+          "https://github.com/croma-labs/croma-jev/blob/main/src/lib/judge.ts",
+          "https://github.com/croma-labs/croma-jev/blob/main/LICENSE"
+        ],
+        "scope": "Original repository metadata, README and listed implementation or analysis files inspected. No independent execution, paid API calls or benchmark reproduction.",
+        "license_note": "MIT root license text inspected. Upstream data, models and services retain separate terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 1,
+        "observed_on": "2026-12-12",
+        "source": "https://api.github.com/repos/croma-labs/croma-jev"
+      },
+      "id": "r1147",
+      "checked_on": "2026-12-12",
+      "cataloged_on": "2026-12-12"
     },
     {
       "id": "r092",
@@ -30775,6 +30971,119 @@
       "id": "r1118"
     },
     {
+      "section": "4. Research papers",
+      "category": "Robustness and security",
+      "title": "Efficient Phishing Website Detection with Typed Decision Models",
+      "description": "Uses typed indicators from Jev 1.14 and open models with a small classifier to release likely benign pages and escalate the rest. Thresholds degrade markedly on a different phishing dataset; small labeled recalibration sets help. Cascade runtime is estimated from separate stages and excludes page acquisition and preprocessing.",
+      "status": "Preprint",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16558"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.16558"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.16558v1"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sbaresearch/decisionModelPhishing"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.16558",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-10T11:19:19Z",
+      "date_note": "First arXiv submission, not artifact creation, indexing or cataloging date.",
+      "arxiv_id": "2612.16558",
+      "authors": [
+        "Goldenits, Georg",
+        "Raubitzek, Sebastian",
+        "Mohsin, Ahmad",
+        "Janicke, Helge",
+        "Ekelhart, Andreas"
+      ],
+      "artifact_verification": {
+        "method": "original_sources_and_author_artifacts",
+        "checked_on": "2026-12-12",
+        "sources": [
+          "https://arxiv.org/abs/2612.16558",
+          "https://arxiv.org/html/2612.16558v1",
+          "https://github.com/sbaresearch/decisionModelPhishing",
+          "https://github.com/sbaresearch/decisionModelPhishing/blob/main/README.md",
+          "https://api.github.com/repos/sbaresearch/decisionModelPhishing/git/trees/main?recursive=1",
+          "https://github.com/sbaresearch/decisionModelPhishing/blob/main/run_model_analysis.py"
+        ],
+        "scope": "Original abstract metadata, v1 submission history and full HTML paper inspected, including methods, results and limitations. No independent experiments performed. Author-linked public repository contains partial analysis/preprocessing scripts and sample tables; a complete replication package was not established.",
+        "license_note": "No code license found in the complete seven-file repository tree or metadata. Linked upstream datasets have separate access and licensing terms."
+      },
+      "id": "r1151",
+      "checked_on": "2026-12-12",
+      "cataloged_on": "2026-12-12"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Robustness and security",
+      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+      "description": "Constructs image perturbations on public source models and tests transfer to held-out decision models, including the Jev Luna API. Target queries are not used to construct attacks. Transfer does not establish Jev model lineage, and reported aggregate success across open targets is not a Jev-specific rate.",
+      "status": "Preprint",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16507"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.16507"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.16507v1"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Tauhmax/Sibling-Attack"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.16507",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-10T10:31:06Z",
+      "date_note": "First arXiv submission, not artifact creation, indexing or cataloging date.",
+      "arxiv_id": "2612.16507",
+      "authors": [
+        "Han, Tao",
+        "Yin, Haiyan",
+        "Shao, Jie-Jing"
+      ],
+      "artifact_verification": {
+        "method": "original_sources_and_author_artifacts",
+        "checked_on": "2026-12-12",
+        "sources": [
+          "https://arxiv.org/abs/2612.16507",
+          "https://arxiv.org/html/2612.16507v1",
+          "https://github.com/Tauhmax/Sibling-Attack",
+          "https://github.com/Tauhmax/Sibling-Attack/blob/main/README.md",
+          "https://github.com/Tauhmax/Sibling-Attack/blob/main/LICENSE",
+          "https://github.com/Tauhmax/Sibling-Attack/blob/main/NOTICE",
+          "https://github.com/Tauhmax/Sibling-Attack/blob/main/docs/REPRODUCIBILITY.md"
+        ],
+        "scope": "Original abstract metadata, v1 submission history and full HTML paper inspected, including methods, results and limitations. No independent experiments performed. Author-linked code, configuration and selected results inspected. The release documents source and small GPU smoke checks, not a complete numerical reproduction; DecisionRobust download reproduction remains unverified.",
+        "license_note": "MIT implementation/documentation license inspected. The repository does not distribute model weights or raw datasets; upstream model and dataset terms remain separate."
+      },
+      "id": "r1152",
+      "checked_on": "2026-12-12",
+      "cataloged_on": "2026-12-12"
+    },
+    {
       "id": "r104",
       "section": "4. Research papers",
       "category": "Agent memory, routing, and control",
@@ -33219,6 +33528,54 @@
         "license_note": "MIT code license inspected; third-party datasets, model weights and hosted services retain separate terms."
       },
       "id": "r1134"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "description": "Combines typed tool plans, Jev verification and conditional large-model repair instead of reviewing every step with a large model. A structurally valid plan may still execute after two unsuccessful safety-repair attempts. Short-chain, mostly single-trial results do not establish safety guarantees or general benchmark equivalence.",
+      "status": "Preprint",
+      "icon": "code",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17231"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.17231"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.17231v1"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.17231",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-10T18:13:41Z",
+      "date_note": "First arXiv submission, not artifact creation, indexing or cataloging date. Authors follow canonical abstract citation metadata; the HTML expands the final author name to Kotiya Mohith Goud.",
+      "arxiv_id": "2612.17231",
+      "authors": [
+        "Pandey, Akshat",
+        "Jain, Aryan",
+        "Mallela, Sarwari",
+        "Kotiya, Mohith"
+      ],
+      "artifact_verification": {
+        "method": "original_sources_and_author_artifacts",
+        "checked_on": "2026-12-12",
+        "sources": [
+          "https://arxiv.org/abs/2612.17231",
+          "https://arxiv.org/html/2612.17231v1"
+        ],
+        "scope": "Original abstract metadata, v1 submission history and full HTML paper inspected, including methods, results and limitations. No independent experiments performed.",
+        "license_note": "No confirmed public implementation or model-weight license established."
+      },
+      "id": "r1150",
+      "checked_on": "2026-12-12",
+      "cataloged_on": "2026-12-12"
     },
     {
       "id": "r110",
@@ -38746,8 +39103,8 @@
       "date_source": "https://arxiv.org/abs/2612.05874",
       "date_source_field": "submission_history.v1",
       "date_source_timestamp": "2026-12-03T15:09:29Z",
-      "date_note": "First arXiv submission, not a code, model or dataset release date.",
-      "checked_on": "2026-12-05",
+      "date_note": "First arXiv submission, not a code, model or dataset release date. Citation authors follow v2 (December 9, 2026), which adds Jianwei Lv and changes author order; the v1 date is retained.",
+      "checked_on": "2026-12-12",
       "cataloged_on": "2026-12-05",
       "arxiv_id": "2612.05874",
       "authors": [
@@ -38757,27 +39114,35 @@
         "Zhang, Zheng",
         "Yao, Yiyi",
         "Tang, Feng",
-        "Chen, Siyu",
-        "Wang, Yujin",
         "Wang, Luning",
         "Xie, Shiao",
+        "Chen, Siyu",
+        "Wang, Yujin",
         "Bu, Jin",
+        "Lv, Jianwei",
         "Yuan, Bo"
       ],
       "artifact_verification": {
         "method": "original_paper_and_available_author_artifacts",
-        "checked_on": "2026-12-05",
+        "checked_on": "2026-12-12",
         "sources": [
           "https://arxiv.org/abs/2612.05874",
           "https://arxiv.org/html/2612.05874",
           "https://github.com/Cutivis-Team/Cutivis",
           "https://huggingface.co/api/models/Cutivis-Team/Cutivis",
-          "https://huggingface.co/Cutivis-Team/Cutivis/raw/main/README.md"
+          "https://huggingface.co/Cutivis-Team/Cutivis/raw/main/README.md",
+          "https://arxiv.org/html/2612.05874v2"
         ],
-        "scope": "Original abstract, submission history, methods, results and relevant limitations inspected. No independent experiment reproduction. Exact artifact links are specified in the paper. GitHub metadata/README/license endpoints return HTTP 404, while unauthenticated Hub metadata and README return HTTP 401; public downloadable artifacts were not established.",
+        "scope": "Original paper and v2 author list inspected; no independent experiment reproduction. Exact artifact links are specified in the paper. GitHub README and license requests still return HTTP 404 on December 12. Hub metadata/README previously returned HTTP 401 on December 5; current Hub discovery requests failed with DNS errors, so they provide no new evidence of model access or link validity. Public downloadable artifacts and licenses remain unestablished.",
         "license_note": "No code or model license text available for inspection. The paper license does not establish artifact terms."
       },
-      "id": "r1062"
+      "id": "r1062",
+      "paper_revision": {
+        "version": "v2",
+        "updated_at": "2026-12-09T22:11:30Z",
+        "source": "https://arxiv.org/abs/2612.05874",
+        "checked_on": "2026-12-12"
+      }
     },
     {
       "section": "4. Research papers",
