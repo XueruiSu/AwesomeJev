@@ -9026,6 +9026,169 @@
     },
     {
       "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Jevcache — RisuAI prompt-stability plugin",
+      "description": "Uses Jev through OpenRouter to classify changing prompt segments, then reuses a per-chat layout that keeps a frozen prefix and appends updates. Identical prefixes bypass the judge; failures pass through the original request. Documented cache behavior and tests do not establish semantic preservation or measured provider savings.",
+      "status": "Public code · license unverified",
+      "icon": "database",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/magarindev-ctrl/Jevcache"
+        }
+      ],
+      "date": "2026-12-11",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/magarindev-ctrl/Jevcache",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-11T21:24:28Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/magarindev-ctrl/Jevcache",
+          "https://github.com/magarindev-ctrl/Jevcache/blob/main/README.md",
+          "https://api.github.com/repos/magarindev-ctrl/Jevcache/git/trees/main?recursive=1"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "No license file found in the complete repository tree; public availability does not establish redistribution rights."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/magarindev-ctrl/Jevcache"
+      },
+      "id": "r1156",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "OpenJevstice — advisory checks for OpenCode V2",
+      "description": "Ports Jevstice checks for requirements, plans, acceptance and source-backed claims to OpenCode V2. Records observed tool evidence and distinguishes failed, inconclusive, unavailable and unchecked results. Checks are advisory and cannot authenticate evidence or prove correctness; the alternative OpenCode provider route is only unit-tested.",
+      "status": "Open-source code · MIT",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/moonbrv/openjevstice"
+        }
+      ],
+      "date": "2026-12-11",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/moonbrv/openjevstice",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-11T23:25:13Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/moonbrv/openjevstice",
+          "https://github.com/moonbrv/openjevstice/blob/main/README.md",
+          "https://api.github.com/repos/moonbrv/openjevstice/git/trees/main?recursive=1",
+          "https://github.com/moonbrv/openjevstice/blob/main/LICENSE"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "MIT root license inspected, retaining the upstream copyright. The upstream strict autonomy supervisor is not ported."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/moonbrv/openjevstice"
+      },
+      "id": "r1157",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "JevHarnessLayer for Spring AI",
+      "description": "Batches context selection, tool disclosure, model-tier routing and conditional instructions into a pre-turn decision call. Separates decision scores from policy validation and execution-time tool permissions, with session state and an audit ledger. Included offline tests use stubs; they do not establish live-model quality or cache savings.",
+      "status": "Public code · license unverified",
+      "icon": "network",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Amr-Shams/JevHarnessLayer"
+        }
+      ],
+      "date": "2026-12-12",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Amr-Shams/JevHarnessLayer",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-12T17:14:50Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/Amr-Shams/JevHarnessLayer",
+          "https://github.com/Amr-Shams/JevHarnessLayer/blob/main/README.md",
+          "https://github.com/Amr-Shams/JevHarnessLayer/blob/main/decision-spring-ai/src/main/java/com/jevharness/spring/SpringAiJevDecisionAdapter.java",
+          "https://api.github.com/repos/Amr-Shams/JevHarnessLayer/git/trees/main?recursive=1"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "No license file found in the complete repository tree; root LICENSE returns 404 and metadata supplies no license."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/Amr-Shams/JevHarnessLayer"
+      },
+      "id": "r1155",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Jev Router for Hermes Kanban workers",
+      "description": "Uses Jev through OpenRouter to select model family and reasoning tier for unclaimed Kanban cards under configurable policy rules. Chat checks record recommendations without changing chat requests. Preserves explicit model pins, but polling leaves a documented reassignment race; private Hermes imports may break across upgrades.",
+      "status": "Open-source code · MIT",
+      "icon": "network",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/haebich/Jev-Router"
+        }
+      ],
+      "date": "2026-12-12",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/haebich/Jev-Router",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-12T07:48:30Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/haebich/Jev-Router",
+          "https://github.com/haebich/Jev-Router/blob/main/README.md",
+          "https://api.github.com/repos/haebich/Jev-Router/git/trees/main?recursive=1",
+          "https://github.com/haebich/Jev-Router/blob/main/LICENSE"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "MIT root license inspected. No live routing or cost-saving measurements independently reproduced."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/haebich/Jev-Router"
+      },
+      "id": "r1160",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
       "title": "Semantic Resilience for Spring WebFlux",
       "description": "Uses Jev Noul scores to detect semantic failures inside successful HTTP responses and turn them into errors that Resilience4j can count. The default fails open when evaluation fails; missing credentials can leave responses unscreened. Per-item evaluation adds a network round trip, and stub-server tests do not establish detection accuracy.",
@@ -10907,6 +11070,47 @@
       "id": "r1146",
       "checked_on": "2026-12-12",
       "cataloged_on": "2026-12-12"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Unofficial Diverge Jev decision agent",
+      "description": "Rust integration maps Diverge decision requests to Jev Choice, Noul and Score questions and returns their probabilities. Refuses chat requests, supports optional images and uses a separate keyring dependency. Documents shared credential scope and bounded retries; it is not an official TypeSafe integration.",
+      "status": "Open-source code · MIT",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/WiggidyW/diverge-jev-unofficial"
+        }
+      ],
+      "date": "2026-12-12",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/WiggidyW/diverge-jev-unofficial",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-12T00:04:59Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/WiggidyW/diverge-jev-unofficial",
+          "https://github.com/WiggidyW/diverge-jev-unofficial/blob/main/README.md",
+          "https://api.github.com/repos/WiggidyW/diverge-jev-unofficial/git/trees/main?recursive=1",
+          "https://github.com/WiggidyW/diverge-jev-unofficial/blob/main/LICENSE"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "MIT root license inspected. Registry image digests are author-documented; images were not downloaded or executed."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/WiggidyW/diverge-jev-unofficial"
+      },
+      "id": "r1162",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
     },
     {
       "id": "r060",
@@ -19725,6 +19929,55 @@
       }
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Local runtimes and alternative implementations",
+      "title": "noiseJev-16k RC1 — streaming speech-fault detector",
+      "description": "Adapts the independent Qwen-Audio-Jev Tiny encoder with a recurrent readout for twelve timestamped audio-fault alerts. Publishes inference code and an author-linked weight manifest. Selection-benchmark and synthetic-injection results are not field accuracy; this derivative does not establish audio support in hosted TypeSafe Jev.",
+      "status": "Apache-2.0 code · CC BY-NC-SA weights (author-declared)",
+      "icon": "gauge",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/KanuToCL/noiseJev"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/kanutoCL/noiseJev-16k"
+        }
+      ],
+      "date": "2026-12-11",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/KanuToCL/noiseJev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-11T16:54:53Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/KanuToCL/noiseJev",
+          "https://github.com/KanuToCL/noiseJev/blob/main/README.md",
+          "https://github.com/KanuToCL/noiseJev/blob/main/export_manifest.json",
+          "https://github.com/KanuToCL/noiseJev/blob/main/noisejev/hub.py",
+          "https://github.com/KanuToCL/noiseJev/blob/main/NOTICE",
+          "https://api.github.com/repos/KanuToCL/noiseJev/git/trees/main?recursive=1",
+          "https://github.com/KanuToCL/noiseJev/blob/main/LICENSE",
+          "https://github.com/KanuToCL/noiseJev/commit/331e5e6eaf426d03cf52619902a3add76932b008"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction. README and pinned downloader match the exact Hub repository, revision 6af51818202c2110e94bd0f424ac155a4f64e7e4, file sizes and hashes in export_manifest.json. Hub access failed; no weights downloaded or file hashes recomputed. Code creation date below is not a model release date.",
+        "license_note": "Original code is Apache-2.0; README, NOTICE and manifest declare adapted weights CC BY-NC-SA 4.0. Weight license is corroborated indirectly, not inspected on Hugging Face. Upstream runtime and media retain separate notices."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 1,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/KanuToCL/noiseJev"
+      },
+      "id": "r1158",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
+    },
+    {
       "id": "r078",
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
@@ -23714,6 +23967,37 @@
     {
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
+      "title": "AIM-Decision — classification, bias and browser benchmarks",
+      "description": "Compares Jev and other decision models on institutional labels, paired bias questions and browser tasks. Reports calibration and hardware-dependent cost estimates. Browser tasks run once per model on changing sites; partial private test sets, possible training overlap and differing runtime settings limit reproduction and general ranking claims.",
+      "status": "Independent benchmark report",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "Benchmark",
+          "url": "https://aimultiple.com/decision-models"
+        }
+      ],
+      "date": "2026-12-03",
+      "date_kind": "updated",
+      "date_source": "https://aimultiple.com/decision-models",
+      "date_source_field": "JSON-LD dateModified",
+      "date_source_timestamp": "2026-12-03T02:23:44+00:00",
+      "date_note": "Visible article update and JSON-LD dateModified agree on December 3. The data-download panel separately says December 11; neither is treated as the first benchmark publication. Discovered during the overlapping research window.",
+      "artifact_verification": {
+        "method": "original_report_and_methodology",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://aimultiple.com/decision-models"
+        ],
+        "scope": "Original report, methodology, limitations, update evidence and funding disclosure inspected. No benchmark execution or downloadable data-license audit. The report discloses Parallel as a subscriber to its System One benchmarking services."
+      },
+      "id": "r1165",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
       "title": "Jev-style visual decision evaluation harness",
       "description": "Runs Decision Index Vision and VisualDecisionBench with direct option-logit readouts and JevalKit adapters. Documents image budgets, tie handling and probabilistic metrics. Mind2Web training overlap, video inputs outside some model contracts and differing inference runtimes limit comparisons with official leaderboard scores.",
       "status": "Public code · license unverified",
@@ -24568,6 +24852,47 @@
       "id": "r1149",
       "checked_on": "2026-12-12",
       "cataloged_on": "2026-12-12"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Lodestar S1 versus Jev — public comparison harness",
+      "description": "Vendor-authored comparison covers prompt-injection detection and question answerability across 741 public examples. Publishes code and recorded results, but uses different thresholds and batching for the two services. The rerun script selects a moving Jev alias; reported costs and scores do not establish a fixed-version, matched operating-point advantage.",
+      "status": "Open-source code · MIT",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Lodestar-Inference/lodestar-vs-jev-benchmark"
+        }
+      ],
+      "date": "2026-12-12",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Lodestar-Inference/lodestar-vs-jev-benchmark",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-12T21:59:23Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/Lodestar-Inference/lodestar-vs-jev-benchmark",
+          "https://github.com/Lodestar-Inference/lodestar-vs-jev-benchmark/blob/main/README.md",
+          "https://github.com/Lodestar-Inference/lodestar-vs-jev-benchmark/blob/main/run_public_benchmarks.py",
+          "https://github.com/Lodestar-Inference/lodestar-vs-jev-benchmark/blob/main/LICENSE"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "MIT harness license inspected. Model services and upstream datasets have separate terms; no model weights are released here."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/Lodestar-Inference/lodestar-vs-jev-benchmark"
+      },
+      "id": "r1164",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
     },
     {
       "id": "r086",
@@ -26213,6 +26538,89 @@
     {
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
+      "title": "Polish-law drafting-defect pipeline and Lean checks",
+      "description": "Uses Jev to triage regulations and delegations within a larger pipeline of deterministic detectors, model review and Lean checks. Includes a small Snap–Jev comparison. Lean verifies encoded data relationships, not legal interpretation; findings were checked by an agent and have not been reviewed by a lawyer.",
+      "status": "Open-source code · MIT",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mateuszkardas/polish-law-lean"
+        }
+      ],
+      "date": "2026-12-11",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/mateuszkardas/polish-law-lean",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-11T19:30:47Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/mateuszkardas/polish-law-lean",
+          "https://github.com/mateuszkardas/polish-law-lean/blob/main/README.md",
+          "https://github.com/mateuszkardas/polish-law-lean/blob/main/docs/snap_vs_jev.md",
+          "https://api.github.com/repos/mateuszkardas/polish-law-lean/git/trees/main?recursive=1",
+          "https://github.com/mateuszkardas/polish-law-lean/blob/main/LICENSE"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "MIT code and CC BY 4.0 findings/documentation explicitly distinguished in the root license."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 30,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/mateuszkardas/polish-law-lean"
+      },
+      "id": "r1154",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Grounded — policy-backed support-reply review",
+      "description": "Checks reply claims and explicit obligations against policy text using local rules or optional Jev verdict-and-evidence questions. Local safeguards can override a model approval. Only eighteen labeled benchmark cases ship publicly; larger author-reported regression results include tuning on those examples and do not establish unseen-task accuracy.",
+      "status": "Public code · license unverified",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/namanrana16/Grounded"
+        }
+      ],
+      "date": "2026-12-11",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/namanrana16/Grounded",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-11T21:35:00Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/namanrana16/Grounded",
+          "https://github.com/namanrana16/Grounded/blob/main/README.md",
+          "https://github.com/namanrana16/Grounded/blob/main/grounded/jev.py",
+          "https://api.github.com/repos/namanrana16/Grounded/git/trees/main?recursive=1"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "No license file found in the complete repository tree; root LICENSE returns 404 and metadata supplies no license."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/namanrana16/Grounded"
+      },
+      "id": "r1163",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
       "title": "Croma Jev — Colombian public-data decision workflows",
       "description": "GovTech hackathon application combines Jev answers with explicit action and human-review rules for Colombian court, procurement, disaster-assistance and education records. Includes cached examples and optional live inference. Fewer uncertain answers in a sample do not establish decision accuracy or deployment readiness.",
       "status": "Open-source code · MIT",
@@ -26250,6 +26658,88 @@
       "id": "r1147",
       "checked_on": "2026-12-12",
       "cataloged_on": "2026-12-12"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev tutorial recommendation pipeline",
+      "description": "Shortlists tutorials in code, batches Jev Noul and Score questions, then applies thresholds and labels fallback suggestions as popular. Uses fictional learners and tutorials; stub tests cover control flow rather than recommendation quality. Shortlist omissions cannot be recovered by the judge.",
+      "status": "Public code · MIT declared",
+      "icon": "compass",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rohittiwari-dev/jev-recommender"
+        }
+      ],
+      "date": "2026-12-12",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/rohittiwari-dev/jev-recommender",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-12T16:12:15Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/rohittiwari-dev/jev-recommender",
+          "https://github.com/rohittiwari-dev/jev-recommender/blob/main/README.md",
+          "https://github.com/rohittiwari-dev/jev-recommender/blob/main/package.json",
+          "https://api.github.com/repos/rohittiwari-dev/jev-recommender/git/trees/main?recursive=1"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "README and package.json declare MIT, but no full license file was found in the complete tree; root LICENSE returns 404."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/rohittiwari-dev/jev-recommender"
+      },
+      "id": "r1159",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev Village — Minecraft village-economy experiment",
+      "description": "Fabric mod tracks villager work, meals and emerald transfers, with local rules and optional Jev resident decisions alongside a DeepSeek chief. Distinguishes model decisions from fallback behavior. Individual work-and-food cycles have been observed by the author; long-term village self-sufficiency remains an open question.",
+      "status": "Open-source code · MIT",
+      "icon": "gamepad",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/onlynextstep/jev-village"
+        }
+      ],
+      "date": "2026-12-12",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/onlynextstep/jev-village",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-12T20:50:54Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-13",
+        "sources": [
+          "https://api.github.com/repos/onlynextstep/jev-village",
+          "https://github.com/onlynextstep/jev-village/blob/main/README.md",
+          "https://api.github.com/repos/onlynextstep/jev-village/git/trees/main?recursive=1",
+          "https://github.com/onlynextstep/jev-village/blob/main/LICENSE"
+        ],
+        "scope": "Original metadata, README and available license evidence inspected; listed implementation files were read where provided. No paid API calls, installation, code execution or independent benchmark reproduction.",
+        "license_note": "MIT original code license inspected; Minecraft, Fabric dependencies and bundled third-party material retain their own terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-13",
+        "source": "https://api.github.com/repos/onlynextstep/jev-village"
+      },
+      "id": "r1161",
+      "checked_on": "2026-12-13",
+      "cataloged_on": "2026-12-13"
     },
     {
       "id": "r092",
@@ -31031,7 +31521,7 @@
       "section": "4. Research papers",
       "category": "Robustness and security",
       "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
-      "description": "Constructs image perturbations on public source models and tests transfer to held-out decision models, including the Jev Luna API. Target queries are not used to construct attacks. Transfer does not establish Jev model lineage, and reported aggregate success across open targets is not a Jev-specific rate.",
+      "description": "Constructs image perturbations on public source models and tests transfer to held-out decision models, including TypeSafe Jev via OpenRouter and OpenAI Luna. Target queries are not used to construct attacks. Transfer does not establish Jev model lineage, and reported aggregate success across open targets is not a Jev-specific rate.",
       "status": "Preprint",
       "icon": "shield",
       "links": [
@@ -31066,7 +31556,7 @@
       ],
       "artifact_verification": {
         "method": "original_sources_and_author_artifacts",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "sources": [
           "https://arxiv.org/abs/2612.16507",
           "https://arxiv.org/html/2612.16507v1",
@@ -31076,11 +31566,11 @@
           "https://github.com/Tauhmax/Sibling-Attack/blob/main/NOTICE",
           "https://github.com/Tauhmax/Sibling-Attack/blob/main/docs/REPRODUCIBILITY.md"
         ],
-        "scope": "Original abstract metadata, v1 submission history and full HTML paper inspected, including methods, results and limitations. No independent experiments performed. Author-linked code, configuration and selected results inspected. The release documents source and small GPU smoke checks, not a complete numerical reproduction; DecisionRobust download reproduction remains unverified.",
+        "scope": "Original abstract metadata, v1 submission history and full HTML paper inspected, including methods, results and limitations. No independent experiments performed. Author-linked code, configuration and selected results inspected. The release documents source and small GPU smoke checks, not a complete numerical reproduction; DecisionRobust download reproduction remains unverified. December 13 correction: Appendix A.1 and API result tables distinguish OpenAI Luna from TypeSafe Jev via OpenRouter; they are separate services, not a Jev Luna model.",
         "license_note": "MIT implementation/documentation license inspected. The repository does not distribute model weights or raw datasets; upstream model and dataset terms remain separate."
       },
       "id": "r1152",
-      "checked_on": "2026-12-12",
+      "checked_on": "2026-12-13",
       "cataloged_on": "2026-12-12"
     },
     {
