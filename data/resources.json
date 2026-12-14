@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-14",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -9186,6 +9186,128 @@
       "id": "r1160",
       "checked_on": "2026-12-13",
       "cataloged_on": "2026-12-13"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Jev Explorer — bounded website exploration",
+      "description": "Uses Jev and Playwright to explore a site within a state budget, recording screenshots, HTML, navigation branches and replay paths for offline review. Sends text snapshots to the judge. Coverage decisions are model judgments; navigation filters are not a sandbox and do not guarantee side-effect-free browsing.",
+      "status": "Public code · license unverified",
+      "icon": "browser",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/amuldowney/jev-explorer"
+        }
+      ],
+      "date": "2026-12-13",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/amuldowney/jev-explorer",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-13T01:33:46Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://api.github.com/repos/amuldowney/jev-explorer",
+          "https://github.com/amuldowney/jev-explorer/blob/main/README.md",
+          "https://api.github.com/repos/amuldowney/jev-explorer/git/trees/main?recursive=1"
+        ],
+        "scope": "Original metadata, README, complete file tree and available license inspected; additional source files listed here were read where supplied. No code execution, paid API calls or independent performance reproduction.",
+        "license_note": "No license file found in the complete repository tree and metadata supplies no license. Public code availability does not establish redistribution rights."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-14",
+        "source": "https://api.github.com/repos/amuldowney/jev-explorer"
+      },
+      "id": "r1166",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Pi Jev Picks — reasoning-effort selection",
+      "description": "Pi extension uses Jev Choice to select reasoning effort from the prompt while retaining the current model. Supports TypeSafe and OpenRouter, manual overrides and project categories. Failures retain the prior or startup effort; prompt truncation and model-specific decision timing limit the context seen by the judge.",
+      "status": "Open-source code · MIT",
+      "icon": "network",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wayne930242/pi-jev-picks"
+        }
+      ],
+      "date": "2026-12-13",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/wayne930242/pi-jev-picks",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-13T04:44:30Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://api.github.com/repos/wayne930242/pi-jev-picks",
+          "https://github.com/wayne930242/pi-jev-picks/blob/main/README.md",
+          "https://api.github.com/repos/wayne930242/pi-jev-picks/git/trees/main?recursive=1",
+          "https://github.com/wayne930242/pi-jev-picks/blob/main/LICENSE"
+        ],
+        "scope": "Original metadata, README, complete file tree and available license inspected; additional source files listed here were read where supplied. No code execution, paid API calls or independent performance reproduction.",
+        "license_note": "MIT code license inspected; dependencies and externally hosted models retain separate terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-14",
+        "source": "https://api.github.com/repos/wayne930242/pi-jev-picks"
+      },
+      "id": "r1167",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "OpenCode V2 Jev Router",
+      "description": "Routes a virtual auto model to fast, balanced, deep or frontier tiers using Jev classification on each prompt. Applies a base tier for short or low-confidence inputs and falls down the tier chain when destinations are unavailable. Includes route logs and a TUI indicator; routing policy does not establish answer-quality equivalence.",
+      "status": "Open-source code · MIT",
+      "icon": "network",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vkkotha/opencode2-jev-router"
+        }
+      ],
+      "date": "2026-12-13",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/vkkotha/opencode2-jev-router",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-13T03:06:03Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://api.github.com/repos/vkkotha/opencode2-jev-router",
+          "https://github.com/vkkotha/opencode2-jev-router/blob/main/README.md",
+          "https://api.github.com/repos/vkkotha/opencode2-jev-router/git/trees/main?recursive=1",
+          "https://github.com/vkkotha/opencode2-jev-router/blob/main/LICENSE"
+        ],
+        "scope": "Original metadata, README, complete file tree and available license inspected; additional source files listed here were read where supplied. No code execution, paid API calls or independent performance reproduction.",
+        "license_note": "MIT code license inspected; dependencies and externally hosted models retain separate terms."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-14",
+        "source": "https://api.github.com/repos/vkkotha/opencode2-jev-router"
+      },
+      "id": "r1168",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
     },
     {
       "section": "3. Infrastructure, models, and applications",
@@ -19978,6 +20100,55 @@
       "cataloged_on": "2026-12-13"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Local runtimes and alternative implementations",
+      "title": "Jeveration on CPU — community inference experiments",
+      "description": "Adapts the independent Jeveration image model for CPU inference with bfloat16 loading and dtype hooks. Includes scripts and recorded timings for generation, image transformations and dense prediction. Small comparisons across different sessions and precisions are anecdotal; the refactored scripts have only a quick-start smoke check, not a full benchmark rerun.",
+      "status": "Open-source code · MIT",
+      "icon": "gauge",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/eforus-overseer/Jeveration-on-CPU"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.24738"
+        },
+        {
+          "label": "Upstream",
+          "url": "https://github.com/Carol-lyh/Jeveration"
+        }
+      ],
+      "date": "2026-12-13",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/eforus-overseer/Jeveration-on-CPU",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-13T18:52:14Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://api.github.com/repos/eforus-overseer/Jeveration-on-CPU",
+          "https://github.com/eforus-overseer/Jeveration-on-CPU/blob/main/README.md",
+          "https://api.github.com/repos/eforus-overseer/Jeveration-on-CPU/git/trees/main?recursive=1",
+          "https://github.com/eforus-overseer/Jeveration-on-CPU/blob/main/LICENSE"
+        ],
+        "scope": "Original metadata, README, complete file tree and available license inspected; additional source files listed here were read where supplied. No code execution, paid API calls or independent performance reproduction.",
+        "license_note": "MIT code license inspected; dependencies and externally hosted models retain separate terms. The CPU adaptation states that it ships no upstream model code or weights; no new weight release is inferred."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-14",
+        "source": "https://api.github.com/repos/eforus-overseer/Jeveration-on-CPU"
+      },
+      "id": "r1172",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
+    },
+    {
       "id": "r078",
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
@@ -26742,6 +26913,132 @@
       "cataloged_on": "2026-12-13"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "JEV-9B structured HPO query builder",
+      "description": "Uses the independent AutoTrust JEV-9B model to answer fifteen batched questions about an optimization request, then assembles and validates a constrained JSON query. Includes English and Polish demonstration notebooks. Numeric extraction uses a simple regular expression, and five authored prompts do not establish general extraction accuracy.",
+      "status": "Public code · license unverified",
+      "icon": "code",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nixpl/jev-hpo-query-builder"
+        },
+        {
+          "label": "Base model",
+          "url": "https://huggingface.co/autotrust/JEV-9B"
+        }
+      ],
+      "date": "2026-12-13",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/nixpl/jev-hpo-query-builder",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-13T15:26:00Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://api.github.com/repos/nixpl/jev-hpo-query-builder",
+          "https://github.com/nixpl/jev-hpo-query-builder/blob/main/README.md",
+          "https://api.github.com/repos/nixpl/jev-hpo-query-builder/git/trees/main?recursive=1",
+          "https://github.com/nixpl/jev-hpo-query-builder/blob/main/presentation_notebook/jev_demo_engine.py"
+        ],
+        "scope": "Original metadata, README, complete file tree and available license inspected; additional source files listed here were read where supplied. No code execution, paid API calls or independent performance reproduction. README corroborates the exact AutoTrust model identity indirectly. Current Hub files and model license were not re-inspected because Hub discovery requests failed with DNS timeouts. Repository creation is not a weight-release date.",
+        "license_note": "No license file found in the complete repository tree and metadata supplies no license. Public code availability does not establish redistribution rights."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-14",
+        "source": "https://api.github.com/repos/nixpl/jev-hpo-query-builder"
+      },
+      "id": "r1169",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev student-detail disclosure gate demo",
+      "description": "Combines cumulative Jev classifications with deterministic rules about combinations of student details, then checks whether the current reply discloses or confirms a flagged combination. Routes scripted replies to allow, review or block and blocks API failures. Fictional examples demonstrate control flow, not legal compliance or validated privacy protection.",
+      "status": "Public code · license unverified",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zachary-walters/jev-demo-pii-gate"
+        }
+      ],
+      "date": "2026-12-13",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/zachary-walters/jev-demo-pii-gate",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-13T03:23:08Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://api.github.com/repos/zachary-walters/jev-demo-pii-gate",
+          "https://github.com/zachary-walters/jev-demo-pii-gate/blob/main/README.md",
+          "https://api.github.com/repos/zachary-walters/jev-demo-pii-gate/git/trees/main?recursive=1",
+          "https://github.com/zachary-walters/jev-demo-pii-gate/blob/main/docs/pii-combinations.md"
+        ],
+        "scope": "Original metadata, README, complete file tree and available license inspected; additional source files listed here were read where supplied. No code execution, paid API calls or independent performance reproduction.",
+        "license_note": "No license file found in the complete repository tree and metadata supplies no license. Public code availability does not establish redistribution rights."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-14",
+        "source": "https://api.github.com/repos/zachary-walters/jev-demo-pii-gate"
+      },
+      "id": "r1170",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev Ed-Fi descriptor mapping demo",
+      "description": "Maps Aeries-style payload values to Ed-Fi 6.2 descriptors with Jev Choice and a review threshold. Large catalogs use chunked shortlists before a final choice; there is no explicit none option. Includes code-mapping evaluations, but assumed payload fields, shortlist losses and unsupported labels limit integration and confidence claims.",
+      "status": "Public code · license unverified",
+      "icon": "database",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zachary-walters/jev-demo-edfi-descriptors"
+        }
+      ],
+      "date": "2026-12-13",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/zachary-walters/jev-demo-edfi-descriptors",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-13T02:38:09Z",
+      "date_note": "GitHub repository creation, not experiment time, model-weight release or cataloging date.",
+      "artifact_verification": {
+        "method": "author_documentation_and_public_repository_files",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://api.github.com/repos/zachary-walters/jev-demo-edfi-descriptors",
+          "https://github.com/zachary-walters/jev-demo-edfi-descriptors/blob/main/README.md",
+          "https://api.github.com/repos/zachary-walters/jev-demo-edfi-descriptors/git/trees/main?recursive=1"
+        ],
+        "scope": "Original metadata, README, complete file tree and available license inspected; additional source files listed here were read where supplied. No code execution, paid API calls or independent performance reproduction.",
+        "license_note": "No license file found in the complete repository tree and metadata supplies no license. Public code availability does not establish redistribution rights."
+      },
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-14",
+        "source": "https://api.github.com/repos/zachary-walters/jev-demo-edfi-descriptors"
+      },
+      "id": "r1171",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
+    },
+    {
       "id": "r092",
       "section": "4. Research papers",
       "category": "Surveys and broad evaluations",
@@ -29823,6 +30120,55 @@
         "license_note": "Paper access does not establish a code, dataset or model license."
       },
       "id": "r1133"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+      "description": "Evaluates summary faithfulness and coverage using decision probabilities, including zero-shot Jev 1.13 and d1-ultra. Its separately fine-tuned local evaluator uses d1-2B, not Jev weights. Benchmark agreement and estimated API costs do not establish universal summary quality; code and trained-model release remain announced.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15773"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.15773"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.15773"
+        }
+      ],
+      "date": "2026-12-09",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.15773",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-09T20:46:40Z",
+      "date_note": "First arXiv submission, not indexing, artifact creation or cataloging date.",
+      "arxiv_id": "2612.15773",
+      "authors": [
+        "Yuan, Haohan",
+        "Niu, Xi",
+        "Tan, Zhen",
+        "Xu, Depeng",
+        "Zhang, Haopeng"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifacts",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://arxiv.org/abs/2612.15773",
+          "https://arxiv.org/html/2612.15773"
+        ],
+        "scope": "Original submission history, author metadata and paper methods, results and limitations inspected. No independent experiments performed.",
+        "license_note": "Paper announces code and trained-model release; no released author artifacts or their licenses verified in the inspected original sources and targeted search."
+      },
+      "id": "r1174",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
     },
     {
       "id": "r101",
@@ -33970,6 +34316,81 @@
     {
       "section": "4. Research papers",
       "category": "Agent memory, routing, and control",
+      "title": "Action Decision Models for Computer Use",
+      "description": "Trains action preferences from a teacher with privileged lookahead, then reuses them for candidate selection and actor improvement. Evaluates Jev 1.13 as a decision comparator and an actor baseline. Compact-head efficiency remains dependent on candidate generation and browser costs; several API comparisons use only one run.",
+      "status": "Preprint",
+      "icon": "network",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11711"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.11711"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2612.11711"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RAIVNLab/action-decision-models"
+        },
+        {
+          "label": "Models and data",
+          "url": "https://huggingface.co/collections/zixianma/action-decision-models-6b131876ae64dcd96c2f4982"
+        }
+      ],
+      "date": "2026-12-07",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.11711",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-07T18:59:22Z",
+      "date_note": "First arXiv submission, not indexing, artifact creation or cataloging date.",
+      "arxiv_id": "2612.11711",
+      "authors": [
+        "Ma, Zixian",
+        "Teterwak, Piotr",
+        "An, David",
+        "Yan, Jiayuan",
+        "He, Qijia",
+        "Liu, Xunmei",
+        "Ray, Arijit",
+        "Li, Shaoxuan",
+        "Song, Linxin",
+        "Plummer, Bryan A.",
+        "Saenko, Kate",
+        "Wang, Zihan",
+        "Ren, Zhongzheng",
+        "Krishna, Ranjay"
+      ],
+      "attention": {
+        "platform": "GitHub",
+        "stars": 8,
+        "observed_on": "2026-12-14",
+        "source": "https://api.github.com/repos/RAIVNLab/action-decision-models"
+      },
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifacts",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://arxiv.org/abs/2612.11711",
+          "https://arxiv.org/html/2612.11711",
+          "https://github.com/RAIVNLab/action-decision-models/blob/main/README.md",
+          "https://github.com/RAIVNLab/action-decision-models/blob/main/LICENSE",
+          "https://github.com/RAIVNLab/action-decision-models/blob/main/docs/REFERENCES.md"
+        ],
+        "scope": "Original submission history, author metadata and paper methods, results and limitations inspected. No independent experiments performed. Author README and model/data reference table corroborate the exact Hub collection and repository IDs indirectly. Hub access remains unavailable; no model files downloaded. Paper v2 is dated 2026-12-09T18:21:59Z; the catalog date remains v1. Repository BibTeX uses Jason Ren, while the original arXiv metadata names Zhongzheng Ren; original arXiv author metadata is retained.",
+        "license_note": "Apache-2.0 original code license inspected; vendored code retains upstream terms. Model and dataset licenses are delegated to Hub cards and were not verified. Do not infer weight or data licensing from the code license."
+      },
+      "id": "r1173",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
       "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
       "description": "Combines offline quantized tool retrieval, schema pruning and confidence-gated routing through Jev. Publishes an implementation and scoped tool-selection evaluations. Upfront per-query pruning can break prefix caching and raise costs; missed shortlist tools cannot be recovered. Direct dispatch selects a tool name rather than generating arguments, and retrieval speed is not end-to-end agent latency.",
       "status": "Preprint",
@@ -35273,6 +35694,57 @@
         "license_note": "Apache-2.0 code license inspected.",
         "scope": "Original documents inspected; no code execution or reproduction."
       }
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Open and alternative decision-model methods",
+      "title": "EgoJev: Finding Evidence in Egocentric Video by Reading VLM Decisions",
+      "description": "Applies Jev-inspired decision readouts to labeled video thumbnails using a frozen VLM, refining evidence windows and placing answer frames at distribution quantiles. This independent method does not use hosted Jev. It requires image recognition and full label probabilities; missed visual evidence cannot be recovered by the readout.",
+      "status": "Preprint",
+      "icon": "video",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.24616"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.24616"
+        },
+        {
+          "label": "HTML",
+          "url": "https://arxiv.org/html/2611.24616"
+        },
+        {
+          "label": "Project",
+          "url": "https://vcg.seas.harvard.edu/publications/egojev"
+        }
+      ],
+      "date": "2026-11-18",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2611.24616",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-11-18T15:34:10Z",
+      "date_note": "First arXiv submission, not indexing, artifact creation or cataloging date.",
+      "arxiv_id": "2611.24616",
+      "authors": [
+        "Lee, Chunggi",
+        "Pfister, Hanspeter"
+      ],
+      "artifact_verification": {
+        "method": "original_paper_and_author_artifacts",
+        "checked_on": "2026-12-14",
+        "sources": [
+          "https://arxiv.org/abs/2611.24616",
+          "https://arxiv.org/html/2611.24616",
+          "https://vcg.seas.harvard.edu/publications/egojev"
+        ],
+        "scope": "Original submission history, author metadata and paper methods, results and limitations inspected. No independent experiments performed.",
+        "license_note": "No author implementation, new weights or software license verified in the paper or institutional project page."
+      },
+      "id": "r1175",
+      "checked_on": "2026-12-14",
+      "cataloged_on": "2026-12-14"
     },
     {
       "id": "r952",
