@@ -2,6 +2,29 @@
   "title": "Big News",
   "events": [
     {
+      "date": "2026-12-16",
+      "icon": "rocket",
+      "headline": "TypeSafe introduces Jev 1.16, its first long-term support model.",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "label": "Official announcement",
+      "note": "TypeSafe commits to 24 months of support and 12 months of deprecation notice. The [model reference](https://docs.typesafe.ai/models) lists jev-1.16.0 under jev-preview and keeps jev-latest on 1.14.0.",
+      "date_source": "https://typesafe.ai/blog/jev-1-16",
+      "date_source_field": "Visible article date",
+      "date_note": "The announcement displays Dec 16, 2026.",
+      "attention": {
+        "platform": "GitHub",
+        "observed_on": "2026-12-17",
+        "source": "https://github.com/josh-p-dev/jev_logo_finder",
+        "sources": [
+          "https://github.com/josh-p-dev/jev_logo_finder",
+          "https://github.com/nicia-ai/countercheck",
+          "https://github.com/Fox-Islam/jevlint"
+        ],
+        "repository_mentions": 3,
+        "note": "Three independent README references to jev-1.16.0: a visual search upgrade, Countercheck evaluation archives, and a jevlint version pinning example. These are documented references, not user counts."
+      }
+    },
+    {
       "date": "2026-11-25",
       "icon": "chat",
       "headline": "Modaic’s Qwen-backbone hypothesis sparks a widely discussed Jev architecture debate.",

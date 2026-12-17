@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -152,23 +152,23 @@
       "section": "1. Origins and official resources",
       "category": "Launch and first-party references",
       "title": "Model reference",
-      "description": "Official version identifiers, inputs, limits, and model aliases. The inspected page maps both jev-latest and jev-preview to Jev 1.14.0, with no separate preview build. Pinned model IDs avoid silent alias changes; experimental capabilities retain their documented opt-in requirements.",
+      "description": "Lists supported model IDs, limits, and aliases. The December 16 documentation maps jev-preview to jev-1.16.0 and jev-latest to jev-1.14.0. Pin a version to avoid alias changes.",
       "status": "Official",
-      "date": "2026-10-23",
+      "date": "2026-12-16",
       "links": [
         {
           "label": "Source",
           "url": "https://docs.typesafe.ai/models"
         }
       ],
-      "checked_on": "2026-10-25",
+      "checked_on": "2026-12-17",
       "icon": "chip",
       "date_kind": "updated",
       "date_source": "https://docs.typesafe.ai/models",
       "cataloged_on": "2026-10-03",
       "date_source_field": "dateModified",
-      "date_source_timestamp": "2026-10-23T22:20:51.725Z",
-      "date_note": "Page dateModified, not the exact time the aliases changed. The current mapping was directly verified on October 25; Jev 1.14 first appeared on October 14."
+      "date_source_timestamp": "2026-12-16T21:17:28.427Z",
+      "date_note": "The page dateModified timestamp dates the documentation update. It does not establish the exact time the preview alias changed."
     },
     {
       "id": "r009",
@@ -479,6 +479,32 @@
         "scope": "Original announcement, dated metadata and API documentation inspected. Hosted service availability is vendor-documented; no paid request or independent accuracy/latency test performed. No model weights or service implementation release established."
       },
       "id": "r1045"
+    },
+    {
+      "section": "1. Origins and official resources",
+      "category": "Launch and first-party references",
+      "title": "Jev 1.16: One small step for model number, one giant leap for prod",
+      "description": "TypeSafe introduces its first LTSafe model, jev-1.16.0, with 24 months of support and 12 months of deprecation notice. The announcement also covers workspace spending and rate limits.",
+      "status": "Official",
+      "icon": "rocket",
+      "links": [
+        {
+          "label": "Blog",
+          "url": "https://typesafe.ai/blog/jev-1-16"
+        },
+        {
+          "label": "Models",
+          "url": "https://docs.typesafe.ai/models"
+        }
+      ],
+      "date": "2026-12-16",
+      "date_kind": "published",
+      "date_source": "https://typesafe.ai/blog/jev-1-16",
+      "date_source_field": "Visible article date",
+      "date_note": "The announcement displays Dec 16, 2026. The model reference separately lists the preview alias.",
+      "id": "r1201",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
     },
     {
       "id": "r013",
@@ -9514,6 +9540,45 @@
     },
     {
       "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Jev world model",
+      "description": "Uses Jev 1.14 to select Android actions and a Qwen-based model to predict screen changes when confidence is low.",
+      "icon": "phone",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/whale1510/jev_worldmodel"
+        }
+      ],
+      "date": "2026-12-16",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/whale1510/jev_worldmodel",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-16T05:12:04Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-17",
+        "source": "https://api.github.com/repos/whale1510/jev_worldmodel"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://api.github.com/repos/whale1510/jev_worldmodel",
+          "https://github.com/whale1510/jev_worldmodel"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1203",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
       "title": "Semantic Resilience for Spring WebFlux",
       "description": "Uses Jev Noul scores to detect semantic failures inside successful HTTP responses and turn them into errors that Resilience4j can count. The default fails open when evaluation fails; missing credentials can leave responses unscreened. Per-item evaluation adds a network round trip, and stub-server tests do not establish detection accuracy.",
@@ -9651,6 +9716,45 @@
       "icon": "database",
       "date_kind": "repository_created",
       "date_source": "https://api.github.com/repos/realbogart/jev"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "jevlint",
+      "description": "Checks System One queries for ambiguous wording and flags model version pins that differ from the resolved build.",
+      "icon": "code",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Fox-Islam/jevlint"
+        }
+      ],
+      "date": "2026-09-22",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Fox-Islam/jevlint",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-09-22T21:44:50Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 2,
+        "observed_on": "2026-12-17",
+        "source": "https://api.github.com/repos/Fox-Islam/jevlint"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://api.github.com/repos/Fox-Islam/jevlint",
+          "https://github.com/Fox-Islam/jevlint"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1209",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
     },
     {
       "id": "r132",
@@ -23456,6 +23560,45 @@
       }
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Countercheck",
+      "description": "Provides a contradiction detection API and a reproducible decision-model evaluation harness with archived Jev 1.16 results.",
+      "icon": "scales",
+      "status": "Public code · Apache-2.0 declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nicia-ai/countercheck"
+        }
+      ],
+      "date": "2026-11-05",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/nicia-ai/countercheck",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-11-05T01:12:58Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-17",
+        "source": "https://api.github.com/repos/nicia-ai/countercheck"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://api.github.com/repos/nicia-ai/countercheck",
+          "https://github.com/nicia-ai/countercheck"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · Apache-2.0 declared"
+      },
+      "id": "r1208",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
+    },
+    {
       "id": "r807",
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
@@ -27820,6 +27963,201 @@
       "cataloged_on": "2026-12-16"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "TypeSafe logo finder",
+      "description": "Combines local logo matching with a Jev 1.16 decision and includes recorded visual search examples.",
+      "icon": "eye",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/josh-p-dev/jev_logo_finder"
+        }
+      ],
+      "date": "2026-12-15",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/josh-p-dev/jev_logo_finder",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-15T00:17:46Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-17",
+        "source": "https://api.github.com/repos/josh-p-dev/jev_logo_finder"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://api.github.com/repos/josh-p-dev/jev_logo_finder",
+          "https://github.com/josh-p-dev/jev_logo_finder"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1207",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev Radar",
+      "description": "Uses Jev to search large images and checks a proposed match by masking it and repeating the search.",
+      "icon": "eye",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/arihantbansal/jev-radar"
+        }
+      ],
+      "date": "2026-12-16",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/arihantbansal/jev-radar",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-16T21:01:05Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-17",
+        "source": "https://api.github.com/repos/arihantbansal/jev-radar"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://api.github.com/repos/arihantbansal/jev-radar",
+          "https://github.com/arihantbansal/jev-radar"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1202",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "One Frame Early",
+      "description": "Pairs Jev and Qwen translation choices with Lean 4 checks on subtitle timing constraints.",
+      "icon": "code",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/northtwilight/jev-qwen-lean"
+        }
+      ],
+      "date": "2026-12-16",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/northtwilight/jev-qwen-lean",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-16T20:21:54Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-17",
+        "source": "https://api.github.com/repos/northtwilight/jev-qwen-lean"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://api.github.com/repos/northtwilight/jev-qwen-lean",
+          "https://github.com/northtwilight/jev-qwen-lean"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1204",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Counting TypeSafe logos with Jev",
+      "description": "Tests whether Jev can find and count repeated logos in puzzles, including examples with no match.",
+      "icon": "eye",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/maxtarno/jev-logo-count"
+        }
+      ],
+      "date": "2026-12-16",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/maxtarno/jev-logo-count",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-16T04:09:07Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-17",
+        "source": "https://api.github.com/repos/maxtarno/jev-logo-count"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://api.github.com/repos/maxtarno/jev-logo-count",
+          "https://github.com/maxtarno/jev-logo-count"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1205",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev doodle search",
+      "description": "Uses a hand-drawn reference to guide Jev through a visual search for the TypeSafe logo.",
+      "icon": "eye",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/EventumAI/jev-doodle-search"
+        }
+      ],
+      "date": "2026-12-16",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/EventumAI/jev-doodle-search",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-16T18:35:46Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-17",
+        "source": "https://api.github.com/repos/EventumAI/jev-doodle-search"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://api.github.com/repos/EventumAI/jev-doodle-search",
+          "https://github.com/EventumAI/jev-doodle-search"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1206",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
+    },
+    {
       "id": "r092",
       "section": "4. Research papers",
       "category": "Surveys and broad evaluations",
@@ -31040,6 +31378,52 @@
       "cataloged_on": "2026-12-16"
     },
     {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "Prompt Optimization for Decision Models",
+      "description": "Studies how option descriptions and prompt optimizers affect Jev 1.14 on tool selection and Banking77 intent classification.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.23206"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.23206"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BjBodner/decision-model-prompt-optimizers"
+        }
+      ],
+      "date": "2026-12-14",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.23206",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-14T19:15:46Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.23206",
+      "authors": [
+        "Benjamin Jacob Bodner"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://arxiv.org/abs/2612.23206",
+          "https://arxiv.org/html/2612.23206",
+          "https://github.com/BjBodner/decision-model-prompt-optimizers"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public evaluation code, MIT declared. Model weights and licenses are separate and unverified."
+      },
+      "id": "r1210",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
+    },
+    {
       "id": "r101",
       "section": "4. Research papers",
       "category": "Robustness and security",
@@ -32833,6 +33217,57 @@
       "id": "r1196",
       "checked_on": "2026-12-16",
       "cataloged_on": "2026-12-16"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Robustness and security",
+      "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
+      "description": "Measures latency, cost, and errors when a local UltraBERT classifier defers low-confidence prompt safety decisions to Jev.",
+      "status": "Preprint",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.24715"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.24715"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AZIZMOH9/ultrabert-jev-cascade"
+        }
+      ],
+      "date": "2026-12-15",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.24715",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-15T15:45:20Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.24715",
+      "authors": [
+        "Abdulazeez Mohammed",
+        "Narin Bilal",
+        "Buse Yaren Kazangirler",
+        "Alimata Olabissi",
+        "Dini Zinatou",
+        "Ammar Mohammed"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-17",
+        "sources": [
+          "https://arxiv.org/abs/2612.24715",
+          "https://arxiv.org/html/2612.24715",
+          "https://github.com/AZIZMOH9/ultrabert-jev-cascade"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public evaluation code, license unconfirmed. Model weights and licenses are separate and unverified."
+      },
+      "id": "r1211",
+      "checked_on": "2026-12-17",
+      "cataloged_on": "2026-12-17"
     },
     {
       "id": "r104",
@@ -41422,6 +41857,10 @@
         {
           "label": "PDF",
           "url": "https://arxiv.org/pdf/2612.21442"
+        },
+        {
+          "label": "Hugging Face (9B)",
+          "url": "https://huggingface.co/ant-intl/Shield-Jev-1.0-9B"
         }
       ],
       "date": "2026-12-14",
@@ -41453,10 +41892,15 @@
           "https://arxiv.org/html/2612.21442"
         ],
         "scope": "Paper and Jev relevance",
-        "license_note": "Code and model weight availability and licenses unconfirmed."
+        "license_note": "Code and model weight availability and licenses unconfirmed.",
+        "model_link_check": {
+          "source": "https://huggingface.co/ant-intl/Shield-Jev-1.0-9B",
+          "checked_on": "2026-12-17",
+          "method": "Hugging Face search index matched the exact 9B model name in the paper. Direct Hub API DNS resolution timed out. Weight availability, license and release date remain unconfirmed."
+        }
       },
       "id": "r1197",
-      "checked_on": "2026-12-16",
+      "checked_on": "2026-12-17",
       "cataloged_on": "2026-12-16"
     },
     {
