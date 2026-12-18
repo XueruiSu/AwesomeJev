@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -1265,6 +1265,76 @@
       "id": "r1140",
       "checked_on": "2026-12-11",
       "cataloged_on": "2026-12-11"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Popular Hacker News discussions",
+      "title": "Jev 1.16 support and patching",
+      "description": "Readers discuss how security patches could affect the stability of a pinned LTSafe model.",
+      "status": "Discussion",
+      "icon": "chat",
+      "attention": {
+        "platform": "Hacker News",
+        "points": 9,
+        "comments": 2,
+        "observed_on": "2026-12-18",
+        "source": "https://hn.algolia.com/api/v1/items/50931160",
+        "url": "https://news.ycombinator.com/item?id=50931160"
+      },
+      "links": [
+        {
+          "label": "Discussion",
+          "url": "https://news.ycombinator.com/item?id=50931160"
+        },
+        {
+          "label": "Original",
+          "url": "https://typesafe.ai/blog/jev-1-16"
+        }
+      ],
+      "date": "2026-12-17",
+      "date_kind": "submitted",
+      "date_source": "https://hn.algolia.com/api/v1/items/50931160",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-17T05:30:12Z",
+      "date_note": "Hacker News submission time, independent of the underlying release.",
+      "id": "r1219",
+      "checked_on": "2026-12-18",
+      "cataloged_on": "2026-12-18"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Popular Hacker News discussions",
+      "title": "Mist and Jev decision benchmarks",
+      "description": "The author discusses confidence-based fallback to Qwen reasoning and the limits of comparing Mist with Jev.",
+      "status": "Discussion",
+      "icon": "chat",
+      "attention": {
+        "platform": "Hacker News",
+        "points": 7,
+        "comments": 3,
+        "observed_on": "2026-12-18",
+        "source": "https://hn.algolia.com/api/v1/items/50930430",
+        "url": "https://news.ycombinator.com/item?id=50930430"
+      },
+      "links": [
+        {
+          "label": "Discussion",
+          "url": "https://news.ycombinator.com/item?id=50930430"
+        },
+        {
+          "label": "Original",
+          "url": "https://github.com/intentee/mist"
+        }
+      ],
+      "date": "2026-12-17",
+      "date_kind": "submitted",
+      "date_source": "https://hn.algolia.com/api/v1/items/50930430",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-17T03:52:19Z",
+      "date_note": "Hacker News submission time, independent of the underlying release.",
+      "id": "r1220",
+      "checked_on": "2026-12-18",
+      "cataloged_on": "2026-12-18"
     },
     {
       "id": "r027",
@@ -9576,6 +9646,45 @@
       "id": "r1203",
       "checked_on": "2026-12-17",
       "cataloged_on": "2026-12-17"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "CompozyOS session labels",
+      "description": "Calls Jev through OpenRouter after agent turns to assign session labels across five groups.",
+      "icon": "network",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/compozy/compozy-ext-jev-labels"
+        }
+      ],
+      "date": "2026-12-17",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/compozy/compozy-ext-jev-labels",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-17T18:06:40Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-18",
+        "source": "https://api.github.com/repos/compozy/compozy-ext-jev-labels"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-18",
+        "sources": [
+          "https://api.github.com/repos/compozy/compozy-ext-jev-labels",
+          "https://github.com/compozy/compozy-ext-jev-labels"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1216",
+      "checked_on": "2026-12-18",
+      "cataloged_on": "2026-12-18"
     },
     {
       "section": "3. Infrastructure, models, and applications",
@@ -18441,6 +18550,39 @@
       "cataloged_on": "2026-12-15"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Open-weight decision models",
+      "title": "Singlate JEV v1.0",
+      "description": "Ranks 2–16 supplied options with a Qwen3.5-4B adapter and a decision head. The card lists OpenJevData-140k and reports JevBench evaluations.",
+      "status": "Public weights and runner · licenses unconfirmed",
+      "icon": "chip",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/Singlate/singlate-jev"
+        }
+      ],
+      "date": "2026-12-17",
+      "date_kind": "repository_created",
+      "date_source": "https://huggingface.co/api/models/Singlate/singlate-jev",
+      "date_source_field": "createdAt",
+      "date_source_timestamp": "2026-12-17T16:23:04.000Z",
+      "date_note": "Hub creation time only. First public weight availability is unconfirmed.",
+      "artifact_verification": {
+        "method": "Public model card and Hub file listing",
+        "checked_on": "2026-12-18",
+        "sources": [
+          "https://huggingface.co/api/models/Singlate/singlate-jev",
+          "https://huggingface.co/Singlate/singlate-jev/raw/main/README.md"
+        ],
+        "scope": "weights.safetensors and infer.py listed in an ungated repository.",
+        "license_note": "BASE_MODEL_LICENSE does not establish terms for the adapter or runner."
+      },
+      "id": "r1218",
+      "checked_on": "2026-12-18",
+      "cataloged_on": "2026-12-18"
+    },
+    {
       "id": "r070",
       "section": "3. Infrastructure, models, and applications",
       "category": "Training pipelines and announced releases",
@@ -25830,6 +25972,45 @@
       "cataloged_on": "2026-12-16"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Customer service decisions with Jev and Gemini",
+      "description": "Compares Jev 1.16 with two Gemini models on classification, routing, and prioritization for 500 support requests.",
+      "icon": "scales",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/miguelcotrinaia/decision-models-jev-gemini"
+        }
+      ],
+      "date": "2026-12-17",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/miguelcotrinaia/decision-models-jev-gemini",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-17T14:33:55Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-18",
+        "source": "https://api.github.com/repos/miguelcotrinaia/decision-models-jev-gemini"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-18",
+        "sources": [
+          "https://api.github.com/repos/miguelcotrinaia/decision-models-jev-gemini",
+          "https://github.com/miguelcotrinaia/decision-models-jev-gemini"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1215",
+      "checked_on": "2026-12-18",
+      "cataloged_on": "2026-12-18"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -28156,6 +28337,123 @@
       "id": "r1206",
       "checked_on": "2026-12-17",
       "cataloged_on": "2026-12-17"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jevoodle",
+      "description": "Asks Jev to guess a word from a drawing and refreshes the guesses as the player adds strokes.",
+      "icon": "gamepad",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/EventumAI/jevoodle"
+        }
+      ],
+      "date": "2026-12-17",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/EventumAI/jevoodle",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-17T02:25:17Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-18",
+        "source": "https://api.github.com/repos/EventumAI/jevoodle"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-18",
+        "sources": [
+          "https://api.github.com/repos/EventumAI/jevoodle",
+          "https://github.com/EventumAI/jevoodle"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1212",
+      "checked_on": "2026-12-18",
+      "cataloged_on": "2026-12-18"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev visual fingerprints",
+      "description": "Uses Jev to describe candidate logos and cosine similarity to select a match among doodles.",
+      "icon": "eye",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/EventumAI/jev-fingerprint"
+        }
+      ],
+      "date": "2026-12-17",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/EventumAI/jev-fingerprint",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-17T09:18:22Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-18",
+        "source": "https://api.github.com/repos/EventumAI/jev-fingerprint"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-18",
+        "sources": [
+          "https://api.github.com/repos/EventumAI/jev-fingerprint",
+          "https://github.com/EventumAI/jev-fingerprint"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1213",
+      "checked_on": "2026-12-18",
+      "cataloged_on": "2026-12-18"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev image test bench",
+      "description": "Displays Jev 1.16 image classification probabilities and demonstrates conditional follow-up questions for plant photos.",
+      "icon": "eye",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ksthink/jev_image"
+        }
+      ],
+      "date": "2026-12-17",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/ksthink/jev_image",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-17T08:11:46Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-18",
+        "source": "https://api.github.com/repos/ksthink/jev_image"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-18",
+        "sources": [
+          "https://api.github.com/repos/ksthink/jev_image",
+          "https://github.com/ksthink/jev_image"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1214",
+      "checked_on": "2026-12-18",
+      "cataloged_on": "2026-12-18"
     },
     {
       "id": "r092",
@@ -35889,6 +36187,69 @@
       "cataloged_on": "2026-12-16"
     },
     {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "description": "Builds independent Jev-style decision models to select actions in games and mobile interfaces, studying supervised training and online interaction.",
+      "status": "Preprint",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.26255"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.26255"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/taoszhang/JevAgent"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/collections/taoszhang/jevagent-6b1bb9b632b1485952849ebf"
+        }
+      ],
+      "date": "2026-12-16",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.26255",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-16T09:54:40Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.26255",
+      "authors": [
+        "Tao Zhang",
+        "Ziqi Zhang",
+        "Zongyang Ma",
+        "Kang Rong",
+        "Yuxin Yang",
+        "Nian Liu",
+        "Bing Li",
+        "Chunfeng Yuan",
+        "Dongnuan Cai",
+        "Yifan Sun",
+        "Fengyun Rao",
+        "Jing Lyu",
+        "Weiming Hu"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-18",
+        "sources": [
+          "https://arxiv.org/abs/2612.26255",
+          "https://arxiv.org/html/2612.26255",
+          "https://github.com/taoszhang/JevAgent",
+          "https://huggingface.co/collections/taoszhang/jevagent-6b1bb9b632b1485952849ebf"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public code under Apache-2.0. The project README identifies CC BY-NC 4.0 for weights and data."
+      },
+      "id": "r1217",
+      "checked_on": "2026-12-18",
+      "cataloged_on": "2026-12-18"
+    },
+    {
       "id": "r110",
       "section": "4. Research papers",
       "category": "Open and alternative decision-model methods",
@@ -41886,21 +42247,24 @@
       ],
       "artifact_verification": {
         "method": "arXiv API, abstract and HTML full text",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-18",
         "sources": [
           "https://arxiv.org/abs/2612.21442",
           "https://arxiv.org/html/2612.21442"
         ],
         "scope": "Paper and Jev relevance",
-        "license_note": "Code and model weight availability and licenses unconfirmed.",
+        "license_note": "The public 9B repository lists a report, card and illustrations. No weights or license were found there. The linked GitHub repository returned HTTP 404. Code availability and licensing remain unconfirmed.",
         "model_link_check": {
           "source": "https://huggingface.co/ant-intl/Shield-Jev-1.0-9B",
-          "checked_on": "2026-12-17",
-          "method": "Hugging Face search index matched the exact 9B model name in the paper. Direct Hub API DNS resolution timed out. Weight availability, license and release date remain unconfirmed."
+          "checked_on": "2026-12-18",
+          "method": "Direct Hugging Face API file listing and model card inspected after retry.",
+          "api": "https://huggingface.co/api/models/ant-intl/Shield-Jev-1.0-9B",
+          "code_url": "https://github.com/ant-intl/Shield-Jev-1.0",
+          "code_http_status": 404
         }
       },
       "id": "r1197",
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-18",
       "cataloged_on": "2026-12-16"
     },
     {

@@ -21,7 +21,25 @@
           "https://github.com/Fox-Islam/jevlint"
         ],
         "repository_mentions": 3,
-        "note": "Three independent README references to jev-1.16.0: a visual search upgrade, Countercheck evaluation archives, and a jevlint version pinning example. These are documented references, not user counts."
+        "note": "Three independent README references to jev-1.16.0: a visual search upgrade, Countercheck evaluation archives, and a jevlint version pinning example. These are documented references, not user counts.",
+        "discussions": [
+          {
+            "platform": "Hacker News",
+            "points": 6,
+            "comments": 0,
+            "observed_on": "2026-12-18",
+            "source": "https://hn.algolia.com/api/v1/items/50936480",
+            "url": "https://news.ycombinator.com/item?id=50936480"
+          },
+          {
+            "platform": "Hacker News",
+            "points": 9,
+            "comments": 2,
+            "observed_on": "2026-12-18",
+            "source": "https://hn.algolia.com/api/v1/items/50931160",
+            "url": "https://news.ycombinator.com/item?id=50931160"
+          }
+        ]
       }
     },
     {
