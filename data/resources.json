@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -1335,6 +1335,41 @@
       "id": "r1220",
       "checked_on": "2026-12-18",
       "cataloged_on": "2026-12-18"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Popular Hacker News discussions",
+      "title": "Metarank product search with Jev",
+      "description": "The author describes two Jev calls per search, one for choosing a product category and one for weighting review features and applying filters.",
+      "status": "Discussion",
+      "icon": "chat",
+      "attention": {
+        "platform": "Hacker News",
+        "points": 1,
+        "comments": 0,
+        "observed_on": "2026-12-19",
+        "source": "https://hn.algolia.com/api/v1/items/50957742",
+        "url": "https://news.ycombinator.com/item?id=50957742"
+      },
+      "links": [
+        {
+          "label": "Discussion",
+          "url": "https://news.ycombinator.com/item?id=50957742"
+        },
+        {
+          "label": "Original",
+          "url": "https://metarank.co/"
+        }
+      ],
+      "date": "2026-12-18",
+      "date_kind": "submitted",
+      "date_source": "https://hn.algolia.com/api/v1/items/50957742",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-18T21:42:44Z",
+      "date_note": "Hacker News submission time, independent of the underlying release.",
+      "id": "r1225",
+      "checked_on": "2026-12-19",
+      "cataloged_on": "2026-12-19"
     },
     {
       "id": "r027",
@@ -3773,6 +3808,32 @@
         "event_date": "2026-11-19",
         "note": "Engagement on the later organizational post, not proof of performance or the article publication date."
       }
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Technical blogs and tutorials",
+      "title": "Jev Ecosystem Field Report (Part 1): We Measured It Again After Ten Weeks",
+      "description": "EveryInfra tracks ten weeks of Jev-related GitHub activity and compares broad keyword matches with a narrower repository-name search.",
+      "status": "Article",
+      "icon": "gauge",
+      "links": [
+        {
+          "label": "Blog",
+          "url": "https://everyinfra.com/en/blog/jev-ecosystem-field-report"
+        },
+        {
+          "label": "DEV",
+          "url": "https://dev.to/everyinfrahq/jev-ecosystem-field-report-part-1-we-measured-it-again-after-ten-weeks-2m1a"
+        }
+      ],
+      "date": "2026-11-23",
+      "date_kind": "published",
+      "date_source": "https://everyinfra.com/en/blog/jev-ecosystem-field-report",
+      "date_source_field": "datePublished",
+      "date_source_timestamp": "2026-11-23T01:59:00+08:00",
+      "id": "r1226",
+      "checked_on": "2026-12-19",
+      "cataloged_on": "2026-12-19"
     },
     {
       "section": "2. Community discussion and writing",
@@ -9685,6 +9746,45 @@
       "id": "r1216",
       "checked_on": "2026-12-18",
       "cataloged_on": "2026-12-18"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "jev-private",
+      "description": "Chooses local, masked, or cloud handling for prompts. An optional jev-llmcall integration lets Jev select a cloud model from an allowlist.",
+      "icon": "network",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MinjaeKIM753/jev-private"
+        }
+      ],
+      "date": "2026-12-18",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/MinjaeKIM753/jev-private",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-18T12:32:48Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-19",
+        "source": "https://api.github.com/repos/MinjaeKIM753/jev-private"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-19",
+        "sources": [
+          "https://api.github.com/repos/MinjaeKIM753/jev-private",
+          "https://github.com/MinjaeKIM753/jev-private"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1222",
+      "checked_on": "2026-12-19",
+      "cataloged_on": "2026-12-19"
     },
     {
       "section": "3. Infrastructure, models, and applications",
@@ -28456,6 +28556,84 @@
       "cataloged_on": "2026-12-18"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "jev-hilbert",
+      "description": "Organizes icons along a Hilbert curve and uses Jev image queries to find the TypeSafe logo among distractors.",
+      "icon": "eye",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/montnyc/jev-hilbert"
+        }
+      ],
+      "date": "2026-12-18",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/montnyc/jev-hilbert",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-18T18:07:10Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-19",
+        "source": "https://api.github.com/repos/montnyc/jev-hilbert"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-19",
+        "sources": [
+          "https://api.github.com/repos/montnyc/jev-hilbert",
+          "https://github.com/montnyc/jev-hilbert"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1221",
+      "checked_on": "2026-12-19",
+      "cataloged_on": "2026-12-19"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev classification playground",
+      "description": "Provides a local interface for testing TypeSafe Jev classifications with custom context, requirements, and messages.",
+      "icon": "code",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chauvoluuhuong/jev-classify-poc"
+        }
+      ],
+      "date": "2026-12-18",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/chauvoluuhuong/jev-classify-poc",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-18T00:58:18Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-19",
+        "source": "https://api.github.com/repos/chauvoluuhuong/jev-classify-poc"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-19",
+        "sources": [
+          "https://api.github.com/repos/chauvoluuhuong/jev-classify-poc",
+          "https://github.com/chauvoluuhuong/jev-classify-poc"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1223",
+      "checked_on": "2026-12-19",
+      "cataloged_on": "2026-12-19"
+    },
+    {
       "id": "r092",
       "section": "4. Research papers",
       "category": "Surveys and broad evaluations",
@@ -31720,6 +31898,48 @@
       "id": "r1210",
       "checked_on": "2026-12-17",
       "cataloged_on": "2026-12-17"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking",
+      "description": "Uses Jev to score passages within long documents, then reranks documents using the selected evidence in a second listwise pass.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29110"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.29110"
+        }
+      ],
+      "date": "2026-12-17",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.29110",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-17T16:46:05Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.29110",
+      "authors": [
+        "Minghan Li",
+        "Eric Gaussier"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-19",
+        "sources": [
+          "https://arxiv.org/abs/2612.29110",
+          "https://arxiv.org/html/2612.29110"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No accompanying code or weight release verified."
+      },
+      "id": "r1224",
+      "checked_on": "2026-12-19",
+      "cataloged_on": "2026-12-19"
     },
     {
       "id": "r101",
@@ -42222,6 +42442,10 @@
         {
           "label": "Hugging Face (9B)",
           "url": "https://huggingface.co/ant-intl/Shield-Jev-1.0-9B"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ant-intl/Shield-Jev-1.0"
         }
       ],
       "date": "2026-12-14",
@@ -42247,24 +42471,35 @@
       ],
       "artifact_verification": {
         "method": "arXiv API, abstract and HTML full text",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "sources": [
           "https://arxiv.org/abs/2612.21442",
-          "https://arxiv.org/html/2612.21442"
+          "https://arxiv.org/html/2612.21442",
+          "https://github.com/ant-intl/Shield-Jev-1.0",
+          "https://github.com/ant-intl/Shield-Jev-1.0/blob/main/LEGAL.md"
         ],
         "scope": "Paper and Jev relevance",
-        "license_note": "The public 9B repository lists a report, card and illustrations. No weights or license were found there. The linked GitHub repository returned HTTP 404. Code availability and licensing remain unconfirmed.",
+        "license_note": "Public code confirmed on GitHub. LEGAL.md specifies the governing language for comments. No code license was identified. The December 18 Hub listing contained no weights or weight license.",
         "model_link_check": {
           "source": "https://huggingface.co/ant-intl/Shield-Jev-1.0-9B",
           "checked_on": "2026-12-18",
           "method": "Direct Hugging Face API file listing and model card inspected after retry.",
           "api": "https://huggingface.co/api/models/ant-intl/Shield-Jev-1.0-9B",
           "code_url": "https://github.com/ant-intl/Shield-Jev-1.0",
-          "code_http_status": 404
+          "code_http_status": 404,
+          "retry": {
+            "checked_on": "2026-12-19",
+            "result": "DNS resolution failed. Weight availability unchanged in the catalog pending a successful recheck."
+          }
+        },
+        "code_check": {
+          "checked_on": "2026-12-19",
+          "url": "https://github.com/ant-intl/Shield-Jev-1.0",
+          "scope": "Public README, training pipeline, deployment and evaluation directories. The earlier HTTP 404 no longer applies."
         }
       },
       "id": "r1197",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-19",
       "cataloged_on": "2026-12-16"
     },
     {
