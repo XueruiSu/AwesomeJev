@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -1380,9 +1380,9 @@
       "icon": "chat",
       "attention": {
         "platform": "Hacker News",
-        "points": 1,
+        "points": 2,
         "comments": 0,
-        "observed_on": "2026-12-20",
+        "observed_on": "2026-12-21",
         "source": "https://hn.algolia.com/api/v1/items/50971569",
         "url": "https://news.ycombinator.com/item?id=50971569"
       },
@@ -1403,7 +1403,7 @@
       "date_source_timestamp": "2026-12-19T23:39:20Z",
       "date_note": "Hacker News submission time, independent of the underlying release.",
       "id": "r1232",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-21",
       "cataloged_on": "2026-12-20"
     },
     {
@@ -9934,6 +9934,84 @@
     },
     {
       "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "SkyJev",
+      "description": "Turns browser snapshots into candidate actions for Jev-style choice scoring. The project documents a self-hosted test with Kev 4B.",
+      "icon": "browser",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ababdotai/SkyJev"
+        }
+      ],
+      "date": "2026-12-20",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/ababdotai/SkyJev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-20T14:45:32Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-21",
+        "source": "https://api.github.com/repos/ababdotai/SkyJev"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-21",
+        "sources": [
+          "https://api.github.com/repos/ababdotai/SkyJev",
+          "https://github.com/ababdotai/SkyJev"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1237",
+      "checked_on": "2026-12-21",
+      "cataloged_on": "2026-12-21"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Jev Kube Scheduler",
+      "description": "Experiments with Jev decisions for GPU workload placement in a Volcano-based scheduler. The simulator defaults to offline replay. Hosted Jev integration remains unverified end to end.",
+      "icon": "network",
+      "status": "Public code · Apache-2.0 declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/weiDaXinXin/jev-kube-scheduler"
+        }
+      ],
+      "date": "2026-12-20",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/weiDaXinXin/jev-kube-scheduler",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-20T12:45:31Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-21",
+        "source": "https://api.github.com/repos/weiDaXinXin/jev-kube-scheduler"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-21",
+        "sources": [
+          "https://api.github.com/repos/weiDaXinXin/jev-kube-scheduler",
+          "https://github.com/weiDaXinXin/jev-kube-scheduler"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · Apache-2.0 declared"
+      },
+      "id": "r1240",
+      "checked_on": "2026-12-21",
+      "cataloged_on": "2026-12-21"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
       "title": "Semantic Resilience for Spring WebFlux",
       "description": "Uses Jev Noul scores to detect semantic failures inside successful HTTP responses and turn them into errors that Resilience4j can count. The default fails open when evaluation fails; missing credentials can leave responses unscreened. Per-item evaluation adds a network round trip, and stub-server tests do not establish detection accuracy.",
@@ -12051,6 +12129,84 @@
       "id": "r1227",
       "checked_on": "2026-12-20",
       "cataloged_on": "2026-12-20"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "lucina-jev",
+      "description": "Rust client for TypeSafe’s System One endpoint with typed Choice, Score, and Noul decisions, quota handling, and usage logging.",
+      "icon": "code",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gvitolocs/lucina-jev"
+        }
+      ],
+      "date": "2026-12-20",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/gvitolocs/lucina-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-20T12:43:49Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-21",
+        "source": "https://api.github.com/repos/gvitolocs/lucina-jev"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-21",
+        "sources": [
+          "https://api.github.com/repos/gvitolocs/lucina-jev",
+          "https://github.com/gvitolocs/lucina-jev"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1236",
+      "checked_on": "2026-12-21",
+      "cataloged_on": "2026-12-21"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Laravel for Rust Jev client",
+      "description": "Wraps TypeSafe’s System One API for Laravel for Rust applications, including probabilistic classification of support requests.",
+      "icon": "code",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/p-palma/laravel-rust-jev"
+        }
+      ],
+      "date": "2026-12-20",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/p-palma/laravel-rust-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-20T01:56:09Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-21",
+        "source": "https://api.github.com/repos/p-palma/laravel-rust-jev"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-21",
+        "sources": [
+          "https://api.github.com/repos/p-palma/laravel-rust-jev",
+          "https://github.com/p-palma/laravel-rust-jev"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1241",
+      "checked_on": "2026-12-21",
+      "cataloged_on": "2026-12-21"
     },
     {
       "id": "r060",
@@ -21971,6 +22127,43 @@
       "date_note": "The page explicitly displays Released 15 October 2026; model evaluations on October 14 and 15 are separately described."
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "AgentDecision-train",
+      "description": "Pairs agent states with Jev soft labels and gold labels for training decision models. The authors specify CC BY-NC 4.0 for the data they created.",
+      "status": "Dataset · CC BY-NC 4.0 for author-created data",
+      "icon": "database",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/datasets/JevAgentHarness/AgentDecision-train"
+        },
+        {
+          "label": "Author documentation",
+          "url": "https://github.com/JevAgentHarness/JevAgentHarness/blob/797d7cb0470f8749f07eecf4b7edec0b34fa3b21/README.md"
+        }
+      ],
+      "date": "2026-10-15",
+      "date_kind": "available_by",
+      "date_source": "https://github.com/JevAgentHarness/JevAgentHarness/blob/797d7cb0470f8749f07eecf4b7edec0b34fa3b21/README.md",
+      "date_source_field": "commit.committer.date",
+      "date_source_timestamp": "2026-10-15T17:52:45Z",
+      "date_note": "The earliest README revision found linking the dataset and listing its contents and license establishes an upper bound. The first public upload date is unconfirmed.",
+      "artifact_verification": {
+        "checked_on": "2026-12-21",
+        "method": "Dated author README and indexed Hugging Face dataset card. Hub API DNS resolution failed.",
+        "sources": [
+          "https://github.com/JevAgentHarness/JevAgentHarness/blob/797d7cb0470f8749f07eecf4b7edec0b34fa3b21/README.md",
+          "https://huggingface.co/datasets/JevAgentHarness/AgentDecision-train"
+        ],
+        "scope": "Dataset identity and declared terms. Files were not downloaded.",
+        "license_note": "The data license is distinct from the MIT harness code license."
+      },
+      "id": "r1242",
+      "checked_on": "2026-12-21",
+      "cataloged_on": "2026-12-21"
+    },
+    {
       "id": "r428",
       "section": "3. Infrastructure, models, and applications",
       "category": "Benchmarks, calibration, and datasets",
@@ -28934,6 +29127,123 @@
       "id": "r1230",
       "checked_on": "2026-12-20",
       "cataloged_on": "2026-12-20"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev-MC",
+      "description": "Uses Jev to choose a numbered detection from a remote sensing image and a text description, then passes the choice to SAM 3 for segmentation. Model weights are excluded.",
+      "icon": "eye",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lijiangcheng-cell/Jev-MC"
+        }
+      ],
+      "date": "2026-12-20",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/lijiangcheng-cell/Jev-MC",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-20T04:21:52Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-21",
+        "source": "https://api.github.com/repos/lijiangcheng-cell/Jev-MC"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-21",
+        "sources": [
+          "https://api.github.com/repos/lijiangcheng-cell/Jev-MC",
+          "https://github.com/lijiangcheng-cell/Jev-MC"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1235",
+      "checked_on": "2026-12-21",
+      "cataloged_on": "2026-12-21"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev handoff",
+      "description": "Uses Jev 1.13 Free through OpenCode to flag customer conversations that may need a human response.",
+      "icon": "chat",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/notix3333/jev-handoff"
+        }
+      ],
+      "date": "2026-12-20",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/notix3333/jev-handoff",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-20T15:22:24Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-21",
+        "source": "https://api.github.com/repos/notix3333/jev-handoff"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-21",
+        "sources": [
+          "https://api.github.com/repos/notix3333/jev-handoff",
+          "https://github.com/notix3333/jev-handoff"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1238",
+      "checked_on": "2026-12-21",
+      "cataloged_on": "2026-12-21"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev’s Gambit",
+      "description": "Presents Jev with legal chess moves and lets the model choose one while the game engine enforces the rules.",
+      "icon": "gamepad",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Juan-LukeKlopper/jev-gambit"
+        }
+      ],
+      "date": "2026-12-20",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Juan-LukeKlopper/jev-gambit",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-20T05:01:53Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-21",
+        "source": "https://api.github.com/repos/Juan-LukeKlopper/jev-gambit"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-21",
+        "sources": [
+          "https://api.github.com/repos/Juan-LukeKlopper/jev-gambit",
+          "https://github.com/Juan-LukeKlopper/jev-gambit"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1239",
+      "checked_on": "2026-12-21",
+      "cataloged_on": "2026-12-21"
     },
     {
       "id": "r092",
