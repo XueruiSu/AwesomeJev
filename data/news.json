@@ -38,6 +38,14 @@
             "observed_on": "2026-12-18",
             "source": "https://hn.algolia.com/api/v1/items/50931160",
             "url": "https://news.ycombinator.com/item?id=50931160"
+          },
+          {
+            "platform": "Hacker News",
+            "points": 2,
+            "comments": 0,
+            "observed_on": "2026-12-22",
+            "source": "https://hn.algolia.com/api/v1/items/50992829",
+            "url": "https://news.ycombinator.com/item?id=50992829"
           }
         ]
       }
