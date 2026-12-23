@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -10090,6 +10090,123 @@
     },
     {
       "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "JevDive",
+      "description": "Uses a System One model to select computer actions through CUA Driver. Backends include TypeSafe Jev and local servers.",
+      "icon": "browser",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DrGekoz/JevDive"
+        }
+      ],
+      "date": "2026-12-22",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/DrGekoz/JevDive",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-22T08:39:28Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 1,
+        "observed_on": "2026-12-23",
+        "source": "https://api.github.com/repos/DrGekoz/JevDive"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://api.github.com/repos/DrGekoz/JevDive",
+          "https://github.com/DrGekoz/JevDive"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1251",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "URL Sifter",
+      "description": "Filters imported URL lists locally and uses TypeSafe Jev to screen the remaining web pages in a browser extension.",
+      "icon": "browser",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RobertKHawley/URL-sifter"
+        }
+      ],
+      "date": "2026-12-22",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/RobertKHawley/URL-sifter",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-22T02:03:08Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-23",
+        "source": "https://api.github.com/repos/RobertKHawley/URL-sifter"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://api.github.com/repos/RobertKHawley/URL-sifter",
+          "https://github.com/RobertKHawley/URL-sifter"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1257",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "jev-agent",
+      "description": "Exposes TypeSafe Jev as an optional typed decision tool for coding agents and MCP clients.",
+      "icon": "code",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RaulLazaro/jev-agent"
+        }
+      ],
+      "date": "2026-12-23",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/RaulLazaro/jev-agent",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-23T00:00:03Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-23",
+        "source": "https://api.github.com/repos/RaulLazaro/jev-agent"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://api.github.com/repos/RaulLazaro/jev-agent",
+          "https://github.com/RaulLazaro/jev-agent"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1252",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
       "title": "Semantic Resilience for Spring WebFlux",
       "description": "Uses Jev Noul scores to detect semantic failures inside successful HTTP responses and turn them into errors that Resilience4j can count. The default fails open when evaluation fails; missing credentials can leave responses unscreened. Per-item evaluation adds a network round trip, and stub-server tests do not establish detection accuracy.",
@@ -12324,6 +12441,84 @@
       "id": "r1244",
       "checked_on": "2026-12-22",
       "cataloged_on": "2026-12-22"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "jev-cape",
+      "description": "Evaluates candidate record pairs for entity matching with a Python interface that supports TypeSafe’s System One endpoint.",
+      "icon": "code",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Evan-Moss/jev-cape"
+        }
+      ],
+      "date": "2026-12-22",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Evan-Moss/jev-cape",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-22T12:22:48Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-23",
+        "source": "https://api.github.com/repos/Evan-Moss/jev-cape"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://api.github.com/repos/Evan-Moss/jev-cape",
+          "https://github.com/Evan-Moss/jev-cape"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1254",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "rjev",
+      "description": "Provides an R interface to TypeSafe Jev for typed decisions over text with explicit model selection.",
+      "icon": "code",
+      "status": "Public code · MIT (R package DESCRIPTION) declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cedricbouffard/rjev"
+        }
+      ],
+      "date": "2026-12-22",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/cedricbouffard/rjev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-22T18:54:22Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-23",
+        "source": "https://api.github.com/repos/cedricbouffard/rjev"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://api.github.com/repos/cedricbouffard/rjev",
+          "https://github.com/cedricbouffard/rjev"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT (R package DESCRIPTION) declared"
+      },
+      "id": "r1258",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
     },
     {
       "id": "r060",
@@ -19903,6 +20098,45 @@
       "id": "r1184",
       "checked_on": "2026-12-15",
       "cataloged_on": "2026-12-15"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Training pipelines and announced releases",
+      "title": "InsureJev",
+      "description": "Adapts the MedJev workflow to insurance appeal records with a Qwen3.5 backbone and a pointer head. Training and evaluation code is public. Checkpoint availability is unconfirmed.",
+      "icon": "flask",
+      "status": "Public code · Apache-2.0 declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kxchia1/InsureJev"
+        }
+      ],
+      "date": "2026-12-22",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/kxchia1/InsureJev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-22T15:25:40Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-23",
+        "source": "https://api.github.com/repos/kxchia1/InsureJev"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://api.github.com/repos/kxchia1/InsureJev",
+          "https://github.com/kxchia1/InsureJev"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · Apache-2.0 declared"
+      },
+      "id": "r1253",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
     },
     {
       "id": "r071",
@@ -29560,6 +29794,84 @@
       "cataloged_on": "2026-12-22"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev HR router",
+      "description": "Routes HR inbox messages with Jev and flags sensitive requests for human review.",
+      "icon": "network",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ndowler/jev-hr-router"
+        }
+      ],
+      "date": "2026-12-22",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/ndowler/jev-hr-router",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-22T01:42:46Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-23",
+        "source": "https://api.github.com/repos/ndowler/jev-hr-router"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://api.github.com/repos/ndowler/jev-hr-router",
+          "https://github.com/ndowler/jev-hr-router"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1255",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev-style AG News classification",
+      "description": "Demonstrates single-pass news classification with Qwen2.5-0.5B-Instruct and LoRA on Ascend hardware. This independent implementation follows the Jev decision pattern.",
+      "icon": "book",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hlcys/A01-Qwen-JEV-Classification"
+        }
+      ],
+      "date": "2026-12-22",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/hlcys/A01-Qwen-JEV-Classification",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-22T13:34:53Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-23",
+        "source": "https://api.github.com/repos/hlcys/A01-Qwen-JEV-Classification"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://api.github.com/repos/hlcys/A01-Qwen-JEV-Classification",
+          "https://github.com/hlcys/A01-Qwen-JEV-Classification"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1256",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
+    },
+    {
       "id": "r092",
       "section": "4. Research papers",
       "category": "Surveys and broad evaluations",
@@ -32868,6 +33180,99 @@
       "cataloged_on": "2026-12-19"
     },
     {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval",
+      "description": "Tests typed decision formulations for reranking search results with Jev 1.13, including tasks that require reasoning about passage relevance.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.33328"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.33328"
+        }
+      ],
+      "date": "2026-12-20",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.33328",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-20T14:40:22Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.33328",
+      "authors": [
+        "Yifan Simon Liu",
+        "Qianfeng Wen",
+        "Zexi Jin",
+        "Xin Liu",
+        "Difan Jiao",
+        "Zhenwei Tang"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.33328",
+          "https://arxiv.org/html/2612.33328"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No accompanying code or model weight release verified."
+      },
+      "id": "r1260",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "Order-Blind, or Just Blind to the Test? Three Patterns of Position Bias in Decision-Model Judges",
+      "description": "Tests how answer order affects seven decision models including Jev 1.13 and 1.14, distinguishing patterns of position bias that aggregate scores can hide.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34397"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.34397"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aix-sc/order-blind-decisions/tree/pairwise-slots"
+        }
+      ],
+      "date": "2026-12-21",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.34397",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-21T09:40:34Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.34397",
+      "authors": [
+        "Yusuke Takahashi",
+        "Kyle Wild"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.34397",
+          "https://arxiv.org/html/2612.34397",
+          "https://github.com/aix-sc/order-blind-decisions/tree/pairwise-slots"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public experiment repository, MIT declared. Model weight licenses are separate."
+      },
+      "id": "r1263",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
+    },
+    {
       "id": "r101",
       "section": "4. Research papers",
       "category": "Robustness and security",
@@ -34712,6 +35117,54 @@
       "id": "r1211",
       "checked_on": "2026-12-17",
       "cataloged_on": "2026-12-17"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Robustness and security",
+      "title": "PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions",
+      "description": "Studies watermarking for Jev-like decision models using private semantic conventions to identify model behavior.",
+      "status": "Preprint",
+      "icon": "shield",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34308"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.34308"
+        }
+      ],
+      "date": "2026-12-21",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.34308",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-21T08:44:38Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.34308",
+      "authors": [
+        "Xin Guo",
+        "Huajie Chen",
+        "Qianyu Chen",
+        "Shang Wang",
+        "Chi Liu",
+        "Jialiang Shen",
+        "Jingjing Guo",
+        "Tianqing Zhu"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.34308",
+          "https://arxiv.org/html/2612.34308"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No accompanying code or model weight release verified."
+      },
+      "id": "r1262",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
     },
     {
       "id": "r104",
@@ -37394,6 +37847,52 @@
       "id": "r1217",
       "checked_on": "2026-12-18",
       "cataloged_on": "2026-12-18"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed",
+      "description": "Uses Jev to select agent skills from a candidate set and compares selection quality and latency with retrieval methods and language model judges.",
+      "status": "Preprint",
+      "icon": "network",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.33864"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.33864"
+        }
+      ],
+      "date": "2026-12-21",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.33864",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-21T02:33:17Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.33864",
+      "authors": [
+        "Lang Lin",
+        "Yang Zhao",
+        "Xinyang Liu",
+        "Chengzhong Wang",
+        "Tianyu Chen",
+        "Mingyuan Zhou"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.33864",
+          "https://arxiv.org/html/2612.33864"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No accompanying code or model weight release verified."
+      },
+      "id": "r1261",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
     },
     {
       "id": "r110",
@@ -43352,6 +43851,54 @@
     {
       "section": "4. Research papers",
       "category": "Domain applications and multilingual models",
+      "title": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
+      "description": "Studies price formation in simulated double auctions with stateless trading agents, including a TypeSafe Jev 1.13 agent that chooses among supplied actions.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.32070"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.32070"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jlcatonjr/baseAgent"
+        }
+      ],
+      "date": "2026-12-10",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.32070",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-10T16:30:10Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.32070",
+      "authors": [
+        "James Caton",
+        "John Schuler",
+        "Kevin Vallier"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.32070",
+          "https://arxiv.org/html/2612.32070",
+          "https://github.com/jlcatonjr/baseAgent"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public baseAgent framework under Apache-2.0. The paper states that run records and event journals were not public. No model weight release verified."
+      },
+      "id": "r1259",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
       "title": "Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model",
       "description": "Studies calibration and abstention for enterprise risk decisions with 9B and 27B models and checks general decision quality on the Jev Decision Index.",
       "status": "Preprint",
@@ -43427,6 +43974,48 @@
       "id": "r1197",
       "checked_on": "2026-12-19",
       "cataloged_on": "2026-12-16"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "BridgeJEV: Decoupling Causal Bias and Bridging Pathology Vision for Unified Histopathology Classification",
+      "description": "Introduces an independent single-pass Jev-style classifier that scores text options using histopathology image features across multiple tasks.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34670"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.34670"
+        }
+      ],
+      "date": "2026-12-21",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.34670",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-21T12:35:55Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.34670",
+      "authors": [
+        "Yonghuang Wu",
+        "Dongqing Xie"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-23",
+        "sources": [
+          "https://arxiv.org/abs/2612.34670",
+          "https://arxiv.org/html/2612.34670"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No accompanying code or model weight release verified."
+      },
+      "id": "r1264",
+      "checked_on": "2026-12-23",
+      "cataloged_on": "2026-12-23"
     },
     {
       "id": "r126",
