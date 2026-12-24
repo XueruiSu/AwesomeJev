@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -5362,6 +5362,45 @@
       "date_source": "https://api.github.com/repos/jkudish/jev-mcp"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Hermes Jev Skills",
+      "description": "Uses typed Jev questions for model routing, search result selection, and action decisions. The host validates answers and handles fallbacks.",
+      "icon": "network",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kerpopule/hermes-jev-skills"
+        }
+      ],
+      "date": "2026-09-18",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/kerpopule/hermes-jev-skills",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-09-18T20:01:29Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 1410,
+        "observed_on": "2026-12-24",
+        "source": "https://api.github.com/repos/kerpopule/hermes-jev-skills"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-24",
+        "sources": [
+          "https://api.github.com/repos/kerpopule/hermes-jev-skills",
+          "https://github.com/kerpopule/hermes-jev-skills"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1265",
+      "checked_on": "2026-12-24",
+      "cataloged_on": "2026-12-24"
+    },
+    {
       "id": "r054",
       "section": "3. Infrastructure, models, and applications",
       "category": "Browser and agent infrastructure",
@@ -10204,6 +10243,84 @@
       "id": "r1252",
       "checked_on": "2026-12-23",
       "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "MaiBot Jev attention",
+      "description": "Uses Jev to identify follow-up questions in group chats and passes likely continuations to the MaiBot planner.",
+      "icon": "chat",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/HexatomicRing/maibot-jev-attention"
+        }
+      ],
+      "date": "2026-12-23",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/HexatomicRing/maibot-jev-attention",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-23T03:42:14Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-24",
+        "source": "https://api.github.com/repos/HexatomicRing/maibot-jev-attention"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-24",
+        "sources": [
+          "https://api.github.com/repos/HexatomicRing/maibot-jev-attention",
+          "https://github.com/HexatomicRing/maibot-jev-attention"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1266",
+      "checked_on": "2026-12-24",
+      "cataloged_on": "2026-12-24"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Jev Context Compactor",
+      "description": "Selects verbatim debugging evidence under a token budget and includes recorded Jev 1.16 scores for offline comparison with local selection methods.",
+      "icon": "code",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Vajraaaang/jev-context-compactor"
+        }
+      ],
+      "date": "2026-12-23",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Vajraaaang/jev-context-compactor",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-23T11:45:40Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-24",
+        "source": "https://api.github.com/repos/Vajraaaang/jev-context-compactor"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-24",
+        "sources": [
+          "https://api.github.com/repos/Vajraaaang/jev-context-compactor",
+          "https://github.com/Vajraaaang/jev-context-compactor"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1267",
+      "checked_on": "2026-12-24",
+      "cataloged_on": "2026-12-24"
     },
     {
       "section": "3. Infrastructure, models, and applications",
@@ -26998,6 +27115,45 @@
       "cataloged_on": "2026-12-22"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Intern with a map",
+      "description": "Compares Jev traversal of a conversation graph with keyword search and direct log search for agent memory retrieval.",
+      "icon": "gauge",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Tang0115/jev-memory-experiment"
+        }
+      ],
+      "date": "2026-12-23",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Tang0115/jev-memory-experiment",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-23T15:13:34Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-24",
+        "source": "https://api.github.com/repos/Tang0115/jev-memory-experiment"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-24",
+        "sources": [
+          "https://api.github.com/repos/Tang0115/jev-memory-experiment",
+          "https://github.com/Tang0115/jev-memory-experiment"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1270",
+      "checked_on": "2026-12-24",
+      "cataloged_on": "2026-12-24"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -29870,6 +30026,123 @@
       "id": "r1256",
       "checked_on": "2026-12-23",
       "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev email triage",
+      "description": "Polls a Gmail inbox, classifies new messages with Jev, and displays the results in a web dashboard.",
+      "icon": "chat",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/toddward/jev-triage-agent"
+        }
+      ],
+      "date": "2026-12-23",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/toddward/jev-triage-agent",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-23T21:30:17Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-24",
+        "source": "https://api.github.com/repos/toddward/jev-triage-agent"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-24",
+        "sources": [
+          "https://api.github.com/repos/toddward/jev-triage-agent",
+          "https://github.com/toddward/jev-triage-agent"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1268",
+      "checked_on": "2026-12-24",
+      "cataloged_on": "2026-12-24"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Huaxia 2048",
+      "description": "Compares local expectimax search with Jev move selection and displays probabilities for four directions.",
+      "icon": "gamepad",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ShellMonster/huaxia-2048-jev"
+        }
+      ],
+      "date": "2026-12-23",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/ShellMonster/huaxia-2048-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-23T02:14:50Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-24",
+        "source": "https://api.github.com/repos/ShellMonster/huaxia-2048-jev"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-24",
+        "sources": [
+          "https://api.github.com/repos/ShellMonster/huaxia-2048-jev",
+          "https://github.com/ShellMonster/huaxia-2048-jev"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1269",
+      "checked_on": "2026-12-24",
+      "cataloged_on": "2026-12-24"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev and AI SDK form router",
+      "description": "Routes submissions from three forms using Jev through the AI SDK and falls back to a language model when decisions fail or confidence is low.",
+      "icon": "code",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tarqshbw980-rgb/jev-and-ai-sdk"
+        }
+      ],
+      "date": "2026-12-23",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/tarqshbw980-rgb/jev-and-ai-sdk",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-23T06:33:36Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-24",
+        "source": "https://api.github.com/repos/tarqshbw980-rgb/jev-and-ai-sdk"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-24",
+        "sources": [
+          "https://api.github.com/repos/tarqshbw980-rgb/jev-and-ai-sdk",
+          "https://github.com/tarqshbw980-rgb/jev-and-ai-sdk"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1271",
+      "checked_on": "2026-12-24",
+      "cataloged_on": "2026-12-24"
     },
     {
       "id": "r092",
@@ -33271,6 +33544,58 @@
       "id": "r1263",
       "checked_on": "2026-12-23",
       "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+      "description": "Studies how question format and context affect zero-shot recommendation with three decision models including OpenJev. The paper cites TypeSafe Jev as motivation.",
+      "status": "Preprint",
+      "icon": "scales",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.36042"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.36042"
+        }
+      ],
+      "date": "2026-12-22",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.36042",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-22T00:16:42Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.36042",
+      "authors": [
+        "Sheldon Yu",
+        "Junda Wu",
+        "Hanling Wang",
+        "Zhouhang Xie",
+        "Zhendong Chu",
+        "Zhenwei Tang",
+        "Sizhe Zhou",
+        "Qianqian Tong",
+        "Sungchul Kim",
+        "Julian McAuley",
+        "Jiawei Han",
+        "Tong Yu"
+      ],
+      "artifact_verification": {
+        "method": "arXiv recent listings, abstract and HTML full text",
+        "checked_on": "2026-12-24",
+        "sources": [
+          "https://arxiv.org/abs/2612.36042",
+          "https://arxiv.org/html/2612.36042"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No accompanying code or weight release verified."
+      },
+      "id": "r1272",
+      "checked_on": "2026-12-24",
+      "cataloged_on": "2026-12-24"
     },
     {
       "id": "r101",
