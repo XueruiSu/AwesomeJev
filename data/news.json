@@ -2,6 +2,45 @@
   "title": "Big News",
   "events": [
     {
+      "date": "2026-12-18",
+      "icon": "shield",
+      "headline": "Ant International uploads Shield-Jev 1.0 weights in 9B and 27B sizes.",
+      "url": "https://github.com/ant-intl/Shield-Jev-1.0",
+      "label": "Shield-Jev project",
+      "note": "The [9B](https://huggingface.co/ant-intl/Shield-Jev-1.0-9B) and [27B](https://huggingface.co/ant-intl/Shield-Jev-1.0-27B) repositories now include Apache-2.0 licenses, as does the code repository.",
+      "date_source": "https://huggingface.co/api/models/ant-intl/Shield-Jev-1.0-27B/tree/main?expand=true",
+      "date_source_field": "lastCommit.date",
+      "date_source_timestamp": "2026-12-18T09:18:18.000Z",
+      "date_note": "Dates the weight uploads. License files were added to both model repositories on December 21.",
+      "attention": {
+        "platform": "Hugging Face",
+        "observed_on": "2026-12-25",
+        "source": "https://huggingface.co/api/models/ant-intl/Shield-Jev-1.0-9B",
+        "models": [
+          {
+            "platform": "Hugging Face",
+            "likes": 44,
+            "downloads": 177,
+            "source": "https://huggingface.co/api/models/ant-intl/Shield-Jev-1.0-9B",
+            "observed_on": "2026-12-25",
+            "model": "Shield-Jev-1.0-9B",
+            "weight_upload": "2026-12-18T09:03:14.000Z",
+            "weight_source": "https://huggingface.co/api/models/ant-intl/Shield-Jev-1.0-9B/tree/main?expand=true"
+          },
+          {
+            "platform": "Hugging Face",
+            "likes": 28,
+            "downloads": 130,
+            "source": "https://huggingface.co/api/models/ant-intl/Shield-Jev-1.0-27B",
+            "observed_on": "2026-12-25",
+            "model": "Shield-Jev-1.0-27B",
+            "weight_upload": "2026-12-18T09:18:18.000Z",
+            "weight_source": "https://huggingface.co/api/models/ant-intl/Shield-Jev-1.0-27B/tree/main?expand=true"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-16",
       "icon": "rocket",
       "headline": "TypeSafe introduces Jev 1.16, its first long-term support model.",
