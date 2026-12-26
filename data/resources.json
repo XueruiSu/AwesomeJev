@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -1405,6 +1405,41 @@
       "id": "r1232",
       "checked_on": "2026-12-21",
       "cataloged_on": "2026-12-20"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Popular Hacker News discussions",
+      "title": "Jev 1.16 availability and deployment",
+      "description": "Readers discuss cloud availability and deployment of TypeSafe’s first long-term support model.",
+      "status": "Discussion",
+      "icon": "chat",
+      "attention": {
+        "platform": "Hacker News",
+        "points": 145,
+        "comments": 79,
+        "observed_on": "2026-12-26",
+        "source": "https://hn.algolia.com/api/v1/items/51052794",
+        "url": "https://news.ycombinator.com/item?id=51052794"
+      },
+      "links": [
+        {
+          "label": "Discussion",
+          "url": "https://news.ycombinator.com/item?id=51052794"
+        },
+        {
+          "label": "Original",
+          "url": "https://typesafe.ai/blog/jev-1-16"
+        }
+      ],
+      "date": "2026-12-25",
+      "date_kind": "submitted",
+      "date_source": "https://hn.algolia.com/api/v1/items/51052794",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-25T19:15:02Z",
+      "date_note": "Hacker News submission time, independent of the underlying release.",
+      "id": "r1290",
+      "checked_on": "2026-12-26",
+      "cataloged_on": "2026-12-26"
     },
     {
       "id": "r027",
@@ -4235,6 +4270,40 @@
       "id": "r1234",
       "checked_on": "2026-12-20",
       "cataloged_on": "2026-12-20"
+    },
+    {
+      "section": "2. Community discussion and writing",
+      "category": "Technical blogs and tutorials",
+      "title": "Finding Santa with Jev and an ESP32",
+      "description": "An ESP32 robot uses Jev image judgments to locate a Santa figurine. The author examines false positives from similar objects.",
+      "status": "Article",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "Blog",
+          "url": "https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32"
+        },
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51049535"
+        }
+      ],
+      "date": "2026-12-23",
+      "date_kind": "published",
+      "date_source": "https://evilmartians.com/chronicles/i-vibe-coded-a-65-dollar-t-800-that-hunts-santa-using-jev-and-an-esp32",
+      "date_source_field": "datePublished",
+      "date_note": "The original article is dated December 23. The Hacker News submission followed on December 25.",
+      "attention": {
+        "platform": "Hacker News",
+        "points": 1,
+        "comments": 0,
+        "observed_on": "2026-12-26",
+        "source": "https://hn.algolia.com/api/v1/items/51049535",
+        "url": "https://news.ycombinator.com/item?id=51049535"
+      },
+      "id": "r1291",
+      "checked_on": "2026-12-26",
+      "cataloged_on": "2026-12-26"
     },
     {
       "id": "r035",
@@ -12636,6 +12705,45 @@
       "id": "r1258",
       "checked_on": "2026-12-23",
       "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "aur-diff-check",
+      "description": "Reviews AUR and Tangled package changes with Jev through OpenRouter, using TypeSafe Jev 1.14 by default.",
+      "icon": "code",
+      "status": "Public code · Apache-2.0 declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kzhrv/aur-diff-check"
+        }
+      ],
+      "date": "2026-12-25",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/kzhrv/aur-diff-check",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-25T12:25:49Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-26",
+        "source": "https://api.github.com/repos/kzhrv/aur-diff-check"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-26",
+        "sources": [
+          "https://api.github.com/repos/kzhrv/aur-diff-check",
+          "https://github.com/kzhrv/aur-diff-check"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · Apache-2.0 declared"
+      },
+      "id": "r1286",
+      "checked_on": "2026-12-26",
+      "cataloged_on": "2026-12-26"
     },
     {
       "id": "r060",
@@ -27433,6 +27541,84 @@
       "cataloged_on": "2026-12-25"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Agent Guard Jev",
+      "description": "Independent Jev-style monitor uses an OpenAI-compatible chat endpoint to score proposed agent actions and tool outputs for risk. Includes a small evaluation set.",
+      "icon": "shield",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jblack541-sketch/agent-guard-jev"
+        }
+      ],
+      "date": "2026-12-25",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/jblack541-sketch/agent-guard-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-25T20:16:37Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-26",
+        "source": "https://api.github.com/repos/jblack541-sketch/agent-guard-jev"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-26",
+        "sources": [
+          "https://api.github.com/repos/jblack541-sketch/agent-guard-jev",
+          "https://github.com/jblack541-sketch/agent-guard-jev"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1285",
+      "checked_on": "2026-12-26",
+      "cataloged_on": "2026-12-26"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "SOBisect replication package",
+      "description": "Replays saved Jev and Clef Flash scores on Defects4J and Live-kBench histories to compare strategies for locating regression-inducing commits.",
+      "icon": "gauge",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/KutayDemiray/sobisect-replication"
+        }
+      ],
+      "date": "2026-12-25",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/KutayDemiray/sobisect-replication",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-25T12:40:52Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-26",
+        "source": "https://api.github.com/repos/KutayDemiray/sobisect-replication"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and README",
+        "checked_on": "2026-12-26",
+        "sources": [
+          "https://api.github.com/repos/KutayDemiray/sobisect-replication",
+          "https://github.com/KutayDemiray/sobisect-replication"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1287",
+      "checked_on": "2026-12-26",
+      "cataloged_on": "2026-12-26"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -38698,6 +38884,59 @@
       "cataloged_on": "2026-12-23"
     },
     {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "Jev-Interaction: Configurable Turn-Taking in Full-Duplex Voice Dialogue",
+      "description": "Studies how editable Jev policies govern interruptions in full-duplex dialogue and how sentence timing constrains playback control.",
+      "status": "Preprint",
+      "icon": "chat",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.40556"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.40556"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/native-bond-lab/Jev-Interaction"
+        }
+      ],
+      "date": "2026-12-24",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.40556",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-24T08:15:18Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.40556",
+      "authors": [
+        "Zipeng Wu",
+        "Qiujie Xue",
+        "Xingyu Lin",
+        "Yefei Mao",
+        "Huiyuan Chen",
+        "Hengjie Yang",
+        "Qinfeng Gao",
+        "Chuan Qin"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-26",
+        "sources": [
+          "https://arxiv.org/abs/2612.40556",
+          "https://arxiv.org/html/2612.40556",
+          "https://github.com/native-bond-lab/Jev-Interaction"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public code under Apache-2.0. No separate Jev weight release verified."
+      },
+      "id": "r1288",
+      "checked_on": "2026-12-26",
+      "cataloged_on": "2026-12-26"
+    },
+    {
       "id": "r110",
       "section": "4. Research papers",
       "category": "Open and alternative decision-model methods",
@@ -40372,6 +40611,75 @@
       "id": "r1278",
       "checked_on": "2026-12-25",
       "cataloged_on": "2026-12-25"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Open and alternative decision-model methods",
+      "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+      "description": "Trains a single-pass Jev-style student from a language model’s own reasoning using an option scoring head and an auxiliary token prediction objective.",
+      "status": "Preprint",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41022"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.41022"
+        }
+      ],
+      "date": "2026-12-24",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.41022",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-24T14:09:50Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.41022",
+      "authors": [
+        "Haobo Fu",
+        "Weiming Liu",
+        "Zhengcheng Wang",
+        "Hanlin Yang",
+        "Xinzhe Ni",
+        "Liang Zhu",
+        "Zhe Ni",
+        "Wentao Zhou",
+        "Baofeng Zhang",
+        "Liwen Zhu",
+        "Wenkai Fang",
+        "Yingsha Xie",
+        "Xiliang Zhang",
+        "Xianliang Wang",
+        "Jiahao Wu",
+        "Zihang Ma",
+        "Xincheng Yao",
+        "Haitong Ma",
+        "Stefano V. Albrecht",
+        "Shumin Deng",
+        "Li Shen",
+        "Shuai Li",
+        "Jialin Liu",
+        "Kai Li",
+        "Junliang Xing",
+        "Fangyun Zhou",
+        "Minwen Deng",
+        "Qiang Fu",
+        "Wei Yang"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-26",
+        "sources": [
+          "https://arxiv.org/abs/2612.41022",
+          "https://arxiv.org/html/2612.41022"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No accompanying code or weight release verified."
+      },
+      "id": "r1289",
+      "checked_on": "2026-12-26",
+      "cataloged_on": "2026-12-26"
     },
     {
       "id": "r115",

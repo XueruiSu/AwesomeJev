@@ -85,6 +85,14 @@
             "observed_on": "2026-12-22",
             "source": "https://hn.algolia.com/api/v1/items/50992829",
             "url": "https://news.ycombinator.com/item?id=50992829"
+          },
+          {
+            "platform": "Hacker News",
+            "points": 145,
+            "comments": 79,
+            "observed_on": "2026-12-26",
+            "source": "https://hn.algolia.com/api/v1/items/51052794",
+            "url": "https://news.ycombinator.com/item?id=51052794"
           }
         ]
       }
