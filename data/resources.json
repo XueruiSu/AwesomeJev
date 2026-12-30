@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -13212,6 +13212,45 @@
       "id": "r1314",
       "checked_on": "2026-12-29",
       "cataloged_on": "2026-12-29"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "Offensive Name Filter",
+      "description": "Uses TypeSafe Jev to screen proposed names for users, teams and projects.",
+      "icon": "shield",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/josefaidt/offensive-name-filter"
+        }
+      ],
+      "date": "2026-12-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/josefaidt/offensive-name-filter",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-29T22:47:48Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-30",
+        "source": "https://api.github.com/repos/josefaidt/offensive-name-filter"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://api.github.com/repos/josefaidt/offensive-name-filter",
+          "https://github.com/josefaidt/offensive-name-filter"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1320",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
     },
     {
       "id": "r060",
@@ -28473,6 +28512,123 @@
       "cataloged_on": "2026-12-29"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "JevRAG Gate",
+      "description": "Compares a generated answer with a Jev decision on the same retrieved passages to inspect citation support.",
+      "icon": "gauge",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shakeel143/jevrag-gate"
+        }
+      ],
+      "date": "2026-12-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/shakeel143/jevrag-gate",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-29T15:50:51Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-30",
+        "source": "https://api.github.com/repos/shakeel143/jevrag-gate"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://api.github.com/repos/shakeel143/jevrag-gate",
+          "https://github.com/shakeel143/jevrag-gate"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1322",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "SA-Jev for GraphRAG",
+      "description": "Uses OpenJev-based judgments to filter graph nodes and prioritize passages that add missing facts.",
+      "icon": "network",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BoldHu/SAJev-GraphRAG"
+        }
+      ],
+      "date": "2026-12-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/BoldHu/SAJev-GraphRAG",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-29T07:08:10Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-30",
+        "source": "https://api.github.com/repos/BoldHu/SAJev-GraphRAG"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://api.github.com/repos/BoldHu/SAJev-GraphRAG",
+          "https://github.com/BoldHu/SAJev-GraphRAG"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1323",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev file search experiment",
+      "description": "Compares Jev and a language model on twenty natural-language questions about local files.",
+      "icon": "gauge",
+      "status": "Public code · license unconfirmed",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DoviFeldman/JEV-DOESNT-WORK-as-a-faster-search-for-natural-language"
+        }
+      ],
+      "date": "2026-12-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/DoviFeldman/JEV-DOESNT-WORK-as-a-faster-search-for-natural-language",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-29T06:26:59Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-30",
+        "source": "https://api.github.com/repos/DoviFeldman/JEV-DOESNT-WORK-as-a-faster-search-for-natural-language"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://api.github.com/repos/DoviFeldman/JEV-DOESNT-WORK-as-a-faster-search-for-natural-language",
+          "https://github.com/DoviFeldman/JEV-DOESNT-WORK-as-a-faster-search-for-natural-language"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · license unconfirmed"
+      },
+      "id": "r1324",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -31852,6 +32008,84 @@
       "id": "r1310",
       "checked_on": "2026-12-29",
       "cataloged_on": "2026-12-29"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Beat Jev",
+      "description": "Trains a small chess model locally and records matches against Jev.",
+      "icon": "gamepad",
+      "status": "Public code · GPL-3.0 declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/StealthTensor/beat-jev"
+        }
+      ],
+      "date": "2026-12-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/StealthTensor/beat-jev",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-29T13:42:52Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-30",
+        "source": "https://api.github.com/repos/StealthTensor/beat-jev"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://api.github.com/repos/StealthTensor/beat-jev",
+          "https://github.com/StealthTensor/beat-jev"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · GPL-3.0 declared"
+      },
+      "id": "r1321",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "jevturn-lab",
+      "description": "Explores configurable conversational turn-taking policies inspired by the Jev-Interaction abstract.",
+      "icon": "chat",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LyLyTM/jevturn-lab"
+        }
+      ],
+      "date": "2026-12-29",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/LyLyTM/jevturn-lab",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-29T02:35:21Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2026-12-30",
+        "source": "https://api.github.com/repos/LyLyTM/jevturn-lab"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://api.github.com/repos/LyLyTM/jevturn-lab",
+          "https://github.com/LyLyTM/jevturn-lab"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1325",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
     },
     {
       "id": "r092",
@@ -35348,6 +35582,49 @@
       "id": "r1279",
       "checked_on": "2026-12-25",
       "cataloged_on": "2026-12-25"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+      "description": "Studies how confidence thresholds and error budgets affect autonomous decisions using Jev and Kev-9B outputs.",
+      "status": "Preprint",
+      "icon": "gauge",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45280"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.45280"
+        }
+      ],
+      "date": "2026-12-28",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.45280",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-28T18:06:01Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.45280",
+      "authors": [
+        "Kavya Saluja",
+        "Ehsan Aghazadeh",
+        "Hossein Pishro-Nik"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://arxiv.org/abs/2612.45280",
+          "https://arxiv.org/html/2612.45280"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No separate code or weight release confirmed in this check."
+      },
+      "id": "r1326",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
     },
     {
       "id": "r101",
@@ -40023,6 +40300,51 @@
       "id": "r1288",
       "checked_on": "2026-12-26",
       "cataloged_on": "2026-12-26"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Agent memory, routing, and control",
+      "title": "Enhancing Learned Relevance Eviction with Temporal Optimization and Semantic Decision Models",
+      "description": "Evaluates how combining Jev judgments with temporal relevance scores affects memory eviction and retrieval of complete evidence sets.",
+      "status": "Preprint",
+      "icon": "brain",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.42192"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.42192"
+        }
+      ],
+      "date": "2026-12-25",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.42192",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-25T14:44:34Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.42192",
+      "authors": [
+        "Bahadır Tatar",
+        "Cevat Şener",
+        "Selahattin Çamiçi",
+        "Murat Özdemir",
+        "Yasin Çakır"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://arxiv.org/abs/2612.42192",
+          "https://arxiv.org/html/2612.42192"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No separate code or weight release confirmed in this check."
+      },
+      "id": "r1329",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
     },
     {
       "id": "r110",
@@ -46286,6 +46608,154 @@
       "id": "r1264",
       "checked_on": "2026-12-23",
       "cataloged_on": "2026-12-23"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "When the Shape Is Right but the Dots Are Wrong: A Small Verifier and a Real Benchmark for Sindhi OCR Errors",
+      "description": "Evaluates MiniCPM-OCR Jev as a zero-shot verifier of Sindhi OCR candidates against their source images.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41507"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.41507"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ArsalanKaleem/sindhi-JEV"
+        }
+      ],
+      "date": "2026-12-24",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.41507",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-24T19:59:33Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.41507",
+      "authors": [
+        "Arsalan Kaleem",
+        "Muhammad Kaif",
+        "Kaleemullah Soomro",
+        "Muhammad Talha"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://arxiv.org/abs/2612.41507",
+          "https://arxiv.org/html/2612.41507",
+          "https://github.com/ArsalanKaleem/sindhi-JEV"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public code under Apache-2.0. Separate weight licensing unconfirmed."
+      },
+      "id": "r1330",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "Decision Models in Web Crawling: A Case Study on Low-Resource Languages",
+      "description": "Compares Jev with alternative crawl policies for finding pages in low-resource languages using replay and live crawls.",
+      "status": "Preprint",
+      "icon": "network",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.43458"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.43458"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/aaire/GlotCrawl-60"
+        }
+      ],
+      "date": "2026-12-27",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.43458",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-27T11:19:55Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.43458",
+      "authors": [
+        "Michael Dinzinger",
+        "Kanishka Ghosh Dastidar",
+        "Michael Granitzer"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://arxiv.org/abs/2612.43458",
+          "https://arxiv.org/html/2612.43458",
+          "https://github.com/AAIRE-Agents-AI-and-Retrieval/s1models-lrl-crawling",
+          "https://huggingface.co/datasets/aaire/GlotCrawl-60"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public code with a LICENSE file. Terms unconfirmed. Dataset URL verified through the paper. Hub DNS lookup failed, so dataset availability and license remain unconfirmed."
+      },
+      "id": "r1328",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation",
+      "description": "Adapts Jev-style typed judgments to select medical segmentation masks and estimate whether they meet quality criteria.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44859"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.44859"
+        }
+      ],
+      "date": "2026-12-28",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.44859",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-28T13:48:54Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.44859",
+      "authors": [
+        "Zhiqin Zhu",
+        "Kaixiang Li",
+        "Guanqiu Qi",
+        "Yu Liu",
+        "Ling Huang",
+        "Ke Zou"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2026-12-30",
+        "sources": [
+          "https://arxiv.org/abs/2612.44859",
+          "https://arxiv.org/html/2612.44859"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "No separate code or weight release confirmed in this check."
+      },
+      "id": "r1327",
+      "checked_on": "2026-12-30",
+      "cataloged_on": "2026-12-30"
     },
     {
       "id": "r126",
