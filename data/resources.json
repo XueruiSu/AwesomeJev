@@ -1,6 +1,6 @@
 {
   "title": "AwesomeJev",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "scope_start": "2026-09-15",
   "resources": [
     {
@@ -10822,6 +10822,123 @@
     },
     {
       "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Open Operator",
+      "description": "Uses Jev decision gates through TypeSafe or OpenRouter alongside a reasoning model.",
+      "icon": "network",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/soumyacodes007/open-operator"
+        }
+      ],
+      "date": "2026-12-31",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/soumyacodes007/open-operator",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-31T13:20:54Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2027-01-01",
+        "source": "https://api.github.com/repos/soumyacodes007/open-operator"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2027-01-01",
+        "sources": [
+          "https://api.github.com/repos/soumyacodes007/open-operator",
+          "https://github.com/soumyacodes007/open-operator"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1343",
+      "checked_on": "2027-01-01",
+      "cataloged_on": "2027-01-01"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Bash Approval for Pi",
+      "description": "Uses a System One classifier such as Jev to decide which Bash calls require manual approval.",
+      "icon": "shield",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/elvisdsz/pi-bash-approval"
+        }
+      ],
+      "date": "2026-12-31",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/elvisdsz/pi-bash-approval",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-31T17:55:56Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2027-01-01",
+        "source": "https://api.github.com/repos/elvisdsz/pi-bash-approval"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2027-01-01",
+        "sources": [
+          "https://api.github.com/repos/elvisdsz/pi-bash-approval",
+          "https://github.com/elvisdsz/pi-bash-approval"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1344",
+      "checked_on": "2027-01-01",
+      "cataloged_on": "2027-01-01"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Browser and agent infrastructure",
+      "title": "Jev Engineering Kit",
+      "description": "Pairs Jev with coding agents for bounded tasks such as classifying CI logs and triaging dependency updates.",
+      "icon": "code",
+      "status": "Public code · Apache-2.0 declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alphaonedev/jev-engineering-kit"
+        }
+      ],
+      "date": "2026-12-31",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/alphaonedev/jev-engineering-kit",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-31T14:39:30Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2027-01-01",
+        "source": "https://api.github.com/repos/alphaonedev/jev-engineering-kit"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2027-01-01",
+        "sources": [
+          "https://api.github.com/repos/alphaonedev/jev-engineering-kit",
+          "https://github.com/alphaonedev/jev-engineering-kit"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · Apache-2.0 declared"
+      },
+      "id": "r1345",
+      "checked_on": "2027-01-01",
+      "cataloged_on": "2027-01-01"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
       "category": "Language clients and data systems",
       "title": "Semantic Resilience for Spring WebFlux",
       "description": "Uses Jev Noul scores to detect semantic failures inside successful HTTP responses and turn them into errors that Resilience4j can count. The default fails open when evaluation fails; missing credentials can leave responses unscreened. Per-item evaluation adds a network round trip, and stub-server tests do not establish detection accuracy.",
@@ -13446,6 +13563,45 @@
       "id": "r1338",
       "checked_on": "2026-12-31",
       "cataloged_on": "2026-12-31"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Language clients and data systems",
+      "title": "System One for Blood",
+      "description": "Batches questions about text or images and returns typed predictions from Jev or Liquid D1.3.",
+      "icon": "code",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Hudger/system-one"
+        }
+      ],
+      "date": "2026-12-31",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Hudger/system-one",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-31T03:03:48Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2027-01-01",
+        "source": "https://api.github.com/repos/Hudger/system-one"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2027-01-01",
+        "sources": [
+          "https://api.github.com/repos/Hudger/system-one",
+          "https://github.com/Hudger/system-one"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1342",
+      "checked_on": "2027-01-01",
+      "cataloged_on": "2027-01-01"
     },
     {
       "id": "r060",
@@ -28863,6 +29019,45 @@
       "cataloged_on": "2026-12-31"
     },
     {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Benchmarks, calibration, and datasets",
+      "title": "Jev Guided Decoding",
+      "description": "Provides experiment code and a Granite runner for testing when Jev should replace an initial answer with a sampled alternative.",
+      "icon": "gauge",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/OVRLab/jev-guided-decoding"
+        }
+      ],
+      "date": "2026-12-31",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/OVRLab/jev-guided-decoding",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-31T08:19:47Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2027-01-01",
+        "source": "https://api.github.com/repos/OVRLab/jev-guided-decoding"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2027-01-01",
+        "sources": [
+          "https://api.github.com/repos/OVRLab/jev-guided-decoding",
+          "https://github.com/OVRLab/jev-guided-decoding"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1347",
+      "checked_on": "2027-01-01",
+      "cataloged_on": "2027-01-01"
+    },
+    {
       "id": "r086",
       "section": "3. Infrastructure, models, and applications",
       "category": "Examples, games, and learning projects",
@@ -32377,8 +32572,8 @@
           "url": "https://huggingface.co/W2GenAI/RestoreJev"
         },
         {
-          "label": "Paper",
-          "url": "https://w2genai-lab.github.io/RestoreJev/assets/RestoreJev.pdf"
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.49100"
         }
       ],
       "date": "2026-12-30",
@@ -32404,7 +32599,7 @@
         "license_note": "Public code · Apache-2.0 declared. The author README links the weights. Hub DNS lookup failed, so current access and weight licensing remain unconfirmed."
       },
       "id": "r1334",
-      "checked_on": "2026-12-31",
+      "checked_on": "2027-01-01",
       "cataloged_on": "2026-12-31"
     },
     {
@@ -32488,6 +32683,45 @@
       "id": "r1339",
       "checked_on": "2026-12-31",
       "cataloged_on": "2026-12-31"
+    },
+    {
+      "section": "3. Infrastructure, models, and applications",
+      "category": "Examples, games, and learning projects",
+      "title": "Jev Judge",
+      "description": "Uses TypeSafe Jev to grade written answers against rubric criteria and assign partial credit.",
+      "icon": "gauge",
+      "status": "Public code · MIT declared",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Juna1013/jev-judge"
+        }
+      ],
+      "date": "2026-12-31",
+      "date_kind": "repository_created",
+      "date_source": "https://api.github.com/repos/Juna1013/jev-judge",
+      "date_source_field": "created_at",
+      "date_source_timestamp": "2026-12-31T14:09:01Z",
+      "date_note": "GitHub repository creation time. The first public release date is unconfirmed.",
+      "attention": {
+        "platform": "GitHub",
+        "stars": 0,
+        "observed_on": "2027-01-01",
+        "source": "https://api.github.com/repos/Juna1013/jev-judge"
+      },
+      "artifact_verification": {
+        "method": "GitHub metadata, root listing and project documentation or source",
+        "checked_on": "2027-01-01",
+        "sources": [
+          "https://api.github.com/repos/Juna1013/jev-judge",
+          "https://github.com/Juna1013/jev-judge"
+        ],
+        "scope": "Source inspection only. Model weights and their licenses were not assessed as part of the code license.",
+        "license_note": "Public code · MIT declared"
+      },
+      "id": "r1346",
+      "checked_on": "2027-01-01",
+      "cataloged_on": "2027-01-01"
     },
     {
       "id": "r092",
@@ -36073,6 +36307,58 @@
       "id": "r1341",
       "checked_on": "2026-12-31",
       "cataloged_on": "2026-12-31"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Judging, calibration, and reliability",
+      "title": "Selective Answer Replacement in Frozen Language Models",
+      "description": "Tests when Jev and other decision models should replace a frozen language model’s initial answer with an alternative.",
+      "status": "Preprint",
+      "icon": "gauge",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.48651"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.48651"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/OVRLab/jev-guided-decoding"
+        },
+        {
+          "label": "Research artifacts",
+          "url": "https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification"
+        }
+      ],
+      "date": "2026-12-30",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.48651",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-30T15:30:37Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.48651",
+      "authors": [
+        "Jubba Smail",
+        "Massa Baali"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2027-01-01",
+        "sources": [
+          "https://arxiv.org/abs/2612.48651",
+          "https://arxiv.org/html/2612.48651",
+          "https://github.com/OVRLab/jev-guided-decoding",
+          "https://github.com/OVRLab/Granite-Jev---Improving-Small-Language-Models-with-Selective-Verification"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public code under MIT. Separate weight licensing unconfirmed."
+      },
+      "id": "r1349",
+      "checked_on": "2027-01-01",
+      "cataloged_on": "2027-01-01"
     },
     {
       "id": "r101",
@@ -47204,6 +47490,112 @@
       "id": "r1327",
       "checked_on": "2026-12-30",
       "cataloged_on": "2026-12-30"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "description": "Uses typed Jev diagnoses to guide language models in repairing quantum software across frameworks.",
+      "status": "Preprint",
+      "icon": "code",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.47351"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.47351"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/JawadKotaichh/qurepair"
+        }
+      ],
+      "date": "2026-12-29",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.47351",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-29T20:49:49Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.47351",
+      "authors": [
+        "Ali Slim",
+        "Haydar Hamieh",
+        "Jawad Kotaich",
+        "Yehya Ghosn",
+        "Mahdi Chehimi",
+        "Ammar Mohanna"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2027-01-01",
+        "sources": [
+          "https://arxiv.org/abs/2612.47351",
+          "https://arxiv.org/html/2612.47351",
+          "https://github.com/JawadKotaichh/qurepair"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Public code under MIT. Separate weight licensing unconfirmed."
+      },
+      "id": "r1350",
+      "checked_on": "2027-01-01",
+      "cataloged_on": "2027-01-01"
+    },
+    {
+      "section": "4. Research papers",
+      "category": "Domain applications and multilingual models",
+      "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
+      "description": "Studies how single-pass Jev decisions can select and order restoration tools for photographs with multiple degradations.",
+      "status": "Preprint",
+      "icon": "eye",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.49100"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.49100"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/W2GenAI-Lab/RestoreJev"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/W2GenAI/RestoreJev"
+        }
+      ],
+      "date": "2026-12-30",
+      "date_kind": "submitted",
+      "date_source": "https://arxiv.org/abs/2612.49100",
+      "date_source_field": "submission_history.v1",
+      "date_source_timestamp": "2026-12-30T18:46:38Z",
+      "date_note": "First arXiv submission. Artifact release dates are separate.",
+      "arxiv_id": "2612.49100",
+      "authors": [
+        "Song Fei",
+        "Tian Ye",
+        "Sicheng Yang",
+        "Wenxue Li",
+        "Lei Zhu"
+      ],
+      "artifact_verification": {
+        "method": "arXiv API, abstract and HTML full text",
+        "checked_on": "2027-01-01",
+        "sources": [
+          "https://arxiv.org/abs/2612.49100",
+          "https://arxiv.org/html/2612.49100",
+          "https://github.com/W2GenAI-Lab/RestoreJev",
+          "https://huggingface.co/W2GenAI/RestoreJev"
+        ],
+        "scope": "Paper and Jev relevance",
+        "license_note": "Apache-2.0 code. The author README links the weights. Hub DNS resolution failed, leaving access and licensing unconfirmed."
+      },
+      "id": "r1348",
+      "checked_on": "2027-01-01",
+      "cataloged_on": "2027-01-01"
     },
     {
       "id": "r126",
